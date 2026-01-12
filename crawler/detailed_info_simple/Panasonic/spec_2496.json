@@ -1,0 +1,82 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2496",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DC-S5D",
+      "主要賣點": "兼容 DJI 的 LiDAR 自動對焦系統和 DJI 的 RS 3 Pro 手持電動雲台5 軸 6.5 級混合防震4K60p 超高清攝錄4:2:2 10-bit 色彩取樣236 萬像素 OLED 電子觀景器",
+      "相機格式": "2528 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2024 年 10 月",
+      "耐用特性": "防塵防水滴耐寒",
+      "AI_描述": "Panasonic Lumix DC-S5D 是一款約於 2024 年 10 月推出的 2528 萬像素可換鏡頭數位相機，兼容 DJI 的 LiDAR 自動對焦系統與 RS 3 Pro 手持電動雲台，配備 5 軸、最高 6.5 級的混合防震與 236 萬像素 OLED 電子觀景器，並支援 4K60p 超高清、4:2:2 10-bit 攝錄及防塵、防水滴、耐寒設計，這些配置在實際使用中可實現快速可靠的自動對焦、穩定的手持與移動拍攝、更高的色彩精度與後期調整空間、清晰的取景觀感與全天候耐用性，同時 2528 萬像素提供細節充足的照片並能與多種鏡頭搭配擴展拍攝場景。"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2528 萬像素",
+      "有效像素": "2420 萬像素",
+      "感光元件格式": "35mm 全片幅",
+      "感光元件大小": "35.6mm x 23.8mm",
+      "感光元件種類": "CMOS",
+      "最大解像度": "6000 x 4000",
+      "解像度選擇": "When using full-frame lenses / 3:2：6000x4000(L) / 4272x2848(M) / 3024x2016(S) / 12000x8000(XL)* / 8496x5664(LL)* *High Resolution Mode.\r\n5184x3456(6K PHOTO) / 3504x2336(4K PHOTO) / 5984x4000(HLG PHOTO, Full-Res.) / 3232x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 4:3：5328x4000(L) / 3792x2848(M) / 2688x2016(S) / 10656x8000(XL)* / 7552x5664(LL)* *High Resolution Mode.\r\n4992x3744(6K PHOTO) / 3328x2496(4K PHOTO) / 5312x3984(HLG PHOTO, Full-Res.) / 2880x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 16:9：6000x3368(L) / 4272x2400(M) / 3024x1704(S) / 12000x6736(XL)* / 8496x4784(LL)* *High Resolution Mode.\r\n3840x2160(4K PHOTO) / 5888x3312(HLG PHOTO, Full-Res.) / 3840x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 1:1：4000x4000(L) / 2848x2848(M) / 2016x2016(S) / 8000x8000(XL)* / 5664x5664(LL)* *High Resolution Mode.\r\n2880x2880(4K PHOTO) / 4000x4000(HLG PHOTO, Full-Res.) / 2144x2144(HLG PHOTO, 4K-Res.)When using full-frame lenses / 65:24：6000x2208(L)When using full-frame lenses / 2:1：6000x3000(L)When using APS-C lenses / 3:2：3984x2656(L) / 2880x1920(M) / 2064x1376(S) / 3504x2336(4K PHOTO)When using APS-C lenses / 4:3：3536x2656(L) / 2560x1920(M) / 1840x1376(S) / 3328x2496(4K PHOTO)When using APS-C lenses / 16:9：3984x2240(L) / 2880x1624(M) / 1920x1080(S) / 3840x2160(4K PHOTO)When using APS-C lenses / 1:1：2656x2656(L) / 1920x1920(M) / 1376x1376(S) / 2880x2880(4K PHOTO)",
+      "壓縮模式": "JPEG（EXIF 2.31）、HLG Photo（CTA-2072）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 / 1:1",
+      "動畫解像度": "MP4、PAL(50.00Hz) Full-frame、4K：\r\n3840x2160 25.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) Full-frame、FHD：\r\n1920x1080 50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)\r\n1920x1080 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) APS-C / Pixel by Pixel、4K：\r\n3840x2160 50.00p, 100Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) APS-C / Pixel by Pixel、FHD：\r\n1920x1080 50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)\r\n1920x1080 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MOV、PAL(50.00Hz) Full-frame、4K：\r\n3840x2160 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) Full-frame、FHD：\r\n1920x1080 50.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n1920x1080 25.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) APS-C / Pixel by Pixel、4K：\r\n3840x2160 50.00p, 200Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM) *HLG is selectable.\r\n3840x2160 50.00p, 150Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)\r\n3840x2160 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n3328x2496 (4:3) 50.00p, 200Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM) *HLG is selectable.\r\n3328x2496 (4:3) 50.00p, 150Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)\r\n3328x2496 (4:3) 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) APS-C / Pixel by Pixel、FHD：\r\n1920x1080 50.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n1920x1080 25.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.",
+      "動畫種類": "MOV: H.264/MPEG-4 AVC, H.265/HEVCMP4: H.264/MPEG-4 AVC, H.265/HEVC",
+      "動畫音效": "MOV: LPCM (2ch 48kHz/16-bit)MP4: AAC (2ch)",
+      "訊號轉換器": "14-bit",
+      "雜訊消除": "支援",
+      "防手震功能": "5 軸 Dual IS 2",
+      "AI_描述": "這台全片幅CMOS相機以2420萬有效像素與14-bit訊號轉換、最高6000×4000解像（並具高解析模式至12000×8000/8496×5664等）帶來細緻靜態成像，支援RAW、JPEG與HLG Photo、提供3:2/4:3/16:9/1:1等多種比例與APS-C裁切選項；影片則在PAL制式下提供MP4/MOV的H.264/H.265編碼、APS-C逐點讀取最高4K 50p、10-bit與MOV 4:2:2、HLG與LPCM/AAC音訊及多檔速率，並具雜訊抑制與5軸Dual IS 2防震，整體使用體驗兼顧高畫質與寬廣動態範圍、格式與比例的彈性、手持穩定與混合拍攝的便利性。"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光高光偏重測光中央偏重平均測光重點測光",
+      "曝光補償": "+/- 5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / 50* / 100 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800*（*延伸感光度）",
+      "白平衡設定": "自動、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "機械快門：最高 7fps（固定焦點）/ 5fps（追蹤對焦）電子快門：最高 7fps（固定焦點）/ 5fps（追蹤對焦））最多連拍 24 張 RAW 檔或 24 張 RAW + JPEG 或 999 張 JPEG",
+      "定時拍攝": "支援",
+      "AI_描述": "该相机在曝光控制上提供光圈先决、快门先决与手动曝光，具备1/16000至60秒及B门的快门范围、覆盖多区/高光偏重/中央偏重平均/点测的测光模式、±5EV且以1/3EV步进的曝光补偿与AE锁、±3EV且3/5/7张的包围曝光，ISO从自动到50–204800（含扩展），白平衡含自动、日光、阴天、多云、白炽灯、闪光灯、色温与自定义并支持补偿与包围，连拍机械/电子最高7fps（追焦5fps）并有24张RAW或999张JPEG缓冲，另提供2或10秒自拍与定时拍摄；整体带来从强光到极低光、从静态到一般动作的宽容度与灵活性，便于长曝与HDR创作、在明亮环境以高速快门与大光圈轻松控光、以静音电子快门不扰人拍摄，白平衡精细设定保障色彩准确，而连拍速度与RAW缓冲更适合日常与旅行记录，超高ISO提高可拍性但会伴随噪点增加。"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、自動防紅眼、強制、強制防紅眼、慢速同步、慢速同步防紅眼、關閉",
+      "外接閃燈": "支援，支援",
+      "閃燈同步模式": "支援前後簾快門",
+      "AI_描述": "这台相机提供丰富的闪光灯功能：支持自动、自动防红眼、强制、强制防红眼、慢速同步、慢速同步防红眼以及关闭等模式，支持外接闪灯，并具备前帘/后帘同步；在实际使用中，这意味着在不同光线环境下更灵活地补光，借助防红眼减少人像红眼，慢速同步可平衡环境光与主体亮度、营造更自然或具动感的画面，而后帘同步能在保留运动轨迹的同时让主体更清晰，外接闪灯则带来更强的布光扩展性与创作空间。"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3\" 觸控式、3:2 比例 吋  (184 萬 像素) 多角度觸控屏幕 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "236 萬像素 OLED 電子觀景器，光學觀景器的準確度為 100%",
+      "播放放大": "16X",
+      "AI_描述": "該相機配備 3 吋、3:2 比例、約 184 萬像素的多角度觸控 LCD（視野率 100%）與約 236 萬像素的 OLED 電子觀景器（取景準確度 100%），並支援 16 倍播放放大，帶來在強光環境下依然清晰穩定的取景、可翻轉與觸控帶來的靈活構圖與便捷操作，以及拍攝後高倍率放大以精準檢查對焦與畫面細節的使用體驗。"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLK22 專用鋰離子充電池",
+      "隨機電池及充電器": "DMW-BLK22 專用鋰離子充電池及DMW-BTC15 專用鋰離子充電器",
+      "電池壽命": "顯示屏：430 張（CIPA 標準）電子觀景器：450 張（CIPA 標準）",
+      "支援火牛輸入": "DMW-DCC17 交流電轉換器（額外銷售）",
+      "AI_描述": "相机使用DMW-BLK22专用锂离子充电池供电，随机附带同款电池与DMW-BTC15充电器，标称续航为屏幕约430张、电子观景器约450张（CIPA标准），并可通过另购DMW-DCC17交流电转换器实现外接供电，这意味着在实际使用中既有便捷的外部充电与更长时间的稳定供电选择，EVF比屏幕更省电，日常拍摄通常可满足一整天而不必频繁更换电池。"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "防塵防水滴耐寒",
+      "腳架座材料": "金屬",
+      "機身重量": "630 克",
+      "重量(含電池)": "714 克",
+      "體積": "132.6 x 97.1 x 81.9mm",
+      "AI_描述": "这款相机具备防尘、防水滴和耐寒的耐用设计，采用金属脚架座，机身尺寸为132.6×97.1×81.9mm、重量约630g（含电池约714g），在低温及恶劣天气下使用更可靠、三脚架连接更稳固耐用，同时在携带与长时间手持时在便携性与稳定性之间取得一定平衡。"
+    },
+    "其它資料 OTHERS": {
+      "附註": "兼容 DJI 的 LiDAR 自動對焦系統和 DJI 的 RS 3 Pro 手持電動雲台高達 6.5 級 Dual I.S. 2 五軸混合防震最低 -6EV 低光自動對焦0.08 秒超快速準確對焦機身防塵及防水滴設計，並可於 -10℃ 環境下拍攝獨立 3.5 mm耳筒插孔，支援實時監聽",
+      "": "規格比拼",
+      "AI_描述": "該相機兼容 DJI 的 LiDAR 自動對焦系統與 RS 3 Pro 手持電動雲台，具備最高 6.5 級 Dual I.S. 2 五軸混合防震、最低 -6EV 的低光自動對焦與 0.08 秒高速準確對焦，機身防塵及防水滴並可於 -10℃ 環境下使用，且配備獨立 3.5 mm 耳筒插孔支援實時監聽，帶來在弱光與運動場景下更快更穩的對焦與影像、手持拍攝更平順、在惡劣天氣與低溫下更可靠的表現，以及更專業的音訊監控體驗。"
+    }
+  },
+  "camera_name": "Panasonic Lumix DC-S5D",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2017/01/panasonic_2237_1483583063.jpg"
+}

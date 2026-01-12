@@ -1,0 +1,87 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1861",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Sony Cyber-shot DSC-TX30",
+      "主要賣點": "三防機身 (10米防水、防寒及防震)、微距 LED 燈、全高清拍片、5 倍光學變焦",
+      "相機格式": "1890 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2013 年 2 月",
+      "耐用特性": "10 米防水、防撞、 防寒、防塵"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1890 萬像素",
+      "有效像素": "1820 萬像素",
+      "感光元件大小": "1/2.3 吋",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Sony Exmor R CMOS",
+      "最大解像度": "4896 x 3672",
+      "解像度選擇": "(4:3)4,896 x 3,672 ; (16:9)4,896 x 2,752 ; 3,648 x 2,736 ; 2,592 x 1,944 ; 1,920 x 1,080\r\n一掃全景：360° (11,520 x 1,080) ; HR(10,480x4,096) ; Wide(7,152 x 1,080/4,912 x 1,920); Standard(4,912 x 1,080/3,424 x 1,920)",
+      "壓縮模式": "JPEG",
+      "質素調較": "Fine ; Normal",
+      "影像比例": "4:3 / 16:9",
+      "動畫解像度": "24M FX/17M FH 1920×1080@50i; 9M HQ 1440×1080@50iMP4：1440×1080@25fps;HD 1,280×720@25fps;VGA 640x480@25fps",
+      "動畫種類": "AVCHD 2.0 / MP4",
+      "動畫音效": "Stereo",
+      "雜訊消除": "支援",
+      "防手震功能": "Optical SteadyShot 光學防震系統"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "Zeiss Vario Tessar T* ，12 片10 組包括 6 片非球面鏡及一片錂鏡",
+      "鏡片焦距": "4.7-23.5 mm",
+      "135 格式焦距": "26 mm 至 130 mm",
+      "變焦能力": "5X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F3.5-4.8",
+      "自動對焦情況": "多點自動對焦; 中央偏重對焦; 單點對焦; 靈活點對焦(一般/追蹤對焦/人臉追蹤)",
+      "AF Assist Light": "支援",
+      "正常對焦範圍": "8cm - 無限遠 (wide) ; 60cm - 無限遠 (tele)",
+      "微距對焦範圍": "3cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "高感光度、柔焦、風景、夜景人像、夜景、手持微光、美食、沙灘、雪地、煙花、寵物、防震、HDR、水底、高速快門",
+      "快門速度": "1/1600 至 4 秒，不支援 B 快門",
+      "測光模式": "多區測光、中央偏重平均測光、重點測光",
+      "曝光補償": "-2EV 至 +2EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "ISO 感光值": "ISO80-3200 (iAuto), ISO80-12800 (Superior Auto), ISO80-1600 (Program Auto)",
+      "白平衡設定": "日光/陰天/光管燈1/ 2/ 3/ 鎢絲燈/閃燈/水下/ One Push, One Push Set支援手動白平衡設定",
+      "自拍": "2 秒 / 10 秒 / 1 人自拍 / 2 人自拍 (人臉辨識功能)自拍模式",
+      "連拍": "10 fps，最多連拍 10 張"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、強制開啟、慢速同步、禁制、先進閃燈",
+      "閃燈範圍": "3 米",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.3 吋  (123,000 像素) Xtra Fine OLED 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器",
+      "播放放大": "8X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "MS Duo ; MS PRO Duo ; MS PRO Duo (High Speed) ; MS PRO-HG Duo ; SD / SDHC / SDXC",
+      "接口": "Multi Terminal, Hi-Speed USB(USB2.0), Micro HDMI",
+      "視頻輸出": "PAL / NTSC / HDMI",
+      "打印協定": "Exif Print / PRINT Image Matching III / DCF / DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "專用鋰充電池 NP-BN",
+      "隨機電池及充電器": "專用鋰充電池 NP-BN及附送充電機",
+      "支援火牛輸入": "支援"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "10 米防水、防撞、 防寒、防塵",
+      "腳架座材料": "金屬",
+      "機身重量": "125 克",
+      "重量(含電池)": "140 克",
+      "體積": "96.4 x 59.3 x 15.4mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "Magnifying Glass Plus mode 支援 15x super zoom",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Sony Cyber-shot DSC-TX30",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2013/10/sony_1937_1381936480.jpg"
+}

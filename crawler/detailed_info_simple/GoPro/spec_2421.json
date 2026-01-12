@@ -1,0 +1,64 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2421",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "GoPro Hero10 Bones",
+      "主要賣點": "2,360 萬有效像素5.3K60p 超高清影片54g 淨重HyperSmooth 4.0 電子防震技術2.7K240p 慢動作影片",
+      "相機格式": "2400 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2022 年 4 月",
+      "AI_描述": "GoPro Hero10 Bones 是一款約於 2022 年 4 月推出的超輕巧數碼相機，提供 2,360 萬有效像素照片、5.3K60p 超高清錄影與 2.7K240p 慢動作，並配備 HyperSmooth 4.0 電子防震，這些規格在僅 54g 的機身上帶來易於安裝與攜帶、畫面高解析、運動場景下依然流暢穩定的使用體驗。"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2400 萬像素",
+      "有效像素": "2360 萬像素",
+      "感光元件種類": "CMOS",
+      "最大解像度": "19.6MP",
+      "解像度選擇": "19.6MP",
+      "質素調較": "廠商未有提供數據",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3",
+      "動畫解像度": "Video 5.3K60, 4K120 + 2.7K240 Wide FOV\r\n\r\n**16:9 Aspect Ratio** --- 5.3K Wide Lens 60, 30, 24 fps Linear Lens 60, 30, 24 fps Linear + Horizon Leveling 60, 30, 24 fps Narrow Lens 60, 30, 24 fps 4K Wide Lens 120, 60, 30, 24 fps SuperView Lens 60, 30, 24 fps Linear Lens 120, 60, 30, 24 fps Linear + Horizon Leveling 120, 60, 30, 24 fps Narrow Lens 120, 60, 30, 24 fps 2.7K Wide Lens 240, 120, 60 fps SuperView Lens 120, 60 fps Linear Lens 240, 120, 60 fps Linear + Horizon Leveling 240, 120, 60 fps Narrow Lens 240, 120, 60 fps 1080p Wide Lens 240, 120, 60, 30, 24 fps SuperView Lens 120, 60, 30, 24 fps Linear Lens 240, 120, 60, 30, 24 fps Linear + Horizon Leveling 240, 120, 60, 30, 24 fps Narrow Lens 240, 120, 60, 30, 24 fps 4:3 Aspect Ratio --- 4K Wide Lens 60, 30, 24 fps Linear Lens 60, 30, 24 fps Linear + Horizon Leveling 60, 30, 24 fps Narrow Lens 60, 30, 24 fps 2.7K Wide Lens 120, 60 fps Linear Lens 120, 60 fps Linear + Horizon Leveling 120, 60 fps Narrow Lens 120, 60 fps Looping --- 4K Wide Lens 30 fps SuperView Lens 30 fps Linear Lens 30 fps Linear + Horizon Leveling. 30 fps 1080p Wide Lens 120, 60 fps SuperView Lens 120, 60 fps Linear Lens 120, 60 fps Narrow Lens 120, 60 fps Linear + Horizon Leveling. 120, 60 fps Intervals Max, 5m, 20m, 60m, 120m Video File Format --- MP4 (H.264/AVC), MP4 (H.265/HEVC) Max Video Bit Rate --- 100Mbps (2.7K, 4K, 5.3K) Additional Video Settings --- HyperSmooth 4.0 Video Stabilization + Boost, HindSight, Scheduled Capture, Duration Capture, On-Screen Shortcuts, Touch Zoom, 8x Slo-Mo, ProtuneTime Lapse\r\nTimeWarp 3.0 Video --- 4K Wide, Linear Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 2.7K Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 1440p Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 1080p Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed Time Lapse Video --- 4K Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 2.7K Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1440p Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1080p Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Night Lapse Video --- 4K Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 2.7K Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1440p Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1080p Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval Time Lapse Photo --- Wide, Linear, Narrow Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Night Lapse Photo --- Wide, Linear, Narrow Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Additional Video Settings --- Scheduled Capture, Duration Capture, On-Screen Shortcuts, Touch Zoom, Protune, RAW Photo Capture (Time Lapse and Night Lapse Modes)",
+      "動畫種類": "MP4（H.264/AVC）、MP4（H.265/HVEC）",
+      "動畫音效": "支援",
+      "雜訊消除": "支援",
+      "防手震功能": "HyperSmooth 4.0 電子防震",
+      "AI_描述": "這款相機採用CMOS感光元件，總像素約2400萬、有效像素約2360萬，照片為4:3比例並支援RAW（最高照片解析度19.6MP，廠商未提供照片質素調校資料）；影片方面提供5.3K60、4K120、2.7K240等高解析高幀率錄製，涵蓋Wide/Linear/Linear+Horizon Leveling/Narrow/SuperView等視角，支援H.264/H.265（最高100Mbps）、錄音與雜訊消除、HyperSmooth 4.0電子防震與Boost、HindSight、定時/定長拍攝、觸控變焦、螢幕快捷、8倍慢動作、循環錄影、間隔、Protune以及TimeWarp/Time Lapse/Night Lapse等模式，並可在延時與夜間延時模式拍RAW照片，整體帶來高細節靜態成像、順暢穩定且視角靈活的高解析影片、強大的慢動作與延時創作能力，以及兼顧後期彈性與檔案效率的使用體驗。"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "自動 至 廠商未有提供數據 秒，不支援 B 快門",
+      "曝光補償": "-2EV 至 +2EV 以  級調整",
+      "ISO 感光值": "自動（最高可達 ISO 6400）",
+      "白平衡設定": "Auto（自動）（預設）2300K、2800K、3200K、4000K、4500K、 5000K、5500K、6000K、6500K 與 Native（原始色調）廠商未有提供數據手動白平衡設定",
+      "自拍": "支援自拍模式",
+      "定時拍攝": "支援",
+      "AI_描述": "这台相机以全自动曝光为主，不支持光圈先决、快门先决和手动曝光，快门速度由机身自动控制且不支持B门，提供-2至+2EV曝光补偿与自动ISO（最高ISO 6400），白平衡具自动与约2300K至6500K及Native的多段色温预设（手动白平衡细节未明），并支持自拍与定时拍摄；整体使用体验侧重简便易上手，能通过曝光补偿和色温预设做一定调整，但在弱光长曝、创意控光和噪点控制等进阶需求上灵活度有限。"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈同步模式": "不詳",
+      "AI_描述": "从已知信息看，该相机的闪光功能涉及“闪灯同步模式”，但具体模式未披露，因此无法判断是否支持前帘/后帘或高速同步等选项，使用上在规划运动题材、控制光轨效果与环境光平衡时的可预期性降低，需查阅说明书或通过实拍验证以确定可用功能。"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "沒有 LCD 熒光幕",
+      "光學觀景器": "沒有光學觀器",
+      "AI_描述": "该相机既无LCD屏幕也无光学取景器，因此无法通过机身显示或传统取景窗进行构图与回放，需要外接取景/监看设备或依赖其他反馈方式，在现场构图、设置查看和获取即时反馈方面会较不便。"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "外接 5-27V (2S-6S Li-Po) 電池",
+      "AI_描述": "该相机支持外接5–27V（2S–6S Li‑Po）电池供电，带来宽电压兼容性、便于与航拍/车载/机器人等平台电池直接匹配的部署灵活性，以及更长续航与稳定供电的使用体验。"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "機身重量": "",
+      "重量(含電池)": "60 克",
+      "體積": "50.0 x 68.0 x 29mm",
+      "AI_描述": "这台相机在物理规格上显示为含电池重量约60克、机身尺寸50.0×68.0×29mm（未提供裸机重量），整体小巧轻便，便于长时间随身携带、口袋收纳或挂载使用，显著减轻手部负担，但在握持稳定性与操控空间上可能有所取舍。"
+    },
+    "其它資料 OTHERS": {
+      "": "規格比拼",
+      "AI_描述": "上述「其它資料」僅顯示「規格比拼」，未提供任何具體規格或功能參數，因此只能表明此相機（或其頁面）提供規格對比的功能以協助使用者快速比較機型差異、輔助選購，但因缺乏參數無法進一步說明實際性能與使用體驗。"
+    }
+  },
+  "camera_name": "GoPro Hero10 Bones",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2024/09/gopro_2491_1725463403.jpg"
+}

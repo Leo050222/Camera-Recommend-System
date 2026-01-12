@@ -1,0 +1,83 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=109",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Nikon CoolPix 5000",
+      "廠方定價": "約 HK$ 6,980.00",
+      "相機格式": "524 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2001 年 10 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "524 萬像素",
+      "有效像素": "500 萬像素",
+      "感光元件大小": "2 / 3 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "3056 x 1920",
+      "解像度選擇": "2560 x 1920 (Full)  ;  1600 x 1200 (UXGA)  ;  1280 x 960 (SXGA)  ;  1024 x 768 (XGA)  ;  640 x 480 (VGA)  ;  2560 x 1700 (3:2)",
+      "壓縮模式": "JPEG (EXIF)",
+      "質素調較": "",
+      "無壓縮影像格式": "TIFF",
+      "影像比例": "3",
+      "動畫解像度": "320 x 240 (每秒 15 格, 每段最長 60 秒)",
+      "動畫種類": "AVI",
+      "動畫音效": "支援"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "7 組 9 片",
+      "鏡片焦距": "7.1 - 21.4 mm",
+      "135 格式焦距": "28 mm 至 85 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F2.8 - 4.8",
+      "自動對焦情況": "五點人工智能對焦 (5-area Multi AF)  /  中央點對焦 (Spot AF)",
+      "手動對焦": "支援",
+      "正常對焦範圍": "50cm - 無限遠",
+      "微距對焦範圍": "2cm - 無限遠"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1 / 4000 至 8 秒，支援 B 快門",
+      "測光模式": "256 區矩陣測光 / 中央重點測光 / 點測光 / 自動對焦點測光",
+      "曝光補償": "-2EV 至 +2EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "可選 3 張或 5 張, 0.3 / 0.7 / 1 EV 級調整, 於 2.0EV 內",
+      "ISO 感光值": "自動 / 100 / 200 / 400 / 800",
+      "白平衡設定": "自動 / 5 種預設 (Fine / Incandescent / Fluorescent / Cloudy / Speedlight)支援手動白平衡設定",
+      "自拍": "10 秒或 3 秒自拍模式",
+      "連拍": "Continuous H: 3fpsContinuous L: 1.5fpsHi-Speed Continuos: 1.6fpsUltra-High Speed Continuous: 30fpsMulti-Shot 16: 3fps"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈範圍": "3m",
+      "外接閃燈": "支援，Standard ISO 518 熱靴",
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋  (112000 像素) lTFT LCD (可調較光暗) 熒光幕",
+      "光學觀景器": "光學觀景器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "使用 Compact Flash Type I 及 Type II 記憶咭 / 512Mb 或 1Gb Micordrive 咭",
+      "跟機記憶體": "32",
+      "接口": "USB 1.1",
+      "視頻輸出": "支援 NTSL 及 PAL",
+      "打印協定": "EPSON Print Image Matching"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "EN-EL1 專用鋰充電池  /  6V 2CR5 或 DL245 鋰電池 (另購)  /  MB-E5000 Battery Pack (另購)",
+      "隨機電池及充電器": "EN-EL1 專用鋰充電池及MH-51 充電器",
+      "支援火牛輸入": "支援"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "360 克",
+      "重量(含電池)": "414 克",
+      "體積": "102 x 82 x 68 mm"
+    },
+    "其它資料 OTHERS": {
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Nikon CoolPix 5000",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/nikond2h_a.jpg"
+}

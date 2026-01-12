@@ -1,0 +1,94 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2383",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DC-S5",
+      "主要賣點": "全片幅2,420 萬像素L-mount防塵防水滴耐寒5 軸 6.5 級混合防震4K60p 超高清攝錄4:2:2 10-bit 色彩取樣236 萬像素電子觀景器",
+      "相機格式": "2528 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2020 年 9 月",
+      "耐用特性": "防塵防水滴耐寒"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2528 萬像素",
+      "有效像素": "2420 萬像素",
+      "感光元件格式": "35mm 全片幅",
+      "感光元件大小": "35.6mm x 23.8mm",
+      "感光元件種類": "CMOS",
+      "最大解像度": "6000 x 4000",
+      "解像度選擇": "When using full-frame lenses / 3:2：6000x4000(L) / 4272x2848(M) / 3024x2016(S) / 12000x8000(XL)* / 8496x5664(LL)* *High Resolution Mode.\r\n5184x3456(6K PHOTO) / 3504x2336(4K PHOTO) / 5984x4000(HLG PHOTO, Full-Res.) / 3232x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 4:3：5328x4000(L) / 3792x2848(M) / 2688x2016(S) / 10656x8000(XL)* / 7552x5664(LL)* *High Resolution Mode.\r\n4992x3744(6K PHOTO) / 3328x2496(4K PHOTO) / 5312x3984(HLG PHOTO, Full-Res.) / 2880x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 16:9：6000x3368(L) / 4272x2400(M) / 3024x1704(S) / 12000x6736(XL)* / 8496x4784(LL)* *High Resolution Mode.\r\n3840x2160(4K PHOTO) / 5888x3312(HLG PHOTO, Full-Res.) / 3840x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 1:1：4000x4000(L) / 2848x2848(M) / 2016x2016(S) / 8000x8000(XL)* / 5664x5664(LL)* *High Resolution Mode.\r\n2880x2880(4K PHOTO) / 4000x4000(HLG PHOTO, Full-Res.) / 2144x2144(HLG PHOTO, 4K-Res.)When using full-frame lenses / 65:24：6000x2208(L)When using full-frame lenses / 2:1：6000x3000(L)When using APS-C lenses / 3:2：3984x2656(L) / 2880x1920(M) / 2064x1376(S) / 3504x2336(4K PHOTO)When using APS-C lenses / 4:3：3536x2656(L) / 2560x1920(M) / 1840x1376(S) / 3328x2496(4K PHOTO)When using APS-C lenses / 16:9：3984x2240(L) / 2880x1624(M) / 1920x1080(S) / 3840x2160(4K PHOTO)When using APS-C lenses / 1:1：2656x2656(L) / 1920x1920(M) / 1376x1376(S) / 2880x2880(4K PHOTO)",
+      "壓縮模式": "JPEG（EXIF 2.31）、HLG Photo（CTA-2072）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 / 1:1",
+      "動畫解像度": "MP4、PAL(50.00Hz) Full-frame、4K：\r\n3840x2160 25.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) Full-frame、FHD：\r\n1920x1080 50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)\r\n1920x1080 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) APS-C / Pixel by Pixel、4K：\r\n3840x2160 50.00p, 100Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.\r\n3840x2160 25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4、PAL(50.00Hz) APS-C / Pixel by Pixel、FHD：\r\n1920x1080 50.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)\r\n1920x1080 25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MOV、PAL(50.00Hz) Full-frame、4K：\r\n3840x2160 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) Full-frame、FHD：\r\n1920x1080 50.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n1920x1080 25.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) APS-C / Pixel by Pixel、4K：\r\n3840x2160 50.00p, 200Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM) *HLG is selectable.\r\n3840x2160 50.00p, 150Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)\r\n3840x2160 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n3328x2496 (4:3) 50.00p, 200Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM) *HLG is selectable.\r\n3328x2496 (4:3) 50.00p, 150Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)\r\n3328x2496 (4:3) 25.00p, 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.MOV、PAL(50.00Hz) APS-C / Pixel by Pixel、FHD：\r\n1920x1080 50.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.\r\n1920x1080 25.00p, 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM) *HLG is selectable.",
+      "動畫種類": "MOV: H.264/MPEG-4 AVC, H.265/HEVCMP4: H.264/MPEG-4 AVC, H.265/HEVC",
+      "動畫音效": "MOV: LPCM (2ch 48kHz/16-bit)MP4: AAC (2ch)",
+      "訊號轉換器": "14-bit",
+      "雜訊消除": "支援",
+      "防手震功能": "5 軸 Dual IS 2"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "視鏡頭而定",
+      "鏡片焦距": "視鏡頭而定",
+      "135 格式焦距": "視鏡頭而定",
+      "變焦能力": "視鏡頭而定",
+      "數碼變焦": "視鏡頭而定",
+      "光圈範圍": "視鏡頭而定",
+      "自動對焦情況": "臉孔識別頭部偵測眼睛偵測人體偵測動物偵測追蹤對焦225 區區域（垂直／水平／正方形／橢圓形）1 區（自選／縮放）微定位（支援全區域觸控）",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "視鏡頭而定",
+      "微距對焦範圍": "視鏡頭而定",
+      "鏡頭接環": "L 接環"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光高光偏重測光中央偏重平均測光重點測光",
+      "曝光補償": "+/- 5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / 50* / 100 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800*（*延伸感光度）",
+      "白平衡設定": "自動、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "機械快門：最高 7fps（固定焦點）/ 5fps（追蹤對焦）電子快門：最高 7fps（固定焦點）/ 5fps（追蹤對焦））最多連拍 24 張 RAW 檔或 24 張 RAW + JPEG 或 999 張 JPEG",
+      "定時拍攝": "支援"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、自動防紅眼、強制、強制防紅眼、慢速同步、慢速同步防紅眼、關閉",
+      "外接閃燈": "支援，支援",
+      "閃燈同步模式": "支援前後簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3\" 觸控式、3:2 比例 吋  (184 萬 像素) 多角度觸控屏幕 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "236 萬像素 EVF 電子觀景器，光學觀景器的準確度為 100%",
+      "播放放大": "16X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD 記憶卡；SDHC 記憶卡（兼容 UHS-I/II）；SDXC 記憶卡（兼容 UHS-I/II）",
+      "接口": "USB 3.1 Gen1 Type-C、2.5mm 遙控、3.5mm 收音咪、3.5mm 耳機",
+      "視頻輸出": "microHDMI TypeD",
+      "打印協定": "PictBridge, DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLK22 專用鋰離子充電池",
+      "隨機電池及充電器": "DMW-BLK22 專用鋰離子充電池及DMW-BTC15 專用鋰離子充電器",
+      "電池壽命": "顯示屏：440 張（CIPA 標準）電子觀景器：470 張（CIPA 標準）",
+      "支援火牛輸入": "DMW-DCC17 交流電轉換器（額外銷售）"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "防塵防水滴耐寒",
+      "腳架座材料": "金屬",
+      "機身重量": "630 克",
+      "重量(含電池)": "714 克",
+      "體積": "132.6 x 97.1 x 81.9mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "高達 6.5 級 Dual I.S. 2 五軸混合防震最低 -6EV 低光自動對焦0.08 秒超快速準確對焦機身防塵及防水滴設計，並可於 -10℃ 環境下拍攝獨立 3.5 mm耳筒插孔，支援實時監聽",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Panasonic Lumix DC-S5",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2013/07/panasonic_1913_1374215032.jpg"
+}

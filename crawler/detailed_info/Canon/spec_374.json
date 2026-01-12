@@ -1,0 +1,88 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=374",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon PowerShot S1 IS",
+      "相機格式": "334 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2004 年 2 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "334 萬像素",
+      "有效像素": "320 萬像素",
+      "感光元件大小": "1/2.7 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "2048 x 1536",
+      "解像度選擇": "2048 x 1536 ; 1600 x 1200 ; 1024 x 768 ; 640 x 480",
+      "壓縮模式": "JPEG Exif 2.2",
+      "質素調較": "Super Fine, Fine, Normal",
+      "影像比例": "1",
+      "動畫解像度": "640 x 480 @ 30/15 fps ; 320 x 240 @ 15 fps",
+      "動畫種類": "無間斷有聲短片，可以 Zoom",
+      "動畫音效": "支援",
+      "雜訊消除": "支援，於 1.3 秒或更慢快門開啟"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "Canon USM 變焦鏡頭，設有 IS 光學防震，9 組 11 片設計，一片非球面",
+      "鏡片焦距": "5.8 - 58 mm",
+      "135 格式焦距": "38 mm 至 380 mm",
+      "變焦能力": "10X",
+      "數碼變焦": "3.2X",
+      "光圈範圍": "F2.8 - F3.1",
+      "自動對焦情況": "中間點對焦FlexiZone 浮點對焦單次/連續對焦對焦包圍",
+      "手動對焦": "支援",
+      "正常對焦範圍": "10cm 至無限遠",
+      "微距對焦範圍": "10cm",
+      "鏡頭接環": "支援 LAH-DC10 組件，包括 LA-DC52E 52mm 轉接環及 LH-DC20 遮光罩",
+      "轉換鏡頭": "TC-DC52B 遠攝鏡、WC-DC52A 廣角鏡"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/2000 至 15 秒，不支援 B 快門",
+      "測光模式": "平均測光 (Evaluation), 中央重點平均測光 (Centre-Weighted Averaging), 點測光 (Spot)",
+      "曝光補償": "-2EV 至 +2EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "可包圍 3 張，+/- 0.3, 0.7, 1.0, 1.3, 1.7, 2.0 EV",
+      "ISO 感光值": "Auto / 50 / 100 / 200 / 400",
+      "白平衡設定": "自動, 預設 (Daylight, Cloudy, Tungsten, Fluorescent, Fluorescent H, Flash), 手動白平衡支援手動白平衡設定",
+      "自拍": "2 或 10 秒自拍模式自拍模式",
+      "連拍": "1.7 fps，可連拍 24 張",
+      "定時拍攝": "支援, 1 - 60 分鐘, 1 - 100 張"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減 / 慢快門同步 / 閉閉，支援 +/- 2EV 閃燈補償",
+      "閃燈範圍": "1.0 – 4.2m (W) / 1.0 – 3.8m (T)",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.5 吋  (114,000 像素) 多角度 TFT LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "EVF 電子觀景器，114,000 像素，有屈光度調較，光學觀景器的準確度為 100%",
+      "播放放大": "2-10X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "CompactFlash Type I/II、Microdrive、支援 FAT 32",
+      "接口": "USB 1.1、AV Out、DC In",
+      "視頻輸出": "PAL/NTSC",
+      "打印協定": "PictBridge, DPOF, Exif Print"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "4 枚 AA 電池",
+      "隨機電池及充電器": "4 枚 AA 鹼性電池",
+      "電池壽命": "550",
+      "支援火牛輸入": "支援 CA-PS700 火牛"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "370 克",
+      "重量(含電池)": "469 克",
+      "體積": "111 x 78 x 66 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，WL-DC100 紅外線遙控（另購）",
+      "隨機軟件": "Digital Camera Solution CD-ROM、ArcSoft Camera Suite CD-ROM",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon PowerShot S1 IS",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/canonpowershota70_a.jpg"
+}

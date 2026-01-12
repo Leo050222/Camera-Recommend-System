@@ -1,0 +1,82 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2275",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DMC-GH5S",
+      "主要賣點": "1,028 萬像素、4K 超高清影片、支援 Multi-Aspect 的感光元件、防塵防水滴機身",
+      "相機格式": "1193 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2018 年 1 月",
+      "耐用特性": "防塵防水滴",
+      "AI_描述": "Panasonic Lumix DMC-GH5S 是一款於 2018 年 1 月左右推出的可換鏡頭數碼相機，具約 1,028 萬有效像素（總像素約 1,193 萬）、支援 4K 超高清影片與 Multi-Aspect 感光元件並配備防塵防水滴機身，帶來更靈活的畫面比例與出色的影片拍攝、在戶外環境下更可靠的使用體驗，同時解析度取向較為中等。"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1193 萬像素",
+      "有效像素": "1028 萬像素",
+      "感光元件格式": "4/3 吋",
+      "感光元件大小": "17.3 x 13.0mm",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Sony",
+      "最大解像度": "3680 x 2760",
+      "解像度選擇": "4:3 比例：3680x2760（L） / 2592x1944（M） / 1824x1368（S） / 3328x2496（4K PHOTO）3:2 比例：3840x2560（L） / 2736x1824（M） / 1920x1280（S） / 3504x2336（4K PHOTO）16:9 比例：4016x2256（L） / 2816x1584（M） / 1920x1080（S） / 3840x2160（4K PHOTO）1:1 比例：2752x2752（L） / 1936x1936（M） / 1360x1360（S） / 2880x2880（4K PHOTO）",
+      "壓縮模式": "JPEG（EXIF 2.3）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 / 1:1",
+      "動畫解像度": "【MOV** / *****-59.94Hz】：<[C4K]4096x2160>59.94p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[C4K]4096x2160>29.97p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[C4K]4096x2160>23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[C4K]4096x2160>23.98p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>59.94p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[4K] 3840x2160>29.97p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[4K] 3840x2160>23.98p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>59.94p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>59.94p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>29.97p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>29.97p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>23.98p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>23.98p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio)【MOV** / *****-50.00Hz】：<[C4K] 4096x2160>50.00p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[C4K] 4096x2160>25.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>50.00p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[4K] 3840x2160>25.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>50.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>50.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>25.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>25.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio) (LPCM, High-Res Audio)【MOV** / *****-24.00Hz】：<[C4K] 4096x2160>24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[C4K] 4096x2160>24.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[4K] 3840x2160>24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[4K] 3840x2160>24.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>24.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM, High-Res Audio)/<[Full HD] 1920x1080>24.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM, High-Res Audio) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM, High-Res Audio)【MP4** 59.94Hz】：<[C4K] 4096x2160>59.94p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[C4K] 4096x2160>29.97p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[C4K] 4096x2160>23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[C4K] 4096x2160>23.98p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[4K] 3840x2160>59.94p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[4K] 3840x2160>29.97p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[4K] 3840x2160>29.97p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (AAC)/<[4K] 3840x2160>23.98p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[4K] 3840x2160>23.98p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (AAC)/<[4K] 3840x2160>29.97p, 72Mbps (4:2:0 10-bit LongGOP) (AAC) (HEVC, HLG recording)/<[4K] 3840x2160>23.98p, 72Mbps (4:2:0 10-bit LongGOP) (AAC) (HEVC, HLG recording)/<[Full HD] 1920x1080>59.94p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>59.94p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>29.97p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>29.97p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>23.98p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>23.98p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>59.94p, 28Mbps (4:2:0 8-bit LongGOP) (AAC)/<[Full HD] 1920x1080>29.97p, 20Mbps (4:2:0 8-bit LongGOP) (AAC)/<[Full HD] 1920x1080>23.98p, 24Mbps (4:2:0 8-bit LongGOP) (AAC)【MP4** 50.00Hz】：<[C4K] 4096x2160>50.00p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[C4K] 4096x2160>25.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[4K] 3840x2160>50.00p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[4K] 3840x2160>25.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[4K] 3840x2160>25.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (AAC)/<[4K] 3840x2160>25.00p, 72Mbps (4:2:0 10-bit LongGOP) (AAC) (HEVC, HLG recording)/<[Full HD] 1920x1080>50.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>50.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>25.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>25.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>50.00p, 28Mbps (4:2:0 8-bit LongGOP) (AAC)/<[Full HD] 1920x1080>25.00p, 20Mbps (4:2:0 8-bit LongGOP) (AAC)【MP4** 24.00Hz】：<[C4K] 4096x2160>24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[C4K] 4096x2160>24.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[4K] 3840x2160>24.00p, 400Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[4K] 3840x2160>24.00p, 150Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>24.00p, 200Mbps (4:2:2 10-bit ALL-Intra) (LPCM)/<[Full HD] 1920x1080>24.00p, 100Mbps (4:2:2 10-bit LongGOP) (LPCM) / 100Mbps (4:2:0 8-bit LongGOP) (LPCM)/<[Full HD] 1920x1080>24.00p, 24Mbps (4:2:0 8-bit LongGOP) (AAC)【AVCHD Progressive**AVCHD** 59.94Hz】：<[Full HD] 1920x1080>59.94p, 28Mbps (LongGOP) (Dolby)/<[Full HD] 1920x1080>59.94i, 24Mbps (LongGOP) (Dolby) (Sensor output is 29.97fps)/<[Full HD] 1920x1080>59.94i, 17Mbps (LongGOP) (Dolby) (Sensor output is 59.94fps)/<[Full HD] 1920x1080>23.98p, 24Mbps (LongGOP) (Dolby)【AVCHD Progressive**AVCHD** 50.00Hz】：<[Full HD] 1920x1080>50.00p, 28Mbps (LongGOP) (Dolby)/<[Full HD] 1920x1080>50.00i, 24Mbps (LongGOP) (Dolby) (Sensor output is 25.00fps)/<[Full HD] 1920x1080>50.00i, 17Mbps (LongGOP) (Dolby) (Sensor output is 50.00fps)",
+      "動畫種類": "MOV：H.264/MPEG-4 AVCMP4：H.264/MPEG-4 AVCAVCHD ProgressiveAVCHD",
+      "動畫音效": "立體聲",
+      "訊號轉換器": "12-bit",
+      "雜訊消除": "支援",
+      "AI_描述": "這台相機採用 Sony 4/3 吋（17.3×13.0mm）CMOS 感光元件（有效 1028 萬像素，最大 3680×2760），支援 RAW/JPEG（Fine/Standard）、4:3/3:2/16:9/1:1 多比例與相應解析度，影片可錄製 C4K/4K（4096×2160/3840×2160）最高 60p 的 4:2:0 8-bit LongGOP，以及最高 30p 的 4:2:2 10-bit LongGOP 或 400Mbps ALL‑Intra，Full HD 最快 60p 並提供 10‑bit 4:2:2/ALL‑Intra 選項，涵蓋 MOV/MP4/AVCHD 與 59.94/50/24Hz 多系統，立體聲錄音（LPCM/AAC/Dolby）、12‑bit 訊號轉換與降噪；整體帶來解析度適中的靜態畫質與多比例構圖自由、內錄高位元深與高碼率提供的後期調色與剪輯彈性（含 HEVC/HLG）、以及良好的格式與廣播相容性與檔案管理便利性。"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光多區測光中央偏重平均測光重點測光",
+      "曝光補償": "+/- 5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / Intelligent ISO / 80* / 100* / 160 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800* (C",
+      "白平衡設定": "自動、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "14-bit：最高 11fps（固定焦點）/ 8fps（追蹤對焦）12-bit：最高 12fps（固定焦點）/ 8fps（追蹤對焦）最多連拍 80 張 RAW 檔或 600 張 JPEG",
+      "定時拍攝": "支援",
+      "AI_描述": "这台相机在曝光控制方面提供光圈先决、快门先决与手动曝光（场景模式未标注），具备1/16000至60秒并支持B门的快门范围、包含1728区多段测光/中央偏重/点测等测光、±5EV按1/3EV步进的曝光补偿与AE锁、可±3EV以1/3/2/3/1EV间距进行3/5/7张包围曝光，ISO覆盖Auto/智能ISO及低感80/100*到高感204800*的扩展，白平衡提供自动、日光、阴天/多云、白炽灯、闪光、色温与1–4组自定义并支持补偿与包围，另有2或10秒自拍、定时拍摄与最高11fps（14-bit，固定焦）/12fps（12-bit，固定焦）及追焦8fps的连拍、约80张RAW或600张JPEG的缓存；这些参数在使用中带来从强光到极低照度的宽容度、对复杂光比的良好适应、快速抓拍能力与稳定的色彩控制，但缺少场景预设对初学者可能不够友好。"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、自動防紅眼、強制、強制防紅眼、慢速同步、慢速同步防紅眼、關閉",
+      "外接閃燈": "支援，支援",
+      "閃燈同步模式": "支援前後簾快門",
+      "AI_描述": "该相机在闪光灯方面功能齐全：提供自动、自动防红眼、强制、强制防红眼、慢速同步及慢速同步防红眼，并可关闭闪光，支持外接闪灯且具备前帘与后帘同步；这些设定在弱光下能更可靠地补光、减少红眼，通过慢速同步更好平衡环境光并呈现运动轨迹效果，而外接闪灯兼容性则带来更强、更灵活的控光体验。"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 吋  (162 萬 像素) 觸控式 LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "368 萬像素 EVF 電子觀景器，光學觀景器的準確度為 100%",
+      "播放放大": "16X",
+      "AI_描述": "该相机配备3.0英寸、162万点触控LCD（视野率100%）与368万像素EVF电子取景器（取景准确度100%），并支持16倍回放放大，带来取景与回放均能完整覆盖画面、显示细腻清晰、触控操作便捷，以及通过高倍放大轻松检查对焦与细节的使用体验。"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLF19 專用鋰充電池",
+      "隨機電池及充電器": "DMW-BLF19 專用鋰充電池及專用充電器",
+      "電池壽命": "440 張（CIPA 標準）",
+      "AI_描述": "本機採用DMW-BLF19專用鋰充電池，隨機附同型電池與專用充電器，依CIPA標準單次充電可拍約440張，意味著一般旅拍與日常使用具備不錯的續航與補給便利性，但在長時間連拍、頻繁使用EVF/螢幕或錄影時仍建議備用電池以避免中斷。"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "防塵防水滴",
+      "腳架座材料": "金屬",
+      "機身重量": "580 克",
+      "重量(含電池)": "660 克",
+      "體積": "138.5 x 98.1 x 87.4mm",
+      "AI_描述": "该相机具备防尘防水滴的耐用设计并配备金属脚架座以提升安装稳固性，机身尺寸为138.5×98.1×87.4mm、重量为580克（含电池660克），在户外拍摄时能更好应对风沙和小雨、与三脚架连接更耐用可靠，体积与重量带来较为平衡的携带与握持体验，同时有一定稳重感以提升拍摄稳定性。"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，DMW-RSL1",
+      "隨機軟件": "PHOTOfunSTUDIO 10.0 XESILKYPIX® Developer Studio",
+      "": "規格比拼",
+      "AI_描述": "相机支持通过DMW-RSL1进行遥控快门/远程拍摄，并随附PHOTOfunSTUDIO 10.0 XE与SILKYPIX Developer Studio用于照片管理和RAW后期处理（页面另有规格比拼信息供参考）；这些配置有助于在长曝光、合影或需避免按键震动时获得更稳的拍摄体验，同时在电脑端更高效地导入、整理与调色。"
+    }
+  },
+  "camera_name": "Panasonic Lumix DMC-GH5S",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2019/08/panasonic_2339_1566967074.jpg"
+}

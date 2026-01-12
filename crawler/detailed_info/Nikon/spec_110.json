@@ -1,0 +1,76 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=110",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Nikon CoolPix 775",
+      "廠方定價": "約 HK$ 4,000.00（於 2001 年 10 月更新）",
+      "相機格式": "214 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2001 年 8 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "214 萬像素",
+      "有效像素": "201 萬像素",
+      "感光元件大小": "1 / 2.7 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "1600 x 1200",
+      "解像度選擇": "Full (1600x1200), XGA (1024x768), VGA (640x480)",
+      "壓縮模式": "JPEG (EXIF)",
+      "質素調較": "",
+      "影像比例": "1",
+      "動畫解像度": "15 fps",
+      "動畫種類": "QuickTime Motion JPEG"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "5.8 至 17.4 mm mm",
+      "135 格式焦距": "38 mm 至 115 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "3X",
+      "光圈範圍": "F2.8 ~ 4.9 with macro",
+      "自動對焦情況": "Contrast-detect TTL AF",
+      "正常對焦範圍": "30 cm (11.8 in.) to infinity",
+      "微距對焦範圍": "4 cm (1.6 in.) to infinity"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1 / 4000 至 8 秒，支援 B 快門",
+      "測光模式": "256 格矩陣測光",
+      "曝光補償": "-2EV 至 +2EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "ISO 感光值": "100 equivalent; Auto gain-up function",
+      "白平衡設定": "1) Auto with TTL control, 2) 5-mode Manual, 3) Preset支援手動白平衡設定",
+      "自拍": "支援自拍模式",
+      "連拍": "支援, 16 frames"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "1) Auto Flash, 2) Red-Eye Reduction (lamp type), 3) Anytime Flas",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.5 吋  (110000 像素) low temperature polysilicon TFT LCD with brightness and hue adju 熒光幕",
+      "光學觀景器": "有",
+      "播放放大": "2.5xX"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "Type I CompactFlash(TM) card",
+      "接口": "Power Input/Video Output/Digital Output",
+      "視頻輸出": "NTSL or PAL",
+      "打印協定": "Compliant with Design rule for C"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "Rechargeable Li-ion battery EN-EL1 ; Lithium Battery (2CR5 / DL245)",
+      "隨機電池及充電器": "Regarchargeable EN-EL1",
+      "電池壽命": "Approx. 100 min."
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "185 克",
+      "體積": "3.4 x 2.6 x 1.7"
+    },
+    "其它資料 OTHERS": {
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Nikon CoolPix 775",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/nikond1x_a.jpg"
+}

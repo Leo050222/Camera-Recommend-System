@@ -1,0 +1,88 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=413",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Ricoh Caplio GX",
+      "相機格式": "525 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2004 年 5 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "525 萬像素",
+      "有效像素": "513 萬像素",
+      "感光元件大小": "1/1.8 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "2592 x 1944",
+      "解像度選擇": "2592 x 1944 ; 2048 x 1536 ; 1280 x 960 ; 640 x 480",
+      "壓縮模式": "JPEG (Exif 2.21) DCF, DPOF support",
+      "質素調較": "Fine ; Normal ; NC (非壓縮)",
+      "無壓縮影像格式": "TIFF (MMR system, ITU-T.6)",
+      "影像比例": "1",
+      "動畫解像度": "320 x 240 ; 160 x 120",
+      "動畫種類": "AVI(Open DML Motion JPEG) 有聲短片，每段最長 5 分鐘",
+      "動畫音效": "支援有聲(WAV) 短片"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "7 組 9 片鏡片結構，含 4 枚 ED 超低色散鏡片及 4 枚非球面鏡",
+      "鏡片焦距": "5.8-17.4 mm",
+      "135 格式焦距": "28 mm 至 85 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F2.5（W） - 4.3（T）",
+      "自動對焦情況": "重點自動對焦支援定焦 (snap / 無限遠)畫面任何區域對焦（於微距時）",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "30cm(11.8in.) 至無限遠",
+      "微距對焦範圍": "1 cm",
+      "鏡頭接環": "專用 37mm 配接器",
+      "轉換鏡頭": "DW-4 0.8x 廣角鏡"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 不支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1 / 2000 至 30 秒，不支援 B 快門",
+      "測光模式": "256 區測光�重心偏重平均測光�重點測光",
+      "曝光補償": "-2 EV 至 +2 EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "支援 +/- 0.5 EV",
+      "ISO 感光值": "自動 / 64 / 100 / 200 / 400 / 800 / 1600",
+      "白平衡設定": "自動、日光、陰天、鎢絲燈、光管、白平衡包圍支援手動白平衡設定",
+      "自拍": "支援 10 秒 或 2 秒延時自拍自拍模式",
+      "連拍": "支援",
+      "定時拍攝": "30 秒至 3 小時"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動, 強制開啟, 強制關閉, 慢速同步, 防紅眼",
+      "閃燈範圍": "0.2-5.0m(W), 0.15-2.9m(T)",
+      "外接閃燈": "支援，熱靴",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋  (130,000 像素) Translucent Amorphous Silicon TFT 熒光幕",
+      "光學觀景器": "支援光學觀景器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / MMC",
+      "內存": "16MB",
+      "接口": "PC : USB 1.1 , 視頻輸出",
+      "視頻輸出": "NTSC / PAL 標準規格",
+      "打印協定": "PictBridge,  JPEG (Exif 2.21)、DCF、DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "AA Alkaline (NiMH) x 2 , 專用鋰電池 DB-43",
+      "隨機電池及充電器": "專用鋰電池 DB-43及專用鋰電池充電器",
+      "電池壽命": "340",
+      "支援火牛輸入": "支援"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "機身重量": "205 克",
+      "體積": "113.6 x 29 x 58 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "隨機軟件": "Software CDRICOH Gate L (Launcher Application)DU-10USB DriverWIA driver (for Windows XP)Mounter (for Mac OS 8.6-9.2.2 and Mac OS X 10.1.2-10.3)List EditorAcrobat ReaderDirect XRidoc Desk 2000Lt",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Ricoh Caplio GX",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/ricohcapliog3m_a.jpg"
+}

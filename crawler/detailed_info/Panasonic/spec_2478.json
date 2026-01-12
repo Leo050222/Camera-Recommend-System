@@ -1,0 +1,93 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2478",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix S9",
+      "廠方定價": "約 HK$ 12,900.00（於 2024 年 7 月更新）",
+      "主要賣點": "全片幅2,420 萬像素相位檢測自動對焦支援 MP4 Lite5 軸 6.5 級混合防震6K 超高清攝錄",
+      "相機格式": "2530 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2024 年 5 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2530 萬像素",
+      "有效像素": "2420 萬像素",
+      "感光元件格式": "35mm 全片幅",
+      "感光元件大小": "35.6mm x 23.8mm",
+      "感光元件種類": "CMOS",
+      "最大解像度": "6000 x 4000",
+      "解像度選擇": "When using full-frame lenses / 3:2：6000x4000(L) / 4272x2848(M) / 3024x2016(S) / 12000x8000(XL)* / 8496x5664(LL)* *High Resolution Mode.\r\n5184x3456(6K PHOTO) / 3504x2336(4K PHOTO) / 5984x4000(HLG PHOTO, Full-Res.) / 3232x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 4:3：5328x4000(L) / 3792x2848(M) / 2688x2016(S) / 10656x8000(XL)* / 7552x5664(LL)* *High Resolution Mode.\r\n4992x3744(6K PHOTO) / 3328x2496(4K PHOTO) / 5312x3984(HLG PHOTO, Full-Res.) / 2880x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 16:9：6000x3368(L) / 4272x2400(M) / 3024x1704(S) / 12000x6736(XL)* / 8496x4784(LL)* *High Resolution Mode.\r\n3840x2160(4K PHOTO) / 5888x3312(HLG PHOTO, Full-Res.) / 3840x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 1:1：4000x4000(L) / 2848x2848(M) / 2016x2016(S) / 8000x8000(XL)* / 5664x5664(LL)* *High Resolution Mode.\r\n2880x2880(4K PHOTO) / 4000x4000(HLG PHOTO, Full-Res.) / 2144x2144(HLG PHOTO, 4K-Res.)When using full-frame lenses / 65:24：6000x2208(L)When using full-frame lenses / 2:1：6000x3000(L)When using APS-C lenses / 3:2：3984x2656(L) / 2880x1920(M) / 2064x1376(S) / 3504x2336(4K PHOTO)When using APS-C lenses / 4:3：3536x2656(L) / 2560x1920(M) / 1840x1376(S) / 3328x2496(4K PHOTO)When using APS-C lenses / 16:9：3984x2240(L) / 2880x1624(M) / 1920x1080(S) / 3840x2160(4K PHOTO)When using APS-C lenses / 1:1：2656x2656(L) / 1920x1920(M) / 1376x1376(S) / 2880x2880(4K PHOTO)",
+      "壓縮模式": "JPEG（EXIF 3.0）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 /1:1/65:24/2:1",
+      "動畫解像度": "MOV (*¹) / 59.94Hz / FULL (*HLG is selectable.)[6K] 5952x3968 (3:2)29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[6K] 5952x3136 (17:9)29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[5.9K] 5888x3312 (16:9)29.97p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[C4K] 4096x216029.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[4K] 3840x216029.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[FHD] 1920x1080119.88p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)119.88p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)59.94p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)47.95p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)47.95p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)29.97p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)MOV (*¹) / 59.94Hz / APS-C / PIXEL/PIXEL (*HLG is selectable.)[C4K] 4096x216059.94p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)47.95p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)29.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[4K] 3840x216059.94p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)59.94p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)47.95p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)29.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[3.3K] 3328x2496 (4:3)47.95p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)47.95p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)29.97p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[FHD] 1920x1080119.88p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*119.88p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*59.94p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)47.95p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)47.95p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)29.97p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)29.97p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)23.98p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)23.98p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n*When Image Area of Video is set to APS-C.MOV (*¹) / 59.94Hz / FULL (*HLG is selectable.)[6K] 5952x3968 (3:2)25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n[6K] 5952x3136 (17:9)25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n[5.9K] 5888x3312 (16:9)25.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n[C4K] 4096x216025.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n[4K] 3840x216025.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n[FHD] 1920x1080100.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)100.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)50.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)50.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)25.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)MOV (*¹) / 50.00Hz / APS-C / PIXEL/PIXEL (*HLG is selectable.)[C4K] 4096x216050.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)25.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[4K] 3840x216050.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)25.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[3.3K] 3328x2496 (4:3)50.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)50.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)25.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[FHD] 1920x1080100.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)*100.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)*50.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)50.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)25.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)25.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)\r\n*When Image Area of Video is set to APS-C.MOV (*¹) / 24.00Hz / FULL (*HLG is selectable.)[6K] 5952x3968 (3:2)24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[6K] 5952x3136 (17:9)24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[5.9K] 5888x3312 (16:9)24.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[C4K] 4096x216024.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[4K] 3840x216024.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[FHD] 1920x108048.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)48.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)24.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)MOV (*¹) / 24.00Hz / APS-C / PIXEL/PIXEL (*HLG is selectable.)[C4K] 4096x216048.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)48.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)24.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[4K] 3840x216048.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)48.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)24.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[3.3K] 3328x2496 (4:3)48.00p, 200Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)48.00p, 200Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)24.00p, 150Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 150Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)[FHD] 1920x108048.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)48.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)24.00p, 100Mbps (4:2:2 10-bit LongGOP) (H.264/MPEG-4 AVC, LPCM)24.00p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, LPCM)MP4(Lite) (*¹) / 59.94Hz / FULL[3.8K] 3840x2560 (3:2)29.97p, 50Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.MP4(Lite) (*¹) / 59.94Hz / APS-C / PIXEL/PIXEL[3.8K] 3840x2560 (3:2)29.97p, 50Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.MP4(Lite) (*¹) / 50.00Hz / FULL[3.8K] 3840x2560 (3:2)29.97p, 50Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.MP4(Lite) (*¹) / 50.00Hz / APS-C / PIXEL/PIXEL[3.8K] 3840x2560 (3:2)29.97p, 50Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.MP4 (*¹) / 59.94Hz / FULL[4K] 3840x216029.97p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.23.98p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.29.97p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)23.98p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)[FHD] 1920x108059.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4 (*¹) / 59.94Hz / APS-C / PIXEL/PIXEL[4K] 3840x216059.94p, 100Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.29.97p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.23.98p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.29.97p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)23.98p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)[FHD] 1920x108059.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4 (*¹) / 50.00Hz / FULL[4K] 3840x216025.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)[FHD] 1920x108050.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)MP4 (*¹) / 50.00Hz / APS-C / PIXEL/PIXEL[4K] 3840x216050.00p, 100Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.25.00p, 72Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, AAC) *HLG is selectable.25.00p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)[FHD] 1920x108050.00p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)25.00p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)",
+      "動畫種類": "MOV: H.264/MPEG-4 AVC, H.265/HEVCMP4: H.264/MPEG-4 AVC, H.265/HEVCMP4(Lite): H.265/HEVC",
+      "動畫音效": "MOV: LPCM (2ch 48kHz/24-bit, 96kHz/24-bit)MP4: AAC (2ch 48kHz/16-bit)MP4(Lite): AAC (2ch 48kHz/16-bit)",
+      "訊號轉換器": "14-bit",
+      "雜訊消除": "支援",
+      "防手震功能": "5 軸 Dual IS 2"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "視鏡頭而定",
+      "鏡片焦距": "視鏡頭而定",
+      "135 格式焦距": "視鏡頭而定",
+      "變焦能力": "視鏡頭而定",
+      "數碼變焦": "視鏡頭而定",
+      "光圈範圍": "視鏡頭而定",
+      "焦距變換比率": "1 倍",
+      "自動對焦情況": "779 點混合式自動對焦點追蹤對焦全區域自動對焦區域（水平／垂直）區域1 區（自選／縮放）微定位（支援全區域觸控）自動主體偵測（人體／臉孔／眼睛／動物 + 人體／汽車／電單車）",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "視鏡頭而定",
+      "微距對焦範圍": "視鏡頭而定",
+      "鏡頭接環": "L 接環"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光高光偏重測光中央偏重平均測光重點測光",
+      "曝光補償": "+/- 5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / 50* / 100 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800*（*延伸感光度）",
+      "白平衡設定": "自動、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "電子快門：最高 30fps最多連拍超過 200 張 RAW 檔或超過 200 張 RAW + JPEG 或超過 200 張 JPEG",
+      "定時拍攝": "支援"
+    },
+    "閃光燈 FLASHES": {
+      "外接閃燈": "支援，不支援",
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3\" 觸控式、3:2 比例 吋  (184 萬 像素) 多角度觸控屏幕 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器",
+      "播放放大": "16X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC（兼容 UHS-I、UHS-II）",
+      "接口": "USB Type-C (USB 10Gbps)、3.5mm 收音咪、Micro HDMI（Type D）",
+      "視頻輸出": "Micro HDMI（Type D）",
+      "打印協定": "PictBridge, DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLK22 專用鋰離子充電池",
+      "隨機電池及充電器": "DMW-BLK22 專用鋰離子充電池",
+      "電池壽命": "470 張（CIPA 標準）",
+      "支援火牛輸入": "DMW-DCC18 交流電轉換器（額外銷售）"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "403 克",
+      "重量(含電池)": "786 克",
+      "體積": "126 x 73.9 x 46.7mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，DMW-SHGR2 攝錄手柄",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Panasonic Lumix S9",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2025/05/panasonic_2518_1747180734.jpg"
+}

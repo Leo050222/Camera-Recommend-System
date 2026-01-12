@@ -1,0 +1,1501 @@
+﻿query_id,rank,camera
+q0001,1,Ricoh CX6
+q0001,2,Ricoh CX5
+q0001,3,Ricoh CX4
+q0001,4,Ricoh CX3
+q0001,5,Ricoh CX2
+q0001,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0002,1,Sigma DP1 Merrill
+q0002,2,Sigma sd Quattro H
+q0002,3,Sony A9
+q0002,4,Fujifilm GFX 50S
+q0002,5,Hasselblad X1D II 50C
+q0002,6,Fujifilm GFX 50S II
+q0003,1,Ricoh CX6
+q0003,2,Ricoh CX5
+q0003,3,Ricoh CX4
+q0003,4,Ricoh CX3
+q0003,5,Ricoh CX2
+q0003,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0004,1,Ricoh CX6
+q0004,2,Ricoh CX5
+q0004,3,Ricoh CX4
+q0004,4,Ricoh CX3
+q0004,5,Ricoh CX2
+q0004,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0005,1,Ricoh CX6
+q0005,2,Ricoh CX5
+q0005,3,Ricoh CX4
+q0005,4,Ricoh CX3
+q0005,5,Ricoh CX2
+q0005,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0006,1,Ricoh CX6
+q0006,2,Ricoh CX5
+q0006,3,Ricoh CX4
+q0006,4,Ricoh CX3
+q0006,5,Ricoh CX2
+q0006,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0007,1,Sony FX30
+q0007,2,Hasselblad H5D-50c
+q0007,3,Fujifilm GFX 50S II
+q0007,4,Nikon D850
+q0007,5,Canon Cinema EOS C50
+q0007,6,Sony A7R III A
+q0008,1,Nikon Z9
+q0008,2,Sony A1 II
+q0008,3,Fujifilm X-H2
+q0008,4,Hasselblad X2D 100C
+q0008,5,Sony FX30
+q0008,6,Sony A7 IV
+q0009,1,Sony A7R III
+q0009,2,Sony A9 III
+q0009,3,Hasselblad Stellar
+q0009,4,Fujifilm GFX 100
+q0009,5,Sony A9 II
+q0009,6,Sony A7 III
+q0010,1,Ricoh CX6
+q0010,2,Ricoh CX5
+q0010,3,Ricoh CX4
+q0010,4,Ricoh CX3
+q0010,5,Ricoh CX2
+q0010,6,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0011,1,Ricoh GXR / RICOH LENS S10
+q0011,2,Ricoh GXR / RICOH LENS P10
+q0011,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0011,4,Ricoh GXR / GXR Mount A12
+q0011,5,Panasonic Lumix DC-S5D
+q0011,6,Panasonic Lumix DC-S1R
+q0012,1,Ricoh GXR / RICOH LENS S10
+q0012,2,Ricoh GXR / RICOH LENS P10
+q0012,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0012,4,Ricoh GXR / GXR Mount A12
+q0012,5,Panasonic Lumix DC-S5D
+q0012,6,Panasonic Lumix DC-S1R
+q0013,1,Ricoh GXR / RICOH LENS S10
+q0013,2,Ricoh GXR / RICOH LENS P10
+q0013,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0013,4,Ricoh GXR / GXR Mount A12
+q0013,5,Panasonic Lumix DC-S5D
+q0013,6,Panasonic Lumix DC-S1R
+q0014,1,Ricoh GXR / RICOH LENS S10
+q0014,2,Ricoh GXR / RICOH LENS P10
+q0014,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0014,4,Ricoh GXR / GXR Mount A12
+q0014,5,Panasonic Lumix DC-S5D
+q0014,6,Panasonic Lumix DC-S1R
+q0015,1,Ricoh GXR / RICOH LENS S10
+q0015,2,Ricoh GXR / RICOH LENS P10
+q0015,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0015,4,Ricoh GXR / GXR Mount A12
+q0015,5,Panasonic Lumix DC-S5D
+q0015,6,Panasonic Lumix DC-S1R
+q0016,1,Ricoh GXR / RICOH LENS S10
+q0016,2,Ricoh GXR / RICOH LENS P10
+q0016,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0016,4,Ricoh GXR / GXR Mount A12
+q0016,5,Panasonic Lumix DC-S5D
+q0016,6,Panasonic Lumix DC-S1R
+q0017,1,Ricoh GXR / RICOH LENS S10
+q0017,2,Ricoh GXR / RICOH LENS P10
+q0017,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0017,4,Ricoh GXR / GXR Mount A12
+q0017,5,Panasonic Lumix DC-S5D
+q0017,6,Panasonic Lumix DC-S1R
+q0018,1,Ricoh GXR / RICOH LENS S10
+q0018,2,Ricoh GXR / RICOH LENS P10
+q0018,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0018,4,Ricoh GXR / GXR Mount A12
+q0018,5,Panasonic Lumix DC-S5D
+q0018,6,Panasonic Lumix DC-S1R
+q0019,1,Ricoh GXR / RICOH LENS S10
+q0019,2,Ricoh GXR / RICOH LENS P10
+q0019,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0019,4,Ricoh GXR / GXR Mount A12
+q0019,5,Panasonic Lumix DC-S5D
+q0019,6,Panasonic Lumix DC-S1R
+q0020,1,Ricoh GXR / RICOH LENS S10
+q0020,2,Ricoh GXR / RICOH LENS P10
+q0020,3,Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5
+q0020,4,Ricoh GXR / GXR Mount A12
+q0020,5,Panasonic Lumix DC-S5D
+q0020,6,Panasonic Lumix DC-S1R
+q0021,1,Sony ZV-E10 II
+q0021,2,Sony ZV-E10
+q0021,3,Sony ZV-E1
+q0021,4,Sony ZV-1F
+q0021,5,Sony ZV-1 II
+q0021,6,Sony ZV-1
+q0022,1,Sony ZV-E10 II
+q0022,2,Sony ZV-E10
+q0022,3,Sony ZV-E1
+q0022,4,Sony ZV-1F
+q0022,5,Sony ZV-1 II
+q0022,6,Sony ZV-1
+q0023,1,Fujifilm X-E5
+q0023,2,Leica M10
+q0023,3,Nikon Z6III
+q0023,4,Nikon D750
+q0023,5,Leica M Typ240
+q0023,6,Leica M10 Monochrom
+q0024,1,Leica M-D Typ 262
+q0024,2,OM System E-M1 Mark III Astro
+q0024,3,Olympus OM-D E-M1 Mark III
+q0024,4,Nikon Z6II
+q0024,5,Nikon Z6
+q0024,6,Panasonic Lumix S1 IIE
+q0025,1,Sony ZV-E10 II
+q0025,2,Sony ZV-E10
+q0025,3,Sony ZV-E1
+q0025,4,Sony ZV-1F
+q0025,5,Sony ZV-1 II
+q0025,6,Sony ZV-1
+q0026,1,Sony ZV-E10 II
+q0026,2,Sony ZV-E10
+q0026,3,Sony ZV-E1
+q0026,4,Sony ZV-1F
+q0026,5,Sony ZV-1 II
+q0026,6,Sony ZV-1
+q0027,1,Leica M10-R
+q0027,2,Pentax KP
+q0027,3,Leica M-Monochrom
+q0027,4,Fujifilm X-E5
+q0027,5,Panasonic Lumix DC-ZS99 / TZ99
+q0027,6,Sony RX1R III
+q0028,1,Sony ZV-E10 II
+q0028,2,Sony ZV-E10
+q0028,3,Sony ZV-E1
+q0028,4,Sony ZV-1F
+q0028,5,Sony ZV-1 II
+q0028,6,Sony ZV-1
+q0029,1,Nikon Z6III
+q0029,2,Panasonic Lumix DC-ZS99 / TZ99
+q0029,3,Leica M Typ240
+q0029,4,Fujifilm X-Pro3
+q0029,5,Leica Q2 Monochrom
+q0029,6,Nikon D7500
+q0030,1,Sony ZV-E10 II
+q0030,2,Sony ZV-E10
+q0030,3,Sony ZV-E1
+q0030,4,Sony ZV-1F
+q0030,5,Sony ZV-1 II
+q0030,6,Sony ZV-1
+q0031,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0031,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0031,3,Ricoh GR IV
+q0031,4,Ricoh GR III HDF
+q0031,5,Ricoh GR III
+q0031,6,Ricoh GR II
+q0032,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0032,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0032,3,Ricoh GR IV
+q0032,4,Ricoh GR III HDF
+q0032,5,Ricoh GR III
+q0032,6,Ricoh GR II
+q0033,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0033,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0033,3,Ricoh GR IV
+q0033,4,Ricoh GR III HDF
+q0033,5,Ricoh GR III
+q0033,6,Ricoh GR II
+q0034,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0034,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0034,3,Ricoh GR IV
+q0034,4,Ricoh GR III HDF
+q0034,5,Ricoh GR III
+q0034,6,Ricoh GR II
+q0035,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0035,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0035,3,Ricoh GR IV
+q0035,4,Ricoh GR III HDF
+q0035,5,Ricoh GR III
+q0035,6,Ricoh GR II
+q0036,1,Olympus OM-D E-M1 Mark III
+q0036,2,OM System OM-1
+q0036,3,Nikon D7500
+q0036,4,Olympus OM-D E-M1
+q0036,5,Canon EOS 6D Mark II
+q0036,6,Olympus OM-D E-M1 Mark II
+q0037,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0037,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0037,3,Ricoh GR IV
+q0037,4,Ricoh GR III HDF
+q0037,5,Ricoh GR III
+q0037,6,Ricoh GR II
+q0038,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0038,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0038,3,Ricoh GR IV
+q0038,4,Ricoh GR III HDF
+q0038,5,Ricoh GR III
+q0038,6,Ricoh GR II
+q0039,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0039,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0039,3,Ricoh GR IV
+q0039,4,Ricoh GR III HDF
+q0039,5,Ricoh GR III
+q0039,6,Ricoh GR II
+q0040,1,Olympus OM-D E-M1 Mark II
+q0040,2,Olympus OM-D E-M1 Mark III
+q0040,3,Sigma fp L
+q0040,4,OM System OM-1 Mark II
+q0040,5,Canon EOS 90D
+q0040,6,OM System OM-1
+q0041,1,Sony Cyber-shot DSC-HX95
+q0041,2,Pentax K-3 II
+q0041,3,Sony Cyber-shot DSC-HX99
+q0041,4,Nikon 1 J5
+q0041,5,Sony Cyber-shot DSC-RX10 IV
+q0041,6,Ricoh GR
+q0042,1,Nikon D810A
+q0042,2,Sigma sd Quattro H
+q0042,3,Sigma sd Quattro
+q0042,4,Sigma dp3 Quattro
+q0042,5,Sigma dp2 Quattro
+q0042,6,Sigma dp1 Quattro
+q0043,1,Nikon D810A
+q0043,2,Sigma sd Quattro H
+q0043,3,Sigma sd Quattro
+q0043,4,Sigma dp3 Quattro
+q0043,5,Sigma dp2 Quattro
+q0043,6,Sigma dp1 Quattro
+q0044,1,Nikon D810A
+q0044,2,Sigma sd Quattro H
+q0044,3,Sigma sd Quattro
+q0044,4,Sigma dp3 Quattro
+q0044,5,Sigma dp2 Quattro
+q0044,6,Sigma dp1 Quattro
+q0045,1,Nikon D810A
+q0045,2,Sigma sd Quattro H
+q0045,3,Sigma sd Quattro
+q0045,4,Sigma dp3 Quattro
+q0045,5,Sigma dp2 Quattro
+q0045,6,Sigma dp1 Quattro
+q0046,1,Nikon D810A
+q0046,2,Sigma sd Quattro H
+q0046,3,Sigma sd Quattro
+q0046,4,Sigma dp3 Quattro
+q0046,5,Sigma dp2 Quattro
+q0046,6,Sigma dp1 Quattro
+q0047,1,Nikon D810A
+q0047,2,Sigma sd Quattro H
+q0047,3,Sigma sd Quattro
+q0047,4,Sigma dp3 Quattro
+q0047,5,Sigma dp2 Quattro
+q0047,6,Sigma dp1 Quattro
+q0048,1,Nikon D810A
+q0048,2,Sigma sd Quattro H
+q0048,3,Sigma sd Quattro
+q0048,4,Sigma dp3 Quattro
+q0048,5,Sigma dp2 Quattro
+q0048,6,Sigma dp1 Quattro
+q0049,1,Nikon D810A
+q0049,2,Sigma sd Quattro H
+q0049,3,Sigma sd Quattro
+q0049,4,Sigma dp3 Quattro
+q0049,5,Sigma dp2 Quattro
+q0049,6,Sigma dp1 Quattro
+q0050,1,Nikon D810A
+q0050,2,Sigma sd Quattro H
+q0050,3,Sigma sd Quattro
+q0050,4,Sigma dp3 Quattro
+q0050,5,Sigma dp2 Quattro
+q0050,6,Sigma dp1 Quattro
+q0051,1,Ricoh CX5
+q0051,2,Fujifilm GFX100S II
+q0051,3,Leica SL3-S
+q0051,4,Nikon Coolpix P1000
+q0051,5,Leica M-P [Typ240]
+q0051,6,Sony Cyber-shot DSC-HX95
+q0052,1,Nikon D810A
+q0052,2,OM System E-M1 Mark III Astro
+q0052,3,Sigma sd Quattro H
+q0052,4,Sigma sd Quattro
+q0052,5,Sigma dp3 Quattro
+q0052,6,Sigma dp2 Quattro
+q0053,1,Nikon D810A
+q0053,2,OM System E-M1 Mark III Astro
+q0053,3,Sigma sd Quattro H
+q0053,4,Sigma sd Quattro
+q0053,5,Sigma dp3 Quattro
+q0053,6,Sigma dp2 Quattro
+q0054,1,Nikon D810A
+q0054,2,OM System E-M1 Mark III Astro
+q0054,3,Sigma sd Quattro H
+q0054,4,Sigma sd Quattro
+q0054,5,Sigma dp3 Quattro
+q0054,6,Sigma dp2 Quattro
+q0055,1,Nikon D810A
+q0055,2,OM System E-M1 Mark III Astro
+q0055,3,Sigma sd Quattro H
+q0055,4,Sigma sd Quattro
+q0055,5,Sigma dp3 Quattro
+q0055,6,Sigma dp2 Quattro
+q0056,1,Nikon Coolpix P330
+q0056,2,Sony RX1R III
+q0056,3,Nikon D7500
+q0056,4,Ricoh CX4
+q0056,5,Panasonic Lumix DMC-FZ70
+q0056,6,Leica M10 Monochrom
+q0057,1,Sony Cyber-shot DSC-RX10 IV
+q0057,2,Leica M10
+q0057,3,Fujifilm X-Pro3
+q0057,4,Fujifilm X30
+q0057,5,Leica M11
+q0057,6,Panasonic Lumix DMC-ZS45 / TZ57
+q0058,1,Olympus E-5
+q0058,2,Leica M11-D
+q0058,3,Fujifilm GFX 50S II
+q0058,4,Nikon 1 V3
+q0058,5,Panasonic Lumix DC-G100D
+q0058,6,Olympus SZ-30MR
+q0059,1,Nikon D810A
+q0059,2,OM System E-M1 Mark III Astro
+q0059,3,Sigma sd Quattro H
+q0059,4,Sigma sd Quattro
+q0059,5,Sigma dp3 Quattro
+q0059,6,Sigma dp2 Quattro
+q0060,1,Panasonic Lumix DMC-ZS40 / TZ60
+q0060,2,Leica V-Lux 4
+q0060,3,Nikon Coolpix P520
+q0060,4,Panasonic Lumix DMC-FZ70
+q0060,5,Sony Cyber-shot DSC-RX10 IV
+q0060,6,Sony FX2
+q0061,1,Sony A7R V
+q0061,2,Sony A7R IV A
+q0061,3,Sony A7R IV
+q0061,4,Sony A7R III A
+q0061,5,Sony A7R III
+q0061,6,Pentax K-1 II
+q0062,1,Sony A7R V
+q0062,2,Sony A7R IV A
+q0062,3,Sony A7R IV
+q0062,4,Sony A7R III A
+q0062,5,Sony A7R III
+q0062,6,Pentax K-1 II
+q0063,1,Panasonic Lumix GH7
+q0063,2,Panasonic Lumix DMC-GH5
+q0063,3,Panasonic Lumix DC-GH5 II
+q0063,4,Panasonic Lumix DMC-GH4
+q0063,5,Panasonic Lumix DMC-GH5S
+q0063,6,Panasonic Lumix DC-S1H
+q0064,1,Sony A7R V
+q0064,2,Sony A7R IV A
+q0064,3,Sony A7R IV
+q0064,4,Sony A7R III A
+q0064,5,Sony A7R III
+q0064,6,Pentax K-1 II
+q0065,1,Sony A7R V
+q0065,2,Sony A7R IV A
+q0065,3,Sony A7R IV
+q0065,4,Sony A7R III A
+q0065,5,Sony A7R III
+q0065,6,Pentax K-1 II
+q0066,1,Sony A7R V
+q0066,2,Sony A7R IV A
+q0066,3,Sony A7R IV
+q0066,4,Sony A7R III A
+q0066,5,Sony A7R III
+q0066,6,Pentax K-1 II
+q0067,1,Sony A7R V
+q0067,2,Sony A7R IV A
+q0067,3,Sony A7R IV
+q0067,4,Sony A7R III A
+q0067,5,Sony A7R III
+q0067,6,Pentax K-1 II
+q0068,1,Sony A7R V
+q0068,2,Sony A7R IV A
+q0068,3,Sony A7R IV
+q0068,4,Sony A7R III A
+q0068,5,Sony A7R III
+q0068,6,Pentax K-1 II
+q0069,1,Sony A7R V
+q0069,2,Sony A7R IV A
+q0069,3,Sony A7R IV
+q0069,4,Sony A7R III A
+q0069,5,Sony A7R III
+q0069,6,Pentax K-1 II
+q0070,1,Sony A7R V
+q0070,2,Sony A7R IV A
+q0070,3,Sony A7R IV
+q0070,4,Sony A7R III A
+q0070,5,Sony A7R III
+q0070,6,Pentax K-1 II
+q0071,1,GoPro Hero7 Silver
+q0071,2,OM System Tough TG-7
+q0071,3,GoPro Hero4 Session
+q0071,4,Panasonic Lumix DMC-FT7 / TS7
+q0071,5,Ricoh WG-30
+q0071,6,Olympus Tough TG-6
+q0072,1,Fujifilm X-H2S
+q0072,2,Pentax WG-1000
+q0072,3,Ricoh PX
+q0072,4,DJI Osmo Action 5 Pro
+q0072,5,Nikon Coolpix W300
+q0072,6,Nikon D4s
+q0073,1,Sony HDR-AS300R
+q0073,2,Sony FDR-X3000
+q0073,3,Sony Cyber-shot DSC-RX0 II
+q0073,4,Sony Cyber-shot DSC-RX0
+q0073,5,Ricoh WG-M2
+q0073,6,Ricoh WG-M1
+q0074,1,Sony HDR-AS300R
+q0074,2,Sony FDR-X3000
+q0074,3,Sony Cyber-shot DSC-RX0 II
+q0074,4,Sony Cyber-shot DSC-RX0
+q0074,5,Ricoh WG-M2
+q0074,6,Ricoh WG-M1
+q0075,1,Sony HDR-AS300R
+q0075,2,Sony FDR-X3000
+q0075,3,Sony Cyber-shot DSC-RX0 II
+q0075,4,Sony Cyber-shot DSC-RX0
+q0075,5,Ricoh WG-M2
+q0075,6,Ricoh WG-M1
+q0076,1,Sony HDR-AS300R
+q0076,2,Sony FDR-X3000
+q0076,3,Sony Cyber-shot DSC-RX0 II
+q0076,4,Sony Cyber-shot DSC-RX0
+q0076,5,Ricoh WG-M2
+q0076,6,Ricoh WG-M1
+q0077,1,Sony HDR-AS300R
+q0077,2,Sony FDR-X3000
+q0077,3,Sony Cyber-shot DSC-RX0 II
+q0077,4,Sony Cyber-shot DSC-RX0
+q0077,5,Ricoh WG-M2
+q0077,6,Ricoh WG-M1
+q0078,1,Sony HDR-AS300R
+q0078,2,Sony FDR-X3000
+q0078,3,Sony Cyber-shot DSC-RX0 II
+q0078,4,Sony Cyber-shot DSC-RX0
+q0078,5,Ricoh WG-M2
+q0078,6,Ricoh WG-M1
+q0079,1,Sony HDR-AS300R
+q0079,2,Sony FDR-X3000
+q0079,3,Sony Cyber-shot DSC-RX0 II
+q0079,4,Sony Cyber-shot DSC-RX0
+q0079,5,Ricoh WG-M2
+q0079,6,Ricoh WG-M1
+q0080,1,Sony HDR-AS300R
+q0080,2,Sony FDR-X3000
+q0080,3,Sony Cyber-shot DSC-RX0 II
+q0080,4,Sony Cyber-shot DSC-RX0
+q0080,5,Ricoh WG-M2
+q0080,6,Ricoh WG-M1
+q0081,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0081,2,Sony Cyber-shot DSC-RX100 VII
+q0081,3,Sony Cyber-shot DSC-RX100 VI
+q0081,4,Sony Cyber-shot DSC-RX100 VA
+q0081,5,Sony Cyber-shot DSC-RX10 IV
+q0081,6,Sony Cyber-shot DSC-RX10 III
+q0082,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0082,2,Sony Cyber-shot DSC-RX100 VII
+q0082,3,Sony Cyber-shot DSC-RX100 VI
+q0082,4,Sony Cyber-shot DSC-RX100 VA
+q0082,5,Sony Cyber-shot DSC-RX10 IV
+q0082,6,Sony Cyber-shot DSC-RX10 III
+q0083,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0083,2,Sony Cyber-shot DSC-RX100 VII
+q0083,3,Sony Cyber-shot DSC-RX100 VI
+q0083,4,Sony Cyber-shot DSC-RX100 VA
+q0083,5,Sony Cyber-shot DSC-RX10 IV
+q0083,6,Sony Cyber-shot DSC-RX10 III
+q0084,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0084,2,Sony Cyber-shot DSC-RX100 VII
+q0084,3,Sony Cyber-shot DSC-RX100 VI
+q0084,4,Sony Cyber-shot DSC-RX100 VA
+q0084,5,Sony Cyber-shot DSC-RX10 IV
+q0084,6,Sony Cyber-shot DSC-RX10 III
+q0085,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0085,2,Sony Cyber-shot DSC-RX100 VII
+q0085,3,Sony Cyber-shot DSC-RX100 VI
+q0085,4,Sony Cyber-shot DSC-RX100 VA
+q0085,5,Sony Cyber-shot DSC-RX10 IV
+q0085,6,Sony Cyber-shot DSC-RX10 III
+q0086,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0086,2,Sony Cyber-shot DSC-RX100 VII
+q0086,3,Sony Cyber-shot DSC-RX100 VI
+q0086,4,Sony Cyber-shot DSC-RX100 VA
+q0086,5,Sony Cyber-shot DSC-RX10 IV
+q0086,6,Sony Cyber-shot DSC-RX10 III
+q0087,1,GoPro Hero+ LCD
+q0087,2,Olympus E-PL3 (PEN lite)
+q0087,3,Sony ZV-1F
+q0087,4,Leica TL
+q0087,5,Leica D-Lux 6
+q0087,6,Canon PowerShot ZOOM
+q0088,1,Sony ZV-E1
+q0088,2,Panasonic Lumix DMC-ZS50 / TZ70
+q0088,3,Sony ZV-1F
+q0088,4,Sigma DP3 Merrill
+q0088,5,Olympus E-5
+q0088,6,Panasonic Lumix DC-S5D
+q0089,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0089,2,Sony Cyber-shot DSC-RX100 VII
+q0089,3,Sony Cyber-shot DSC-RX100 VI
+q0089,4,Sony Cyber-shot DSC-RX100 VA
+q0089,5,Sony Cyber-shot DSC-RX10 IV
+q0089,6,Sony Cyber-shot DSC-RX10 III
+q0090,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0090,2,Sony Cyber-shot DSC-RX100 VII
+q0090,3,Sony Cyber-shot DSC-RX100 VI
+q0090,4,Sony Cyber-shot DSC-RX100 VA
+q0090,5,Sony Cyber-shot DSC-RX10 IV
+q0090,6,Sony Cyber-shot DSC-RX10 III
+q0091,1,Nikon D7200
+q0091,2,Nikon D7100
+q0091,3,Nikon D3500
+q0091,4,Nikon D3400
+q0091,5,Nikon D3300
+q0091,6,Nikon D3200
+q0092,1,Nikon D7200
+q0092,2,Nikon D7100
+q0092,3,Nikon D3500
+q0092,4,Nikon D3400
+q0092,5,Nikon D3300
+q0092,6,Nikon D3200
+q0093,1,Nikon D7200
+q0093,2,Nikon D7100
+q0093,3,Nikon D3500
+q0093,4,Nikon D3400
+q0093,5,Nikon D3300
+q0093,6,Nikon D3200
+q0094,1,Nikon D7200
+q0094,2,Nikon D7100
+q0094,3,Nikon D3500
+q0094,4,Nikon D3400
+q0094,5,Nikon D3300
+q0094,6,Nikon D3200
+q0095,1,Nikon D7200
+q0095,2,Nikon D7100
+q0095,3,Nikon D3500
+q0095,4,Nikon D3400
+q0095,5,Nikon D3300
+q0095,6,Nikon D3200
+q0096,1,Nikon D7200
+q0096,2,Nikon D7100
+q0096,3,Nikon D3500
+q0096,4,Nikon D3400
+q0096,5,Nikon D3300
+q0096,6,Nikon D3200
+q0097,1,Nikon D7200
+q0097,2,Nikon D7100
+q0097,3,Nikon D3500
+q0097,4,Nikon D3400
+q0097,5,Nikon D3300
+q0097,6,Nikon D3200
+q0098,1,Nikon D7200
+q0098,2,Nikon D7100
+q0098,3,Nikon D3500
+q0098,4,Nikon D3400
+q0098,5,Nikon D3300
+q0098,6,Nikon D3200
+q0099,1,Nikon D7200
+q0099,2,Nikon D7100
+q0099,3,Nikon D3500
+q0099,4,Nikon D3400
+q0099,5,Nikon D3300
+q0099,6,Nikon D3200
+q0100,1,Nikon D7200
+q0100,2,Nikon D7100
+q0100,3,Nikon D3500
+q0100,4,Nikon D3400
+q0100,5,Nikon D3300
+q0100,6,Nikon D3200
+q0101,1,Leica SL3-S
+q0101,2,Leica SL3
+q0101,3,Leica SL2-S
+q0101,4,Leica SL2
+q0101,5,Leica SL Typ 601
+q0101,6,Leica S3
+q0102,1,Leica SL3-S
+q0102,2,Leica SL3
+q0102,3,Leica SL2-S
+q0102,4,Leica SL2
+q0102,5,Leica SL Typ 601
+q0102,6,Leica S3
+q0103,1,Leica SL3-S
+q0103,2,Leica SL3
+q0103,3,Leica SL2-S
+q0103,4,Leica SL2
+q0103,5,Leica SL Typ 601
+q0103,6,Leica S3
+q0104,1,Leica SL3-S
+q0104,2,Leica SL3
+q0104,3,Leica SL2-S
+q0104,4,Leica SL2
+q0104,5,Leica SL Typ 601
+q0104,6,Leica S3
+q0105,1,Leica SL3-S
+q0105,2,Leica SL3
+q0105,3,Leica SL2-S
+q0105,4,Leica SL2
+q0105,5,Leica SL Typ 601
+q0105,6,Leica S3
+q0106,1,Leica SL3-S
+q0106,2,Leica SL3
+q0106,3,Leica SL2-S
+q0106,4,Leica SL2
+q0106,5,Leica SL Typ 601
+q0106,6,Leica S3
+q0107,1,Leica SL3-S
+q0107,2,Leica SL3
+q0107,3,Leica SL2-S
+q0107,4,Leica SL2
+q0107,5,Leica SL Typ 601
+q0107,6,Leica S3
+q0108,1,Sigma dp0 Quattro
+q0108,2,Sigma DP3 Merrill
+q0108,3,Sigma dp2 Quattro
+q0108,4,Sigma sd Quattro
+q0108,5,Sigma DP1 Merrill
+q0108,6,Sigma fp L
+q0109,1,Sigma sd Quattro
+q0109,2,Sigma DP1 Merrill
+q0109,3,Sigma fp
+q0109,4,Sigma DP2 Merrill
+q0109,5,Sony RX1R III
+q0109,6,Sigma dp0 Quattro
+q0110,1,Leica SL3-S
+q0110,2,Leica SL3
+q0110,3,Leica SL2-S
+q0110,4,Leica SL2
+q0110,5,Leica SL Typ 601
+q0110,6,Leica S3
+q0111,1,Olympus XZ-2
+q0111,2,Olympus XZ-1
+q0111,3,Olympus VR-340
+q0111,4,Olympus VR-310
+q0111,5,Olympus VG-160
+q0111,6,Olympus VG-140
+q0112,1,Olympus XZ-2
+q0112,2,Olympus XZ-1
+q0112,3,Olympus VR-340
+q0112,4,Olympus VR-310
+q0112,5,Olympus VG-160
+q0112,6,Olympus VG-140
+q0113,1,Olympus XZ-2
+q0113,2,Olympus XZ-1
+q0113,3,Olympus VR-340
+q0113,4,Olympus VR-310
+q0113,5,Olympus VG-160
+q0113,6,Olympus VG-140
+q0114,1,Olympus XZ-2
+q0114,2,Olympus XZ-1
+q0114,3,Olympus VR-340
+q0114,4,Olympus VR-310
+q0114,5,Olympus VG-160
+q0114,6,Olympus VG-140
+q0115,1,Pentax K-3 III
+q0115,2,Olympus OM-D E-M1 Mark III
+q0115,3,Fujifilm X-E5
+q0115,4,Olympus OM-D E-M10 Mark IV
+q0115,5,Leica M-P [Typ240]
+q0115,6,Leica M11-P
+q0116,1,Olympus XZ-2
+q0116,2,Olympus XZ-1
+q0116,3,Olympus VR-340
+q0116,4,Olympus VR-310
+q0116,5,Olympus VG-160
+q0116,6,Olympus VG-140
+q0117,1,Olympus XZ-2
+q0117,2,Olympus XZ-1
+q0117,3,Olympus VR-340
+q0117,4,Olympus VR-310
+q0117,5,Olympus VG-160
+q0117,6,Olympus VG-140
+q0118,1,Olympus XZ-2
+q0118,2,Olympus XZ-1
+q0118,3,Olympus VR-340
+q0118,4,Olympus VR-310
+q0118,5,Olympus VG-160
+q0118,6,Olympus VG-140
+q0119,1,Olympus XZ-2
+q0119,2,Olympus XZ-1
+q0119,3,Olympus VR-340
+q0119,4,Olympus VR-310
+q0119,5,Olympus VG-160
+q0119,6,Olympus VG-140
+q0120,1,Olympus XZ-2
+q0120,2,Olympus XZ-1
+q0120,3,Olympus VR-340
+q0120,4,Olympus VR-310
+q0120,5,Olympus VG-160
+q0120,6,Olympus VG-140
+q0121,1,Sony FX3A
+q0121,2,Sony FX30
+q0121,3,Sony FX3
+q0121,4,Sony FX2
+q0121,5,Canon Cinema EOS C50
+q0121,6,Panasonic Lumix GH7
+q0122,1,Sony FX3A
+q0122,2,Sony FX30
+q0122,3,Sony FX3
+q0122,4,Sony FX2
+q0122,5,Canon Cinema EOS C50
+q0122,6,Panasonic Lumix GH7
+q0123,1,Sony FX3A
+q0123,2,Sony FX30
+q0123,3,Sony FX3
+q0123,4,Sony FX2
+q0123,5,Canon Cinema EOS C50
+q0123,6,Panasonic Lumix GH7
+q0124,1,Sony FX3A
+q0124,2,Sony FX30
+q0124,3,Sony FX3
+q0124,4,Sony FX2
+q0124,5,Canon Cinema EOS C50
+q0124,6,Panasonic Lumix GH7
+q0125,1,Sony FX3A
+q0125,2,Sony FX30
+q0125,3,Sony FX3
+q0125,4,Sony FX2
+q0125,5,Canon Cinema EOS C50
+q0125,6,Panasonic Lumix GH7
+q0126,1,Sony FX3A
+q0126,2,Sony FX30
+q0126,3,Sony FX3
+q0126,4,Sony FX2
+q0126,5,Canon Cinema EOS C50
+q0126,6,Panasonic Lumix GH7
+q0127,1,Sony FX3A
+q0127,2,Sony FX30
+q0127,3,Sony FX3
+q0127,4,Sony FX2
+q0127,5,Canon Cinema EOS C50
+q0127,6,Panasonic Lumix GH7
+q0128,1,Sony FX3A
+q0128,2,Sony FX30
+q0128,3,Sony FX3
+q0128,4,Sony FX2
+q0128,5,Canon Cinema EOS C50
+q0128,6,Panasonic Lumix GH7
+q0129,1,Sony FX3A
+q0129,2,Sony FX30
+q0129,3,Sony FX3
+q0129,4,Sony FX2
+q0129,5,Canon Cinema EOS C50
+q0129,6,Panasonic Lumix GH7
+q0130,1,Nikon D600
+q0130,2,Canon EOS R100
+q0130,3,Nikon D5300
+q0130,4,DJI Osmo Nano
+q0130,5,Nikon D500
+q0130,6,Sigma BF
+q0131,1,Sony HDR-AS300R
+q0131,2,Sony FDR-X3000
+q0131,3,Sony Cyber-shot DSC-RX0 II
+q0131,4,Sony Cyber-shot DSC-RX0
+q0131,5,Ricoh WG-M2
+q0131,6,Ricoh WG-M1
+q0132,1,Sony HDR-AS300R
+q0132,2,Sony FDR-X3000
+q0132,3,Sony Cyber-shot DSC-RX0 II
+q0132,4,Sony Cyber-shot DSC-RX0
+q0132,5,Ricoh WG-M2
+q0132,6,Ricoh WG-M1
+q0133,1,Sony HDR-AS300R
+q0133,2,Sony FDR-X3000
+q0133,3,Sony Cyber-shot DSC-RX0 II
+q0133,4,Sony Cyber-shot DSC-RX0
+q0133,5,Ricoh WG-M2
+q0133,6,Ricoh WG-M1
+q0134,1,Sony HDR-AS300R
+q0134,2,Sony FDR-X3000
+q0134,3,Sony Cyber-shot DSC-RX0 II
+q0134,4,Sony Cyber-shot DSC-RX0
+q0134,5,Ricoh WG-M2
+q0134,6,Ricoh WG-M1
+q0135,1,Sony HDR-AS300R
+q0135,2,Sony FDR-X3000
+q0135,3,Sony Cyber-shot DSC-RX0 II
+q0135,4,Sony Cyber-shot DSC-RX0
+q0135,5,Ricoh WG-M2
+q0135,6,Ricoh WG-M1
+q0136,1,Sony HDR-AS300R
+q0136,2,Sony FDR-X3000
+q0136,3,Sony Cyber-shot DSC-RX0 II
+q0136,4,Sony Cyber-shot DSC-RX0
+q0136,5,Ricoh WG-M2
+q0136,6,Ricoh WG-M1
+q0137,1,Sony HDR-AS300R
+q0137,2,Sony FDR-X3000
+q0137,3,Sony Cyber-shot DSC-RX0 II
+q0137,4,Sony Cyber-shot DSC-RX0
+q0137,5,Ricoh WG-M2
+q0137,6,Ricoh WG-M1
+q0138,1,Sony HDR-AS300R
+q0138,2,Sony FDR-X3000
+q0138,3,Sony Cyber-shot DSC-RX0 II
+q0138,4,Sony Cyber-shot DSC-RX0
+q0138,5,Ricoh WG-M2
+q0138,6,Ricoh WG-M1
+q0139,1,Sony HDR-AS300R
+q0139,2,Sony FDR-X3000
+q0139,3,Sony Cyber-shot DSC-RX0 II
+q0139,4,Sony Cyber-shot DSC-RX0
+q0139,5,Ricoh WG-M2
+q0139,6,Ricoh WG-M1
+q0140,1,Nikon D810A
+q0140,2,Sony A7 IV
+q0140,3,Sigma fp L
+q0140,4,Sigma fp
+q0140,5,Sony A7 III
+q0140,6,OM System E-M1 Mark III Astro
+q0141,1,Leica SL3-S
+q0141,2,Leica SL3
+q0141,3,Leica SL2-S
+q0141,4,Leica SL2
+q0141,5,Leica SL Typ 601
+q0141,6,Leica S3
+q0142,1,Leica SL3-S
+q0142,2,Leica SL3
+q0142,3,Leica SL2-S
+q0142,4,Leica SL2
+q0142,5,Leica SL Typ 601
+q0142,6,Leica S3
+q0143,1,Leica SL3-S
+q0143,2,Leica SL3
+q0143,3,Leica SL2-S
+q0143,4,Leica SL2
+q0143,5,Leica SL Typ 601
+q0143,6,Leica S3
+q0144,1,Sigma sd Quattro
+q0144,2,GoPro Hero
+q0144,3,Ricoh WG-6
+q0144,4,Panasonic Lumix FZ80D / FZ85D
+q0144,5,Ricoh G900 II
+q0144,6,Canon PowerShot V10
+q0145,1,Leica SL3-S
+q0145,2,Leica SL3
+q0145,3,Leica SL2-S
+q0145,4,Leica SL2
+q0145,5,Leica SL Typ 601
+q0145,6,Leica S3
+q0146,1,Leica SL3-S
+q0146,2,Leica SL3
+q0146,3,Leica SL2-S
+q0146,4,Leica SL2
+q0146,5,Leica SL Typ 601
+q0146,6,Leica S3
+q0147,1,Leica SL3-S
+q0147,2,Leica SL3
+q0147,3,Leica SL2-S
+q0147,4,Leica SL2
+q0147,5,Leica SL Typ 601
+q0147,6,Leica S3
+q0148,1,Leica SL3-S
+q0148,2,Leica SL3
+q0148,3,Leica SL2-S
+q0148,4,Leica SL2
+q0148,5,Leica SL Typ 601
+q0148,6,Leica S3
+q0149,1,Leica SL3-S
+q0149,2,Leica SL3
+q0149,3,Leica SL2-S
+q0149,4,Leica SL2
+q0149,5,Leica SL Typ 601
+q0149,6,Leica S3
+q0150,1,Leica SL3-S
+q0150,2,Leica SL3
+q0150,3,Leica SL2-S
+q0150,4,Leica SL2
+q0150,5,Leica SL Typ 601
+q0150,6,Leica S3
+q0151,1,Pentax K-3 II
+q0151,2,Fujifilm X-H2
+q0151,3,Panasonic Lumix S1R II
+q0151,4,Fujifilm X-H2S
+q0151,5,Canon EOS R50V
+q0151,6,Sony A7 III
+q0152,1,Nikon D800
+q0152,2,Panasonic Lumix S1R II
+q0152,3,Nikon Z9
+q0152,4,Fujifilm X-H1
+q0152,5,Sony A7R IV
+q0152,6,Panasonic Lumix DC-ZS99 / TZ99
+q0153,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0153,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0153,3,Ricoh GR IV
+q0153,4,Ricoh GR III HDF
+q0153,5,Ricoh GR III
+q0153,6,Ricoh GR II
+q0154,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0154,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0154,3,Ricoh GR IV
+q0154,4,Ricoh GR III HDF
+q0154,5,Ricoh GR III
+q0154,6,Ricoh GR II
+q0155,1,Panasonic Lumix S1R II
+q0155,2,Sony A1
+q0155,3,Sony A7R III A
+q0155,4,Nikon Z9
+q0155,5,Canon EOS R5C
+q0155,6,Nikon Z8
+q0156,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0156,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0156,3,Ricoh GR IV
+q0156,4,Ricoh GR III HDF
+q0156,5,Ricoh GR III
+q0156,6,Ricoh GR II
+q0157,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0157,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0157,3,Ricoh GR IV
+q0157,4,Ricoh GR III HDF
+q0157,5,Ricoh GR III
+q0157,6,Ricoh GR II
+q0158,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0158,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0158,3,Ricoh GR IV
+q0158,4,Ricoh GR III HDF
+q0158,5,Ricoh GR III
+q0158,6,Ricoh GR II
+q0159,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0159,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0159,3,Ricoh GR IV
+q0159,4,Ricoh GR III HDF
+q0159,5,Ricoh GR III
+q0159,6,Ricoh GR II
+q0160,1,Ricoh GXR / GR LENS A12 50mm F2.5
+q0160,2,Ricoh GXR / GR LENS A12 28mm F2.5
+q0160,3,Ricoh GR IV
+q0160,4,Ricoh GR III HDF
+q0160,5,Ricoh GR III
+q0160,6,Ricoh GR II
+q0161,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0161,2,Sony Cyber-shot DSC-RX100 VII
+q0161,3,Sony Cyber-shot DSC-RX100 VI
+q0161,4,Sony Cyber-shot DSC-RX100 VA
+q0161,5,Sony Cyber-shot DSC-RX10 IV
+q0161,6,Sony Cyber-shot DSC-RX10 III
+q0162,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0162,2,Sony Cyber-shot DSC-RX100 VII
+q0162,3,Sony Cyber-shot DSC-RX100 VI
+q0162,4,Sony Cyber-shot DSC-RX100 VA
+q0162,5,Sony Cyber-shot DSC-RX10 IV
+q0162,6,Sony Cyber-shot DSC-RX10 III
+q0163,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0163,2,Sony Cyber-shot DSC-RX100 VII
+q0163,3,Sony Cyber-shot DSC-RX100 VI
+q0163,4,Sony Cyber-shot DSC-RX100 VA
+q0163,5,Sony Cyber-shot DSC-RX10 IV
+q0163,6,Sony Cyber-shot DSC-RX10 III
+q0164,1,Canon IXUS 285 HS A
+q0164,2,Leica D-Lux 6
+q0164,3,Hasselblad Lunar
+q0164,4,Panasonic Lumix DMC-LF1
+q0164,5,Nikon D600
+q0164,6,Olympus Tough TG-1 iHS
+q0165,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0165,2,Sony Cyber-shot DSC-RX100 VII
+q0165,3,Sony Cyber-shot DSC-RX100 VI
+q0165,4,Sony Cyber-shot DSC-RX100 VA
+q0165,5,Sony Cyber-shot DSC-RX10 IV
+q0165,6,Sony Cyber-shot DSC-RX10 III
+q0166,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0166,2,Sony Cyber-shot DSC-RX100 VII
+q0166,3,Sony Cyber-shot DSC-RX100 VI
+q0166,4,Sony Cyber-shot DSC-RX100 VA
+q0166,5,Sony Cyber-shot DSC-RX10 IV
+q0166,6,Sony Cyber-shot DSC-RX10 III
+q0167,1,Pentax WG-8
+q0167,2,Ricoh WG-4
+q0167,3,Olympus XZ-2
+q0167,4,Olympus FE-5050
+q0167,5,GoPro Hero
+q0167,6,GoPro Hero (2018)
+q0168,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0168,2,Sony Cyber-shot DSC-RX100 VII
+q0168,3,Sony Cyber-shot DSC-RX100 VI
+q0168,4,Sony Cyber-shot DSC-RX100 VA
+q0168,5,Sony Cyber-shot DSC-RX10 IV
+q0168,6,Sony Cyber-shot DSC-RX10 III
+q0169,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0169,2,Sony Cyber-shot DSC-RX100 VII
+q0169,3,Sony Cyber-shot DSC-RX100 VI
+q0169,4,Sony Cyber-shot DSC-RX100 VA
+q0169,5,Sony Cyber-shot DSC-RX10 IV
+q0169,6,Sony Cyber-shot DSC-RX10 III
+q0170,1,Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）
+q0170,2,Sony Cyber-shot DSC-RX100 VII
+q0170,3,Sony Cyber-shot DSC-RX100 VI
+q0170,4,Sony Cyber-shot DSC-RX100 VA
+q0170,5,Sony Cyber-shot DSC-RX10 IV
+q0170,6,Sony Cyber-shot DSC-RX10 III
+q0171,1,Panasonic Lumix DMC-LZ30
+q0171,2,Panasonic Lumix DMC-F5
+q0171,3,Panasonic LUMIX DMC-XS3
+q0171,4,Panasonic LUMIX DMC-XS1
+q0171,5,Panasonic LUMIX DMC-FH10
+q0171,6,Leica X2
+q0172,1,Panasonic Lumix DMC-LZ30
+q0172,2,Panasonic Lumix DMC-F5
+q0172,3,Panasonic LUMIX DMC-XS3
+q0172,4,Panasonic LUMIX DMC-XS1
+q0172,5,Panasonic LUMIX DMC-FH10
+q0172,6,Leica X2
+q0173,1,Panasonic Lumix DMC-LZ30
+q0173,2,Panasonic Lumix DMC-F5
+q0173,3,Panasonic LUMIX DMC-XS3
+q0173,4,Panasonic LUMIX DMC-XS1
+q0173,5,Panasonic LUMIX DMC-FH10
+q0173,6,Leica X2
+q0174,1,Panasonic Lumix S1 II
+q0174,2,Panasonic Lumix DC-S5
+q0174,3,Sigma fp
+q0174,4,Sigma fp L
+q0174,5,Panasonic Lumix S9
+q0174,6,OM System E-M1 Mark III Astro
+q0175,1,Panasonic Lumix DMC-LZ30
+q0175,2,Panasonic Lumix DMC-F5
+q0175,3,Panasonic LUMIX DMC-XS3
+q0175,4,Panasonic LUMIX DMC-XS1
+q0175,5,Panasonic LUMIX DMC-FH10
+q0175,6,Leica X2
+q0176,1,Panasonic Lumix DMC-LZ30
+q0176,2,Panasonic Lumix DMC-F5
+q0176,3,Panasonic LUMIX DMC-XS3
+q0176,4,Panasonic LUMIX DMC-XS1
+q0176,5,Panasonic LUMIX DMC-FH10
+q0176,6,Leica X2
+q0177,1,Panasonic Lumix DMC-LZ30
+q0177,2,Panasonic Lumix DMC-F5
+q0177,3,Panasonic LUMIX DMC-XS3
+q0177,4,Panasonic LUMIX DMC-XS1
+q0177,5,Panasonic LUMIX DMC-FH10
+q0177,6,Leica X2
+q0178,1,Panasonic Lumix DMC-LZ30
+q0178,2,Panasonic Lumix DMC-F5
+q0178,3,Panasonic LUMIX DMC-XS3
+q0178,4,Panasonic LUMIX DMC-XS1
+q0178,5,Panasonic LUMIX DMC-FH10
+q0178,6,Leica X2
+q0179,1,OM System E-M1 Mark III Astro
+q0179,2,Panasonic Lumix S1R II
+q0179,3,Panasonic Lumix DC-S5
+q0179,4,Sigma fp L
+q0179,5,Panasonic Lumix S1 II
+q0179,6,Panasonic Lumix S1 IIE
+q0180,1,Panasonic Lumix S1 II
+q0180,2,OM System E-M1 Mark III Astro
+q0180,3,Panasonic Lumix S9
+q0180,4,Panasonic Lumix DC-ZS99 / TZ99
+q0180,5,Panasonic Lumix S1 IIE
+q0180,6,Panasonic Lumix S5 II
+q0181,1,Sony FX3A
+q0181,2,Sony FX30
+q0181,3,Sony FX3
+q0181,4,Sony FX2
+q0181,5,Canon Cinema EOS C50
+q0181,6,Panasonic Lumix GH7
+q0182,1,Sony FX3A
+q0182,2,Sony FX30
+q0182,3,Sony FX3
+q0182,4,Sony FX2
+q0182,5,Canon Cinema EOS C50
+q0182,6,Panasonic Lumix GH7
+q0183,1,Sony FX3A
+q0183,2,Sony FX30
+q0183,3,Sony FX3
+q0183,4,Sony FX2
+q0183,5,Canon Cinema EOS C50
+q0183,6,Panasonic Lumix GH7
+q0184,1,Ricoh Theta m15
+q0184,2,Ricoh Theta SC
+q0184,3,Olympus OM-D E-M10 Mark II
+q0184,4,Sony A7R V
+q0184,5,Ricoh Theta X
+q0184,6,Panasonic Lumix DMC-G90 / G95 / G99
+q0185,1,Sony FX3A
+q0185,2,Sony FX30
+q0185,3,Sony FX3
+q0185,4,Sony FX2
+q0185,5,Canon Cinema EOS C50
+q0185,6,Panasonic Lumix GH7
+q0186,1,Sony FX3A
+q0186,2,Sony FX30
+q0186,3,Sony FX3
+q0186,4,Sony FX2
+q0186,5,Canon Cinema EOS C50
+q0186,6,Panasonic Lumix GH7
+q0187,1,Sony FX3A
+q0187,2,Sony FX30
+q0187,3,Sony FX3
+q0187,4,Sony FX2
+q0187,5,Canon Cinema EOS C50
+q0187,6,Panasonic Lumix GH7
+q0188,1,Sony FX3A
+q0188,2,Sony FX30
+q0188,3,Sony FX3
+q0188,4,Sony FX2
+q0188,5,Canon Cinema EOS C50
+q0188,6,Panasonic Lumix GH7
+q0189,1,Panasonic Lumix DC-G100 / G110
+q0189,2,Sony A7R III
+q0189,3,Panasonic Lumix DMC-GF7
+q0189,4,Panasonic Lumix DMC-GM5
+q0189,5,Canon EOS 90D
+q0189,6,Panasonic Lumix DMC-GM1
+q0190,1,Ricoh Theta SC
+q0190,2,Ricoh Theta S
+q0190,3,DJI Pocket 2
+q0190,4,Pentax K-3 II
+q0190,5,Panasonic Lumix G9 II
+q0190,6,Nikon D850
+q0191,1,Ricoh PX
+q0191,2,Ricoh G900SE II
+q0191,3,Ricoh G900 II
+q0191,4,Ricoh G900
+q0191,5,Ricoh G700
+q0191,6,Fujifilm FinePix XP140
+q0192,1,Ricoh PX
+q0192,2,Ricoh G900SE II
+q0192,3,Ricoh G900 II
+q0192,4,Ricoh G900
+q0192,5,Ricoh G700
+q0192,6,Fujifilm FinePix XP140
+q0193,1,Ricoh PX
+q0193,2,Ricoh G900SE II
+q0193,3,Ricoh G900 II
+q0193,4,Ricoh G900
+q0193,5,Ricoh G700
+q0193,6,Fujifilm FinePix XP140
+q0194,1,Ricoh PX
+q0194,2,Ricoh G900SE II
+q0194,3,Ricoh G900 II
+q0194,4,Ricoh G900
+q0194,5,Ricoh G700
+q0194,6,Fujifilm FinePix XP140
+q0195,1,Leica M10 Monochrom
+q0195,2,Sony ZV-1 II
+q0195,3,Nikon D4s
+q0195,4,Nikon D5500
+q0195,5,Sony ZV-E1
+q0195,6,Leica M-P [Typ240]
+q0196,1,Sony A9 II
+q0196,2,Leica M-P [Typ240]
+q0196,3,Fujifilm X-E4
+q0196,4,Nikon D500
+q0196,5,Panasonic Lumix S5 II
+q0196,6,Nikon D6
+q0197,1,Ricoh PX
+q0197,2,Ricoh G900SE II
+q0197,3,Ricoh G900 II
+q0197,4,Ricoh G900
+q0197,5,Ricoh G700
+q0197,6,Fujifilm FinePix XP140
+q0198,1,Ricoh PX
+q0198,2,Ricoh G900SE II
+q0198,3,Ricoh G900 II
+q0198,4,Ricoh G900
+q0198,5,Ricoh G700
+q0198,6,Fujifilm FinePix XP140
+q0199,1,Ricoh PX
+q0199,2,Ricoh G900SE II
+q0199,3,Ricoh G900 II
+q0199,4,Ricoh G900
+q0199,5,Ricoh G700
+q0199,6,Fujifilm FinePix XP140
+q0200,1,Ricoh PX
+q0200,2,Ricoh G900SE II
+q0200,3,Ricoh G900 II
+q0200,4,Ricoh G900
+q0200,5,Ricoh G700
+q0200,6,Fujifilm FinePix XP140
+q0201,1,Sigma sd Quattro H
+q0201,2,Sigma sd Quattro
+q0201,3,Sigma dp3 Quattro
+q0201,4,Sigma dp2 Quattro
+q0201,5,Sigma dp1 Quattro
+q0201,6,Sigma dp0 Quattro
+q0202,1,Sigma sd Quattro H
+q0202,2,Sigma sd Quattro
+q0202,3,Sigma dp3 Quattro
+q0202,4,Sigma dp2 Quattro
+q0202,5,Sigma dp1 Quattro
+q0202,6,Sigma dp0 Quattro
+q0203,1,Sigma sd Quattro H
+q0203,2,Sigma sd Quattro
+q0203,3,Sigma dp3 Quattro
+q0203,4,Sigma dp2 Quattro
+q0203,5,Sigma dp1 Quattro
+q0203,6,Sigma dp0 Quattro
+q0204,1,Sigma sd Quattro H
+q0204,2,Sigma sd Quattro
+q0204,3,Sigma dp3 Quattro
+q0204,4,Sigma dp2 Quattro
+q0204,5,Sigma dp1 Quattro
+q0204,6,Sigma dp0 Quattro
+q0205,1,Sigma sd Quattro H
+q0205,2,Sigma sd Quattro
+q0205,3,Sigma dp3 Quattro
+q0205,4,Sigma dp2 Quattro
+q0205,5,Sigma dp1 Quattro
+q0205,6,Sigma dp0 Quattro
+q0206,1,Sigma sd Quattro H
+q0206,2,Sigma sd Quattro
+q0206,3,Sigma dp3 Quattro
+q0206,4,Sigma dp2 Quattro
+q0206,5,Sigma dp1 Quattro
+q0206,6,Sigma dp0 Quattro
+q0207,1,Leica D-LUX5
+q0207,2,OM System OM-5
+q0207,3,Fujifilm X-T3
+q0207,4,Fujifilm X-T2
+q0207,5,Nikon Z5
+q0207,6,Olympus E-PL1s
+q0208,1,Fujifilm X-T1 IR
+q0208,2,Leica C-LUX
+q0208,3,Sony Cyber-shot DSC-WX800
+q0208,4,Nikon Z50
+q0208,5,Olympus E-PL7
+q0208,6,Fujifilm X-M5
+q0209,1,Sigma sd Quattro H
+q0209,2,Sigma sd Quattro
+q0209,3,Sigma dp3 Quattro
+q0209,4,Sigma dp2 Quattro
+q0209,5,Sigma dp1 Quattro
+q0209,6,Sigma dp0 Quattro
+q0210,1,Sigma sd Quattro H
+q0210,2,Sigma sd Quattro
+q0210,3,Sigma dp3 Quattro
+q0210,4,Sigma dp2 Quattro
+q0210,5,Sigma dp1 Quattro
+q0210,6,Sigma dp0 Quattro
+q0211,1,Leica SL3-S
+q0211,2,Leica SL3
+q0211,3,Leica SL2-S
+q0211,4,Leica SL2
+q0211,5,Leica SL Typ 601
+q0211,6,Leica S3
+q0212,1,Leica SL3-S
+q0212,2,Leica SL3
+q0212,3,Leica SL2-S
+q0212,4,Leica SL2
+q0212,5,Leica SL Typ 601
+q0212,6,Leica S3
+q0213,1,Leica SL3-S
+q0213,2,Leica SL3
+q0213,3,Leica SL2-S
+q0213,4,Leica SL2
+q0213,5,Leica SL Typ 601
+q0213,6,Leica S3
+q0214,1,Leica SL3-S
+q0214,2,Leica SL3
+q0214,3,Leica SL2-S
+q0214,4,Leica SL2
+q0214,5,Leica SL Typ 601
+q0214,6,Leica S3
+q0215,1,Sigma sd Quattro
+q0215,2,Sigma DP1 Merrill
+q0215,3,Sigma DP3 Merrill
+q0215,4,Sigma dp1 Quattro
+q0215,5,Sigma dp2 Quattro
+q0215,6,Sigma dp3 Quattro
+q0216,1,Leica SL3-S
+q0216,2,Leica SL3
+q0216,3,Leica SL2-S
+q0216,4,Leica SL2
+q0216,5,Leica SL Typ 601
+q0216,6,Leica S3
+q0217,1,Leica SL3-S
+q0217,2,Leica SL3
+q0217,3,Leica SL2-S
+q0217,4,Leica SL2
+q0217,5,Leica SL Typ 601
+q0217,6,Leica S3
+q0218,1,Leica SL3-S
+q0218,2,Leica SL3
+q0218,3,Leica SL2-S
+q0218,4,Leica SL2
+q0218,5,Leica SL Typ 601
+q0218,6,Leica S3
+q0219,1,Leica SL3-S
+q0219,2,Leica SL3
+q0219,3,Leica SL2-S
+q0219,4,Leica SL2
+q0219,5,Leica SL Typ 601
+q0219,6,Leica S3
+q0220,1,Leica SL3-S
+q0220,2,Leica SL3
+q0220,3,Leica SL2-S
+q0220,4,Leica SL2
+q0220,5,Leica SL Typ 601
+q0220,6,Leica S3
+q0221,1,Leica Q3 Monochrom
+q0221,2,Leica Q3 43
+q0221,3,Leica Q3
+q0221,4,Leica Q2 Monochrom
+q0221,5,Leica Q2
+q0221,6,Leica Q-P
+q0222,1,Leica Q3 Monochrom
+q0222,2,Leica Q3 43
+q0222,3,Leica Q3
+q0222,4,Leica Q2 Monochrom
+q0222,5,Leica Q2
+q0222,6,Leica Q-P
+q0223,1,Leica Q3 Monochrom
+q0223,2,Leica Q3 43
+q0223,3,Leica Q3
+q0223,4,Leica Q2 Monochrom
+q0223,5,Leica Q2
+q0223,6,Leica Q-P
+q0224,1,Leica Q3 Monochrom
+q0224,2,Leica Q3 43
+q0224,3,Leica Q3
+q0224,4,Leica Q2 Monochrom
+q0224,5,Leica Q2
+q0224,6,Leica Q-P
+q0225,1,Leica Q3 Monochrom
+q0225,2,Leica Q3 43
+q0225,3,Leica Q3
+q0225,4,Leica Q2 Monochrom
+q0225,5,Leica Q2
+q0225,6,Leica Q-P
+q0226,1,Leica Q3 Monochrom
+q0226,2,Leica Q3 43
+q0226,3,Leica Q3
+q0226,4,Leica Q2 Monochrom
+q0226,5,Leica Q2
+q0226,6,Leica Q-P
+q0227,1,Leica Q3 Monochrom
+q0227,2,Leica Q3 43
+q0227,3,Leica Q3
+q0227,4,Leica Q2 Monochrom
+q0227,5,Leica Q2
+q0227,6,Leica Q-P
+q0228,1,Leica Q3 Monochrom
+q0228,2,Leica Q3 43
+q0228,3,Leica Q3
+q0228,4,Leica Q2 Monochrom
+q0228,5,Leica Q2
+q0228,6,Leica Q-P
+q0229,1,Leica D-LUX5
+q0229,2,Leica D-Lux 6
+q0229,3,Nikon D810A
+q0229,4,Leica C-LUX
+q0229,5,Leica C [Typ 112]
+q0229,6,Leica D-LUX [Typ109]
+q0230,1,Leica D-LUX [Typ109]
+q0230,2,Leica C-LUX
+q0230,3,OM System E-M1 Mark III Astro
+q0230,4,Sony Cyber-shot DSC-WX800
+q0230,5,Leica D-Lux 7
+q0230,6,Leica C [Typ 112]
+q0231,1,Sony ZV-E10 II
+q0231,2,Sony ZV-E10
+q0231,3,Sony ZV-E1
+q0231,4,Sony ZV-1F
+q0231,5,Sony ZV-1 II
+q0231,6,Sony ZV-1
+q0232,1,Sony ZV-E10 II
+q0232,2,Sony ZV-E10
+q0232,3,Sony ZV-E1
+q0232,4,Sony ZV-1F
+q0232,5,Sony ZV-1 II
+q0232,6,Sony ZV-1
+q0233,1,Sony ZV-E10 II
+q0233,2,Sony ZV-E10
+q0233,3,Sony ZV-E1
+q0233,4,Sony ZV-1F
+q0233,5,Sony ZV-1 II
+q0233,6,Sony ZV-1
+q0234,1,Nikon Coolpix L29
+q0234,2,Leica M Typ262
+q0234,3,Nikon D3400
+q0234,4,Leica Q3 43
+q0234,5,Ricoh GR IV
+q0234,6,Canon Cinema EOS C50
+q0235,1,Sony ZV-E10 II
+q0235,2,Sony ZV-E10
+q0235,3,Sony ZV-E1
+q0235,4,Sony ZV-1F
+q0235,5,Sony ZV-1 II
+q0235,6,Sony ZV-1
+q0236,1,Sony ZV-E10 II
+q0236,2,Sony ZV-E10
+q0236,3,Sony ZV-E1
+q0236,4,Sony ZV-1F
+q0236,5,Sony ZV-1 II
+q0236,6,Sony ZV-1
+q0237,1,Olympus OM-D E-M10 Mark IV
+q0237,2,Olympus SP-620UZ
+q0237,3,Olympus SZ-12
+q0237,4,Panasonic Lumix DMC-LX100 II
+q0237,5,Sony FX3
+q0237,6,Sony Cyber-shot DSC-RX100 VII
+q0238,1,Sony ZV-E10 II
+q0238,2,Sony ZV-E10
+q0238,3,Sony ZV-E1
+q0238,4,Sony ZV-1F
+q0238,5,Sony ZV-1 II
+q0238,6,Sony ZV-1
+q0239,1,Sony ZV-E10 II
+q0239,2,Sony ZV-E10
+q0239,3,Sony ZV-E1
+q0239,4,Sony ZV-1F
+q0239,5,Sony ZV-1 II
+q0239,6,Sony ZV-1
+q0240,1,Sony ZV-E10 II
+q0240,2,Sony ZV-E10
+q0240,3,Sony ZV-E1
+q0240,4,Sony ZV-1F
+q0240,5,Sony ZV-1 II
+q0240,6,Sony ZV-1
+q0241,1,Olympus Stylus VH-520
+q0241,2,Nikon CoolPix W150
+q0241,3,Olympus Tough TG-3
+q0241,4,Olympus VR-310
+q0241,5,GoPro Hero10 Black
+q0241,6,Ricoh WG-M2
+q0242,1,Nikon D810A
+q0242,2,OM System E-M1 Mark III Astro
+q0242,3,Nikon Coolpix A900
+q0242,4,Nikon Coolpix A300
+q0242,5,Nikon Coolpix A1000
+q0242,6,Nikon Coolpix A100
+q0243,1,Nikon D810A
+q0243,2,OM System E-M1 Mark III Astro
+q0243,3,Nikon Coolpix A900
+q0243,4,Nikon Coolpix A300
+q0243,5,Nikon Coolpix A1000
+q0243,6,Nikon Coolpix A100
+q0244,1,Nikon D810A
+q0244,2,OM System E-M1 Mark III Astro
+q0244,3,Nikon Coolpix A900
+q0244,4,Nikon Coolpix A300
+q0244,5,Nikon Coolpix A1000
+q0244,6,Nikon Coolpix A100
+q0245,1,Nikon D810A
+q0245,2,OM System E-M1 Mark III Astro
+q0245,3,Nikon Coolpix A900
+q0245,4,Nikon Coolpix A300
+q0245,5,Nikon Coolpix A1000
+q0245,6,Nikon Coolpix A100
+q0246,1,Nikon D810A
+q0246,2,OM System E-M1 Mark III Astro
+q0246,3,Nikon Coolpix A900
+q0246,4,Nikon Coolpix A300
+q0246,5,Nikon Coolpix A1000
+q0246,6,Nikon Coolpix A100
+q0247,1,Leica X [Typ 113]
+q0247,2,Fujifilm FinePix XP140
+q0247,3,Canon PowerShot G7 X Mark III
+q0247,4,Ricoh WG-5 GPS
+q0247,5,Olympus VG-160
+q0247,6,Nikon CoolPix L320
+q0248,1,Leica X-E [Typ 102]
+q0248,2,Panasonic LUMIX DMC-FH10
+q0248,3,Sony FX3A
+q0248,4,Leica SL3
+q0248,5,Nikon CoolPix S3700
+q0248,6,Canon PowerShot ZOOM
+q0249,1,Nikon D810A
+q0249,2,OM System E-M1 Mark III Astro
+q0249,3,Nikon Coolpix A900
+q0249,4,Nikon Coolpix A300
+q0249,5,Nikon Coolpix A1000
+q0249,6,Nikon Coolpix A100
+q0250,1,Nikon D810A
+q0250,2,OM System E-M1 Mark III Astro
+q0250,3,Nikon Coolpix A900
+q0250,4,Nikon Coolpix A300
+q0250,5,Nikon Coolpix A1000
+q0250,6,Nikon Coolpix A100

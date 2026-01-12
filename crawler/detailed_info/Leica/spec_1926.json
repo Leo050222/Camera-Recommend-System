@@ -1,0 +1,90 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1926",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Leica C [Typ 112]",
+      "主要賣點": "Leica 7.1x 變焦鏡頭、內置 EVF、內置 Wi-Fi 及 NFC 功能、支援 Raw 拍攝",
+      "相機格式": "1280 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2013 年 9 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1280 萬像素",
+      "有效像素": "1210 萬像素",
+      "感光元件大小": "1/1.7 吋",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Panasonic",
+      "最大解像度": "4,000 x 3,000",
+      "解像度選擇": "4:3 Aspect Ratio: 4,000 x 3,000 (12M) ; \r\n 3,264 x 2,448 (8M EZ) ; 2,560 x 1,920 (5M EZ) ; 2,048 x 1,536 (3M EZ) ; 640 x 480  (0.3M EZ) ; 3:2 Aspect Ratio: 4,000 x 2,672 (10.5M) ; 3,264 x 2,176 (7M EZ) ; 2,560 x 1,712 pixels (4.5M EZ) ; 2,048 x 1,360  (2.5M EZ) ; 640 x 424 (0.3M EZ) ; 16:9 Aspect Ratio: 4,000 x 2,248 (9M) ; 3,264 x 1,840 (6M EZ) ; 2,560 x 1,440 (3.5M EZ) ; 1,920 x 1,080 (2M EZ) ; 640 x 360 (0.2M EZ) ; 1:1 Aspect Ratio: 2,992 x 2,992  (9M) ; 2,448 x 2,448 (6M EZ) ; 1,920 x 1,920 (3.5M EZ) ; 1,536 x 1,536 (2.5M EZ) ; \r\n 480 x 480 (0.2M EZ)",
+      "壓縮模式": "JPEG (EXIF 2.3)",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "Raw",
+      "影像比例": "3:2 / 4:3 / 16:9 /1:1",
+      "動畫解像度": "AVCHD, 60i (FHD: 17Mbps) (Sensor output is 60fps) ; MP4, 30fps (FHD: 20Mbps) (Sensor output is 30fps) ; AVCHD, 50i (FHD: 17Mbps) (Sensor output is 50fps) ; MP4, 25fps (FHD: 20Mbps) (Sensor output is 25fps) ; AVCHD, 60p (HD: 17Mbps) (Sensor output is 60fps) ; MP4, 30fps (HD: 10Mbps) (Sensor output is 30fps) ; AVCHD, 50p (HD: 17Mbps) (Sensor output is 50fps) ; MP4, 25fps (HD: 10Mbps) (Sensor output is 25fps) ; MP4, 30fps (VGA: 4Mbps) (Sensor output is 30fps) ; MP4, 25fps (VGA: 4Mbps) (Sensor output is 25fps)",
+      "動畫種類": "AVCHD / MP4",
+      "動畫音效": "立體聲",
+      "雜訊消除": "支援",
+      "防手震功能": "POWER O.I.S."
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "LEICA DC VARIO-SUMMICRON (10 片 8 組，包括 4 片非球鏡，1 片 ED 鏡)",
+      "鏡片焦距": "6.0-42.8 mm",
+      "135 格式焦距": "28 mm 至 200 mm",
+      "變焦能力": "7.1X",
+      "數碼變焦": "4X",
+      "光圈範圍": "f/2.0 - f/5.9",
+      "自動對焦情況": "人面對焦、追蹤對焦、多區對焦、中央對焦、中央高速、單點對焦",
+      "AF Assist Light": "支援",
+      "正常對焦範圍": "50cm - 無限遠",
+      "微距對焦範圍": "3cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "Portrait, Soft Skin, Self-Portrait, Scenery, Panorama Assist, Sports, Night Portrait, Night Scenery, High Sensitivity, Food, Par",
+      "快門速度": "1/4000 至 60 秒，不支援 B 快門",
+      "測光模式": "多區測光 (Multiple)、中央重點測光、點測光",
+      "曝光補償": "-3EV 至 +3EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "1/3EV - 1EV 間距連拍三張",
+      "ISO 感光值": "Auto 80 /  100 / 200 / 400 / 800 / 1600 / 3200 / 1600 / 3200 / 6400 / 12800（擴展）",
+      "白平衡設定": "自動、晴天、陰天、光管、閃光燈、手動支援手動白平衡設定",
+      "自拍": "2 秒 / 10 秒自拍模式",
+      "連拍": "10 fps"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動強制開啟紅眼消減自動閃光紅眼消減強制閃光關閉",
+      "閃燈範圍": "7m",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 吋  (920,000 像素) TFT LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "0.2 吋的 20 萬像 EVF",
+      "播放放大": "16X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC / MMC /",
+      "內存": "70MB",
+      "接口": "USB、AV Out、HD AV Output (Component)、DC 輸入",
+      "視頻輸出": "PAL / NTSC / HD AV Output (Component)",
+      "打印協定": "PictBridge、DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "專用鋰電池",
+      "隨機電池及充電器": "ID-Security 3.7V 專用鋰電池及充電器隨機附送",
+      "電池壽命": "250 張",
+      "支援火牛輸入": "支援, 隨機附送火牛"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "支援",
+      "機身重量": "170 克",
+      "重量(含電池)": "192 克",
+      "體積": "102.5 x 62.1 x 27.9 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "隨機軟件": "PHOTOfunSTUDIO 9.2 AESILKYPIX® Developer StudioAdobe Reader",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Leica C [Typ 112]",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2012/09/panasonic_1774_1348208028.jpg"
+}

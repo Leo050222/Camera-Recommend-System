@@ -1,0 +1,81 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2320",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DC-S1R",
+      "主要賣點": "全片幅L-mount防塵防水滴耐寒5 軸 6 級混合防震4K60p 超高清攝錄576萬像素電子觀景器",
+      "相機格式": "5044 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2019 年 2 月",
+      "耐用特性": "防塵、防水滴和攝氏零下 10 度耐寒",
+      "AI_描述": "Panasonic Lumix DC-S1R 是一款於 2019 年 2 月推出的全片幅 L-mount 可換鏡頭數碼相機，具備約 5044 萬像素、5 軸 6 級混合防震、4K60p 超高清錄影與 576 萬像素電子觀景器，並具備防塵、防水滴及 -10°C 耐寒等耐用特性，可在惡劣環境下提供高解析度靜態影像、手持與低光下更穩定的拍攝、流暢且高質的影片，以及細緻清晰的取景體驗。"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "5044 萬像素",
+      "有效像素": "4730 萬像素",
+      "感光元件格式": "35mm 全片幅",
+      "感光元件大小": "36.0mm x 24.0mm",
+      "感光元件種類": "CMOS",
+      "最大解像度": "8368 x 5584",
+      "解像度選擇": "When using full-frame lenses / 3:2：8368x5584(L) / 5952x3968(M) / 4272x2848(S) / 16736x11168(XL)* *High Resolution Mode. RAW file.；5184x3456(6K PHOTO) / 3504x2336(4K PHOTO) / 6464x4320(HLG PHOTO, 8K-Res.) / 3232x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 4:3：7440x5584(L) / 5296x3968(M) / 3792x2848(S) / 14880x11168(XL)* *High Resolution Mode. RAW file.；4992x3744(6K PHOTO) / 3328x2496(4K PHOTO) / 5760x4320(HLG PHOTO, 8K-Res.) / 2880x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 16:9：8368x4712(L) / 5952x3352(M) / 4272x2400(S) / 16736x9424(XL)* *High Resolution Mode. RAW file.；3840x2160(4K PHOTO) / 7680x4320(HLG PHOTO, 8K-Res.) / 3840x2160(HLG PHOTO, 4K-Res.)When using full-frame lenses / 1:1：5584x5584(L) / 3968x3968(M) / 2848x2848(S) / 11168x11168(XL)* *High Resolution Mode. RAW file.；2880x2880(4K PHOTO) / 4320x4320(HLG PHOTO, 8K-Res.) / 2144x2144(HLG PHOTO, 4K-Res.)When using full-frame lenses / 65:24：8368x3088(L)When using full-frame lenses / 2:1：8368x4184(L)When using APS-C lenses / 3:2：5504x3664(L) / 3920x2608(M) / 2784x1856(S)When using APS-C lenses / 4:3：4880x3664(L) / 3472x2608(M) / 2480x1856(S)When using APS-C lenses / 16:9：5504x3096(L) / 3840x2160(M) / 1920x1080(S)When using APS-C lenses / 1:1：3664x3664(L) / 2608x2608(M) / 1856x1856(S)",
+      "壓縮模式": "JPEG（EXIF 2.31）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 / 1:1 / 65:24 /",
+      "動畫解像度": "MP4 [4K] 3840 x 2160：59.94p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)\r\n50.00p, 150Mbps (4:2:0 8-bit LongGOP) (LPCM)\r\n29.97p, 100Mbps (4:2:0 8-bit LongGOP) (AAC)\r\n25.00p, 100Mbps (4:2:0 8-bit LongGOP) (AAC)\r\n23.98p, 100Mbps (4:2:0 8-bit LongGOP) (AAC)MP4 [FHD] 1920 x 1080：59.94p, 28Mbps (4:2:0 8-bit LongGOP) (AAC)\r\n50.00p, 28Mbps (4:2:0 8-bit LongGOP) (AAC)\r\n29.97p, 20Mbps (4:2:0 8-bit LongGOP) (AAC)\r\n25.00p, 20Mbps (4:2:0 8-bit LongGOP) (AAC)AVCHD Progressive AVCHD [FHD] 1920 x 1080：50.00p, 28Mbps (4:2:0 8-bit LongGOP) (Dolby Audio)\r\n50.00i, 24Mbps (4:2:0 8-bit LongGOP) (Dolby Audio) (Sensor output is 25.00fps)\r\n50.00i, 17Mbps (4:2:0 8-bit LongGOP) (Dolby Audio) (Sensor output is 50.00fps)\r\n23.98p, 24Mbps (4:2:0 8-bit LongGOP) (Dolby Audio)MP4 High speed video (Creative Video Mode) [4K] 3840 x 2160：29.97p (Sensor output is 60fps)\r\n25.00p (Sensor output is 50fps)\r\n23.98p (Sensor output is 48fps)MP4 High speed video (Creative Video Mode) [FHD] 1920 x 1080：29.97p (Sensor output is 180fps / 120fps)\r\n25.00p (Sensor output is 150fps / 100fps)",
+      "動畫種類": "MP4: H.264/MPEG-4 AVC (Audio format: LPCM (2ch 48kHz/16-bit), AAC (2ch)), MP4 HEVC: H.265/HEVC (Audio format: AAC (2ch))",
+      "動畫音效": "立體聲",
+      "訊號轉換器": "12-bit",
+      "雜訊消除": "支援",
+      "防手震功能": "5 軸 6 級感光元件防震（配合指定 Panasonic 鏡頭：5 軸 7 級）",
+      "AI_描述": "这台35mm全片幅、约4730万有效像素的CMOS相机，提供最高8368×5584静态影像，在全片幅与APS‑C镜头下均支持3:2/4:3/16:9/1:1/65:24/2:1等多种比例与多档分辨率，具备JPEG（EXIF 2.31）/RAW与Fine/Standard质量、高分辨率模式、6K/4K Photo与HLG（8K/4K）HDR照片，并可录制采用H.264或H.265的4K 59.94/50p与FHD影片及高帧率慢动作、立体声音频，配合12-bit信号转换、降噪与5轴机身防抖（最高7级，需指定镜头）在实际拍摄中带来高细节与良好色调表现、更灵活的构图与后期空间、流畅的视频以及更稳的手持与低光体验。"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光高光偏重測光中央偏重平均測光重點測光",
+      "曝光補償": "+/- 5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / 50* / 100 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800*（*擴展感光度）",
+      "白平衡設定": "自動、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "機械快門：最高 9fps（固定焦點）/ 6fps（追蹤對焦）電子快門：最高 9fps（固定焦點）/ 5fps（追蹤對焦））最多連拍 40 張 RAW 檔或 35 張 RAW + JPEG 或 50 張 JPEG",
+      "定時拍攝": "支援",
+      "AI_描述": "该相机提供光圈先决、快门先决与手动曝光（场景模式未有资料）；快门1/16000至60秒并支援B门；1728区多区、高光偏重、中央偏重平均与重点测光；±5EV、1/3EV步进的曝光补偿与自动曝光锁；±3EV、1/3/2/3/1EV间距的3/5/7张包围曝光；ISO Auto以及50至204800（含扩展）；自动/日光/阴天/白炽灯/闪光等白平衡与色温/自定义白平衡，并具白平衡补偿与包围；2秒或10秒自拍；机械/电子快门最高9fps（固定焦）与6/5fps（追焦）连拍、最多40张RAW/35张RAW+JPEG/50张JPEG缓冲；以及定时拍摄等功能，整体意味着在强光到低光、运动到长曝、复杂光比与色彩校正场景下都能获得更可控的曝光与色彩，并兼顾动作抓拍、延时与自助拍摄的实用性。"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、自動防紅眼、強制、強制防紅眼、慢速同步、慢速同步防紅眼、關閉",
+      "外接閃燈": "支援，支援（透過熱靴），另設有 X-同步插孔",
+      "閃燈同步模式": "支援前後簾快門",
+      "AI_描述": "该相机的闪光系统包含自动、自动防红眼、强制、强制防红眼、慢速同步与慢速同步防红眼，以及关闭等模式，支持通过热靴外接闪灯并配备X同步插孔，同时提供前帘与后帘快门同步，在使用体验上既能减少红眼、提升弱光与环境光平衡、实现拖影等创意效果，又能与棚灯等专业闪光设备兼容，获得更灵活、准确的控光与触发时序。"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "觸控式、3\" 吋  (210 萬 像素) 觸控式 LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "576 萬像素 EVF 電子觀景器，光學觀景器的準確度為 100%",
+      "播放放大": "16X",
+      "AI_描述": "这台相机配备3英寸、约210万像素的触控LCD（视野率100%）与约576万像素的EVF电子观景器（取景准确度100%），并支持16倍回放放大，可带来直观灵敏的触控操作、清晰细腻且精准的取景与构图，以及在回放时便于大幅放大检查对焦与细节的使用体验。"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLJ31 專用鋰充電池",
+      "隨機電池及充電器": "DMW-BLJ31 專用鋰充電池及DMW-BTC14 專用充電池器，另支援 USB 充電",
+      "電池壽命": "380 張（CIPA 標準）",
+      "AI_描述": "該相機以 DMW-BLJ31 專用鋰充電池供電，隨機附同款電池與 DMW-BTC14 專用充電器並支援 USB 充電，依 CIPA 標準續航約 380 張，意味著充電方式靈活、續航表現中等可靠，但需使用指定電池，長時間拍攝可能仍需備用電池以提升使用體驗。"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "防塵、防水滴和攝氏零下 10 度耐寒",
+      "腳架座材料": "金屬",
+      "機身重量": "898 克",
+      "重量(含電池)": "1020 克",
+      "體積": "148.9 x 110.0 x 96.7mm",
+      "AI_描述": "这台相机具备防尘、防水滴以及可在摄氏零下10度工作的耐用特性，采用金属脚架座增强长时间三脚架固定的稳固与耐磨性，机身体积为148.9×110.0×96.7mm、重量为898克（含电池约1020克），整体尺寸与重量带来更扎实的握持与良好的平衡性，在寒冷和恶劣环境下更可靠，但长时间手持与携带时负重感会较明显。"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，DMW-RS2 遙控線",
+      "": "規格比拼",
+      "AI_描述": "该相机支持通过 DMW‑RS2 有线遥控进行遥控拍摄，可在不触碰机身的情况下触发快门并进行长时间曝光，适合三脚架上的夜景、微距、风光与棚拍等场景，能有效减少震动、提升成片稳定性并带来更从容便捷的操作体验。"
+    }
+  },
+  "camera_name": "Panasonic Lumix DC-S1R",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2018/05/panasonic_2286_1526280235.jpg"
+}

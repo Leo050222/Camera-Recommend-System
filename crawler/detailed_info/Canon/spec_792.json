@@ -1,0 +1,79 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=792",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon PowerShot A550",
+      "相機格式": "710 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2007 年 1 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "710 萬像素",
+      "有效像素": "710 萬像素",
+      "感光元件大小": "1/2.5 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "3072 x 2304",
+      "解像度選擇": "3072 x 2304 ; 2592 x 1944 ; 2048 x 1536 ; 1600 x 1200 ; 640 x 480",
+      "壓縮模式": "JPEG (EXIF 2.2)",
+      "質素調較": "Super-Fine, Fine, Normal",
+      "影像比例": "3",
+      "動畫解像度": "640 x 480 30 / 15 fps320 x 240 60 / 30 / 15 fps",
+      "動畫種類": "AVI (Motion JPEG) 有聲短片",
+      "動畫音效": "支援",
+      "雜訊消除": "支援"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "mm",
+      "135 格式焦距": "35 mm 至 140 mm",
+      "變焦能力": "4X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F2.6 - 5.5",
+      "自動對焦情況": "AiAF 人工智能  9 點自動對焦 (Ai AF 3 points focusing)  /  TTL 一點 (中央) 對焦",
+      "AF Assist Light": "支援",
+      "微距對焦範圍": "5 cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/2000 至 15 秒，不支援 B 快門",
+      "測光模式": "權衡式測光 (Evaluative metering)、中央偏重測光 (Center-weighted average)、重點測光 (Spot)",
+      "曝光補償": "-2EV 至 +2EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "半按快門",
+      "ISO 感光值": "自動 / 80 / 100 / 200 / 400 / 800",
+      "白平衡設定": "TTL自動白色平衡，預設白色平衡 (Daylight, Cloudy, Tungsten, Fluorescent, Fluorescent H, 共 5 種設定 )支援手動白平衡設定",
+      "自拍": "10 秒或 2 秒延時自拍自拍模式"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減/ 慢快門同步 / 關閉",
+      "閃燈範圍": "Wide : 0.45 - 3.5m ; Tele : 0.45 - 2.2m",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "2.5 吋  (86,000 像素) 2.0 吋 LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "光學觀景器",
+      "播放放大": "10X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC /  MMC",
+      "接口": "USB 2.0 Hi-Speed, AV Out",
+      "視頻輸出": "PAL / NTSC",
+      "打印協定": "PictBridge, DPOF 1.1, Exif 2.2"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "2 枚 AA 電池 (建議使用 NiMH 電池)",
+      "隨機電池及充電器": "2 枚鹼性 AA 電池",
+      "支援火牛輸入": "Canon ACK 800 變壓器 (另外選購)"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "塑膠",
+      "機身重量": "210 克",
+      "體積": "91 x 64 x 43 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "隨機軟件": "Digital Camera Solution CD-ROMArcSoft Camera Suite CD-ROM",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon PowerShot A550",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/canonixus850is_a.jpg"
+}

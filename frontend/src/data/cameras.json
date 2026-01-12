@@ -1,0 +1,2362 @@
+[
+  {
+    "name": "Canon EOS M5",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot G9 X Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M6",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 800D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 77D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot SX730 HS",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 6D Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 200D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M100",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot G1 X Mark III",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M50",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot SX740 HS",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 1500D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot SX70 HS",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS RP",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 200D Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot G7 X Mark III",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot G5 X Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M6 Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 90D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M200",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon IVY REC",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 3000D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS-1D X Mark III",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS 850D",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R5",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R6",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot ZOOM",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS M50 Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot Pick",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R3",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R5C",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R7",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R10",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R6 Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R8",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R50",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot V10",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R100",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R1",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R5 Mark II",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon PowerShot V1",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R50V",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon Cinema EOS C50",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon IXUS 285 HS A",
+    "brand": "Canon"
+  },
+  {
+    "name": "Canon EOS R6 Mark III",
+    "brand": "Canon"
+  },
+  {
+    "name": "DJI Osmo Action",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Pocket 2",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Action 2",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo Action 3",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo Action 4",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo Action 5 Pro",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo 360",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Pocket 3",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo Nano",
+    "brand": "DJI"
+  },
+  {
+    "name": "DJI Osmo Action 6",
+    "brand": "DJI"
+  },
+  {
+    "name": "Fujifilm X-T1",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X30",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-A2",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X100T",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T10",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T1 IR",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-Pro2",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X70",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-E2S",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T2",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-A3",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-A10",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T20",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X100F",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX 50S",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-E3",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-A5",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-H1",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm FinePix XP130",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T100",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T3",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm XF10",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX 50R",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T30",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX 100",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm FinePix XP140",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-A7",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-Pro3",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X100V",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T200",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T4",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-S10",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-E4",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX 100S",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T30 II",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX 50S II",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-H2S",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-H2",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T5",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-S20",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX100 II",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X100VI",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T50",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX100S II",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-M5",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-E5",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm GFX100RF",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X half",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "Fujifilm X-T30 III",
+    "brand": "Fujifilm"
+  },
+  {
+    "name": "GoPro Hero5 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero5 Session",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero4 Session",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero4 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero4 Silver",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero3+ Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero3+ Silver",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero+ LCD",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero+",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero6 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero (2018)",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero7 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero7 Silver",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero8 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero7 White",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Max",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero9 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero10 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero10 Bones",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero 11 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero 11 Black Mini",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero 12 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero 13 Black",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Hero",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Max (2025)",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Lit Hero",
+    "brand": "GoPro"
+  },
+  {
+    "name": "GoPro Max2",
+    "brand": "GoPro"
+  },
+  {
+    "name": "Hasselblad CFV-50 Digital Back (V mount)",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad Stellar",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad Lunar",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad HV",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad H5D-50c",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad Stella II",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad X2D 100C",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad X1D II 50C",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Hasselblad X2D II 100C",
+    "brand": "Hasselblad"
+  },
+  {
+    "name": "Insta360 Ace Pro",
+    "brand": "Insta360"
+  },
+  {
+    "name": "Insta360 X4 Air",
+    "brand": "Insta360"
+  },
+  {
+    "name": "Leica M9",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X1",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-LUX 20",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica D-LUX5",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-LUX2",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-Lux 30",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-Lux 3",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M-Monochrom",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X2",
+    "brand": "Leica"
+  },
+  {
+    "name": "LEICA V-LUX 40",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica D-Lux 6",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-Lux 4",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M Typ240",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M-E Ty220",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X Vario [Typ 107]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica S",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica C [Typ 112]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica T [Typ 701]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M-P [Typ240]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica D-LUX [Typ109]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-LUX [Typ114]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica S [Typ007]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X [Typ 113]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X-E [Typ 102]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica  M-Monochrom Typ 246",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q [Typ 116]",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica SL Typ 601",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M Typ262",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica X-U",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M-D Typ 262",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica TL",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica TL2",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M10",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica CL",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M10-P",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q-P",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica C-LUX",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M10-D",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica D-Lux 7",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q2",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica V-Lux 5",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica SL2",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M10 Monochrom",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica S3",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M10-R",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q2 Monochrom",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M11",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica SL2-S",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q3",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M11 Monochrom",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M11-P",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica SL3",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica D-Lux 8",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M11-D",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica SL3-S",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica M EV1",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q3 43",
+    "brand": "Leica"
+  },
+  {
+    "name": "Leica Q3 Monochrom",
+    "brand": "Leica"
+  },
+  {
+    "name": "Nikon D800E",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D800",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D3200",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 J2",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P7700",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S01",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L610",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S800c",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 V2",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D5200",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix AW110",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S31",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S5200",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 S1",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 J3",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S6500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix L28",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P520",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L820",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S9500 (US)",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D7100",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S3500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S9400",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P330",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L320",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L620",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S6600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P7800",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 AW1",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D610",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D5300",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Df",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D3300",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S6800",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S6700",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S5300",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S3600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S2800",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L830",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix L330",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix L30",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix L29",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P340",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P530",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix S9600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix AW120",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S32",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D4s",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 V3",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 J4",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S810c",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 S2",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D810",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D750",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S6900",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D5500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S3700",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S2900",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix L31",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D810A",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P610",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix S9900",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix S7000",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix AW130",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix S33",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D7200",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P900",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon 1 J5",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D5",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A10",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A100",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon DL18-50",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon DL24-85",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon DL24-500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A300",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A900",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix B500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix B700",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix W100",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D3400",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon KeyMission 360",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon KeyMission 170",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon KeyMission 80",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D5600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D7500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix W300",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D850",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P1000",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z7",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z6",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D3500",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix B600",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon CoolPix W150",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z50",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix A1000",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D780",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z5",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon D6",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z6II",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P950",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z7II",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Zfc",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z9",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z30",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z8",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Zf",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z6III",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z50II",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Coolpix P1100",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon Z5II",
+    "brand": "Nikon"
+  },
+  {
+    "name": "Nikon ZR",
+    "brand": "Nikon"
+  },
+  {
+    "name": "OM System OM-1",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System OM-5",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System Tough TG-7",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System OM-1 Mark II",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System E-M1 Mark III Astro",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System OM-3",
+    "brand": "OM System"
+  },
+  {
+    "name": "OM System OM-5 Mark II",
+    "brand": "OM System"
+  },
+  {
+    "name": "Olympus Mju Tough 8010",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Mju 7050",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus FE-5050",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus FE-4050",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus T-110",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-5",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL1s",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL2",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus XZ-1",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SP-610UZ",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-130",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-610",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VR-310",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VG-120",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VG-140",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VG-130",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-10",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-30MR",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-810",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-P3",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PM1 (PEN mini)",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL3 (PEN lite)",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SP-810UZ",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-11",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SH-21",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VG-160",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SP-620UZ",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-12",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus VR-340",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-320",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M5",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-1 iHS",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PM2 (PEN mini)",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL5 (PEN lite)",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SH-50 iHS",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus XZ-2",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-2 iHS",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus STYLUS XZ-10",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus Tough TG-830",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-630",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-16",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus SZ-15",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN E-P5",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M1",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus STYLUS 1",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus VH-520",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL6",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus STYLUS SP-100EE",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M10",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-850 iHS",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus STYLUS SH-1",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-3",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus E-PL7",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus STYLUS 1s",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M5 Mark II",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus TG-860 Tough",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus SH-2",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus TG-4 Tough",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M10 Mark II",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus TG-870 Tough",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN-F",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus SH-3",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Stylus TG-Tracker",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN E-PL8",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M1 Mark II",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-5",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M10 Mark III",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN E-PL9",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M1X",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus Tough TG-6",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M5 Mark III",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN E-PL10",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M1 Mark III",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus OM-D E-M10 Mark IV",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Olympus PEN E-P7",
+    "brand": "Olympus"
+  },
+  {
+    "name": "Panasonic LUMIX DMC-XS1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-F5",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-TZ30",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic LUMIX DMC-FH10",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-LZ30",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-SZ3",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS25 / TZ35",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-TS5",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS30",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GF6",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-LF1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-G6",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ70",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-SZ9",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic LUMIX DMC-XS3",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GX7",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GM1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS40 / TZ60",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GH4",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ1000",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-LX100",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GM5",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-TS6",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-TS30",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-SZ10",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS45 / TZ57",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS50 / TZ70",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GF7",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-G7",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GX8",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ300",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS60 / TZ80 / TZ70",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS110 / TZ100 / TX1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GF8",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-LX9 / LX10 / LX15",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GX7 Mark II / GX80 / GX85",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ2000 / FZ2500 / FZH1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-G8 / G80 / G85",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ80 / FZ82 / FZ85",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GF9 / GX800 / GX850",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GH5",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS70 / TZ90",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-G9 / G9 PRO",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GH5S",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GF10 / GF90",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS200 / ZS220 / TZ200 / TZ220 / TX2",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-GX9 / GX7 Mark III",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FT7 / TS7",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-LX100 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-S1",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-S1R",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-FZ1000 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-G90 / G95 / G99",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-S1H",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-G100 / G110",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DMC-ZS80 / TZ95",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-S5",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-GH5 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-GH6",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S5 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S5 II X",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix G9 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-G100D",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S9",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix GH7",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix FZ80D / FZ85D",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-S5D",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-G97 / G99II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix DC-ZS99 / TZ99",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S1R II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S1 II",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Panasonic Lumix S1 IIE",
+    "brand": "Panasonic"
+  },
+  {
+    "name": "Pentax K-S2",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-3 II",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-1",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-70",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax KP",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-1 II",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-3 III",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax KF",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax K-3 III Monochrome",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax WG-90",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax WG-1000",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Pentax WG-8",
+    "brand": "Pentax"
+  },
+  {
+    "name": "Ricoh GR Digital III",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh CX2",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / GR LENS A12 50mm F2.5",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / RICOH LENS S10",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh CX3",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / RICOH LENS P10",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh CX4",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh G700",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / GR LENS A12 28mm F2.5",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh CX5",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh PX",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / GXR Mount A12",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR Digital IV",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GXR / RICOH LENS A16 24-85mm F3.5-5.5",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh CX6",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-20",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-4",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-4 GPS",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "RICOH THETA",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-M1",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-30",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-30W",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-5 GPS",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR II",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-M2",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta S",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta SC",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta m15",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-50",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta V",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-60",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-6",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh G900",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR III",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta Z1",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta SC2",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-70",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-7",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR IIIx",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh Theta X",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh WG-80",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR IIIx HDF",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR III HDF",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh G900 II",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh G900SE II",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Ricoh GR IV",
+    "brand": "Ricoh"
+  },
+  {
+    "name": "Sigma SD1 Merrill",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma DP2 Merrill",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma DP1 Merrill",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma DP3 Merrill",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma dp2 Quattro",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma dp3 Quattro",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma dp1 Quattro",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma dp0 Quattro",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma sd Quattro",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma sd Quattro H",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma fp",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma fp L",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sigma BF",
+    "brand": "Sigma"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX10 III",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A99 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX100 V（已停產，由 VA 取締）",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A6500",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony FDR-X3000",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony HDR-AS300R",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-HX350",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A9",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX0",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX10 IV",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7R III",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7 III",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX100 VA",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-HX95",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-HX99",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX100 VI",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-WX800",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX0 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A6400",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7R IV",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony Cyber-shot DSC-RX100 VII",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A6100",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A6600",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A9 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-1",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7S III",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7C",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A1",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony FX3",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7R IV A",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7R III A",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-E10",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7 IV",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony FX30",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-1F",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7R V",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-E1",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-1 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A6700",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7C II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A7C R",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A9 III",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony ZV-E10 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony A1 II",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony FX3A",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony FX2",
+    "brand": "Sony"
+  },
+  {
+    "name": "Sony RX1R III",
+    "brand": "Sony"
+  }
+]

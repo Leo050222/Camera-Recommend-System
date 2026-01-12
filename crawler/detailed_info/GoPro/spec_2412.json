@@ -1,0 +1,72 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2412",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "GoPro Hero10 Black",
+      "主要賣點": "2,360 萬有效像素5.3K60p 超高清影片10 米防水HyperSmooth 4.0 電子防震技術前置彩色顯示屏2.27\" 觸控式屏幕2.7K240p 慢動作影片內置 Wi-Fi + 藍",
+      "相機格式": "2400 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2021 年 9 月",
+      "耐用特性": "10 米防水"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2400 萬像素",
+      "有效像素": "2360 萬像素",
+      "感光元件種類": "CMOS",
+      "最大解像度": "19.6MP",
+      "解像度選擇": "19.6MP",
+      "質素調較": "廠商未有提供數據",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3",
+      "動畫解像度": "Video 5.3K60, 4K120 + 2.7K240 Wide FOV\r\n\r\n**16:9 Aspect Ratio** --- 5.3K Wide Lens 60, 30, 24 fps Linear Lens 60, 30, 24 fps Linear + Horizon Leveling 60, 30, 24 fps Narrow Lens 60, 30, 24 fps 4K Wide Lens 120, 60, 30, 24 fps SuperView Lens 60, 30, 24 fps Linear Lens 120, 60, 30, 24 fps Linear + Horizon Leveling 120, 60, 30, 24 fps Narrow Lens 120, 60, 30, 24 fps 2.7K Wide Lens 240, 120, 60 fps SuperView Lens 120, 60 fps Linear Lens 240, 120, 60 fps Linear + Horizon Leveling 240, 120, 60 fps Narrow Lens 240, 120, 60 fps 1080p Wide Lens 240, 120, 60, 30, 24 fps SuperView Lens 120, 60, 30, 24 fps Linear Lens 240, 120, 60, 30, 24 fps Linear + Horizon Leveling 240, 120, 60, 30, 24 fps Narrow Lens 240, 120, 60, 30, 24 fps 4:3 Aspect Ratio --- 4K Wide Lens 60, 30, 24 fps Linear Lens 60, 30, 24 fps Linear + Horizon Leveling 60, 30, 24 fps Narrow Lens 60, 30, 24 fps 2.7K Wide Lens 120, 60 fps Linear Lens 120, 60 fps Linear + Horizon Leveling 120, 60 fps Narrow Lens 120, 60 fps Looping --- 4K Wide Lens 30 fps SuperView Lens 30 fps Linear Lens 30 fps Linear + Horizon Leveling. 30 fps 1080p Wide Lens 120, 60 fps SuperView Lens 120, 60 fps Linear Lens 120, 60 fps Narrow Lens 120, 60 fps Linear + Horizon Leveling. 120, 60 fps Intervals Max, 5m, 20m, 60m, 120m Video File Format --- MP4 (H.264/AVC), MP4 (H.265/HEVC) Max Video Bit Rate --- 100Mbps (2.7K, 4K, 5.3K) Additional Video Settings --- HyperSmooth 4.0 Video Stabilization + Boost, HindSight, Scheduled Capture, Duration Capture, On-Screen Shortcuts, Touch Zoom, 8x Slo-Mo, ProtuneTime Lapse\r\nTimeWarp 3.0 Video --- 4K Wide, Linear Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 2.7K Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 1440p Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed 1080p Wide, Linear, Narrow Lenses Auto, 2x, 5x, 10x, 15x, 30x Speed Time Lapse Video --- 4K Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 2.7K Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1440p Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1080p Wide, Linear Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Night Lapse Video --- 4K Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 2.7K Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1440p Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval 1080p Wide, Linear Lenses Auto, 4s, 5s, 10s, 15s, 20s, 30s, 1m, 2m, 5m, 30m, 60m Interval Time Lapse Photo --- Wide, Linear, Narrow Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Night Lapse Photo --- Wide, Linear, Narrow Lenses 0.5s, 1s, 2s, 5s, 10s, 30s, 1m, 2m, 5m, 30m, 60m Interval Additional Video Settings --- Scheduled Capture, Duration Capture, On-Screen Shortcuts, Touch Zoom, Protune, RAW Photo Capture (Time Lapse and Night Lapse Modes)",
+      "動畫種類": "MP4（H.264/AVC）、MP4（H.265/HVEC）",
+      "動畫音效": "支援",
+      "雜訊消除": "支援",
+      "防手震功能": "HyperSmooth 4.0 電子防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "mm",
+      "135 格式焦距": "mm 至  mm",
+      "變焦能力": "",
+      "自動對焦情況": "",
+      "手動對焦": "不支援",
+      "正常對焦範圍": "廠商未有提供數據",
+      "微距對焦範圍": "廠商未有提供數據"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "自動 至 廠商未有提供數據 秒，不支援 B 快門",
+      "曝光補償": "-2EV 至 +2EV 以  級調整",
+      "ISO 感光值": "自動（最高可達 ISO 6400）",
+      "白平衡設定": "Auto（自動）（預設）2300K、2800K、3200K、4000K、4500K、 5000K、5500K、6000K、6500K 與 Native（原始色調）廠商未有提供數據手動白平衡設定",
+      "自拍": "支援自拍模式",
+      "定時拍攝": "支援"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "2.27 吋 觸控式顯示屏 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "microSD / microSDHC / microSDXC",
+      "接口": "USB 3.2 Gen 1（Type-C）"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "專用鋰離子充電池（1720mAh）",
+      "隨機電池及充電器": "支援 USB 充電"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "10 米防水",
+      "機身重量": "",
+      "重量(含電池)": "158 克",
+      "體積": "71.0 x 55.0 x 33.6mm"
+    },
+    "其它資料 OTHERS": {
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "GoPro Hero10 Black",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2022/04/gopro_2421_1649957338.jpg"
+}

@@ -1,0 +1,89 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1806",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Fujifilm FinePix HS50EXR",
+      "主要賣點": "42 倍 24-1000mm 光學變焦、Full HD 攝錄、EXR-CMOS II、Phase Detection AF、360° Motion Panorama mode",
+      "相機格式": "1600 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2013 年 1 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1600 萬像素",
+      "有效像素": "1600 萬像素",
+      "感光元件大小": "1/2 吋",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Fujifilm  EXR CMOS II",
+      "最大解像度": "4608 x 3456",
+      "解像度選擇": "L : (4:3) 4608 x 3456 / (3:2) 4608 x 3072 / (16:9) 4608 x 2592 / (1:1) 3456 x 3456M : (4:3) 3264 x 2448 / (3:2) 3264 x 2176 / (16:9) 3264 x 1840 / (1:1) 2432 x 2432S : (4:3) 2304 x 1728 / (3:2) 2304 x 1536 / (16:9) 1920 x 1080 / (1:1) 1728 x 1728360° Vertical 11520 x 1624 Horizontal 11520 x 1080180° Vertical 5760 x 1624 Horizontal 5760 x 1080120° Vertical 3840 x 1624 Horizontal 3840 x 1080",
+      "壓縮模式": "JPEG (EXIF 2.2)",
+      "質素調較": "Fine, Normal",
+      "無壓縮影像格式": "RAW (RAF)",
+      "影像比例": "3:2 / 4:3 / 16:9 / 1:1",
+      "動畫解像度": "1,920 x 1,080 @ 60fps (Full HD)1,280 x 720 @2 60fps (HD)640 x 480 @ 30fps(立體聲收音)",
+      "動畫種類": "MPEG4 MOV, H.264",
+      "動畫音效": "立體聲",
+      "雜訊消除": "支援",
+      "防手震功能": "光學防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "Fujinon 30x zoom lens",
+      "鏡片焦距": "4.4-185 mm",
+      "135 格式焦距": "24 mm 至 1000 mm",
+      "變焦能力": "42X",
+      "數碼變焦": "2X",
+      "光圈範圍": "F2.8 - 5.6",
+      "自動對焦情況": "中央 ; 區域 ; 多點 ; 連續(EXR AUTO, 動畫) ; 手動 AF (包括 One-push AF 模式 );人面對焦",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "45 cm - 無限遠",
+      "微距對焦範圍": "1 cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/4000 至 30 秒，不支援 B 快門",
+      "測光模式": "TTL 256 分區測光、多點測光、重點測光、平均測光",
+      "曝光補償": "-2EV 至 +2EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "±1 / 3EV ; ±2 / 3EV ; ±1EV",
+      "ISO 感光值": "100 / 200 / 400 / 800 / 1600 / 3200 / 6400 (M) / 12800 (S)",
+      "白平衡設定": "自動 / 預設, 自定, 睛天, 陰天, 螢光燈(日光, 暖白, 冷白), 白熱燈支援手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "H : approx. 11fps (max. 5 frames)M : approx. 6.0fps (max. 5 frames)L : approx. 3.0fps (max. 11 frames)SH : approx. 16fps (max. 13 frames ; Size M,S)"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "消除紅眼關閉：自動、強制閃光、關閉閃光、慢速同步消除紅眼啟動: 防紅眼自動、防紅眼+強制閃光、關閉閃光、防紅眼+慢速同步",
+      "閃燈範圍": "廣角 : 約 30cm - 8m遠攝 : 約 2.5m - 4m",
+      "外接閃燈": "支援，支援機頂熱靴",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 多角度 TFT LCD 吋  (920000 像素)  LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "EVF 電子觀景器, 0.26 吋, 92 萬點，光學觀景器的準確度為 100%"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC",
+      "內存": "20MB",
+      "接口": "USB 2.0 , AV Out",
+      "視頻輸出": "NTSC / PAL",
+      "打印協定": "DPOF, Exif 2.2"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "Li-ion NP-W126",
+      "隨機電池及充電器": "Li-ion NP-W126及專用充電機",
+      "電池壽命": "500  張"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "758 克",
+      "重量(含電池)": "808 克",
+      "體積": "134.9 x 101.3 x 145.9 mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "42 倍 24-1000 光學變焦Full HD 攝錄EXR CMOS II自動場景偵測模式360° Motion Panorama可另購外置式閃光燈 EF-42 / EF-20模擬菲林包圍 : PROVIA / STD, Velvia / VIVID, ASTIA / SOFT",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Fujifilm FinePix HS50EXR",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2012/01/fujifilm_1658_1325757813.jpg"
+}

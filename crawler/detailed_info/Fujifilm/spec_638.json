@@ -1,0 +1,77 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=638",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Fujifilm FinePix A400",
+      "相機格式": "420 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2006 年 1 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "420 萬像素",
+      "有效像素": "400 萬像素",
+      "感光元件大小": "1/2.5 吋",
+      "感光元件種類": "CCD",
+      "感光元件生產商": "Fujifilm",
+      "最大解像度": "2303 X 1728",
+      "解像度選擇": "2303 X 1728 ; 2303 X 1536 (3:2) ; 1600 X 1200 ; 1280 X 960 ; 640 X 480",
+      "壓縮模式": "JPEG(Exif Ver2.2), DPOF",
+      "質素調較": "Fine / Normal",
+      "影像比例": "3",
+      "動畫解像度": "320 X 240 @ 10 fps up to 60 sec, 160 X 120 @10 fps up to 240 sec",
+      "動畫種類": "AVI Motion JPEG"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "6.4 - 19.2 mm",
+      "135 格式焦距": "38 mm 至 114 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "5.2X",
+      "光圈範圍": "F 3.3 - 8.5",
+      "自動對焦情況": "TTL contrast type",
+      "正常對焦範圍": "70cm - 無限遠",
+      "微距對焦範圍": "10cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/1500 至 2 秒，不支援 B 快門",
+      "測光模式": "64 區段TTL測量",
+      "曝光補償": "-2 EV 至 +2 EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "ISO 感光值": "Auto ISO 100  / 200  / 400",
+      "白平衡設定": "Auto, 晴天 , 陰天 , 螢光(3 種設定) , 鎢絲",
+      "自拍": "2 / 10 秒自拍模式",
+      "連拍": "0.53秒，可連拍 2 張"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "Auto、強制閃光、消除紅眼、慢速閃光、關閉、慢速閃光┼消除紅眼",
+      "閃燈範圍": "0.7 - 4.6m ( wide ) ; 0.7 - 2.6m ( tele )",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋  (77,000 像素) LTP TFT LCD 熒光幕 ，視野率為 75 %",
+      "光學觀景器": "支援，光學觀景器的準確度為 94%"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "xD-Picture card",
+      "跟機記憶體": "12",
+      "接口": "USB 2.0",
+      "視頻輸出": "支援 PAL/NTSC",
+      "打印協定": "DPOF、PictBridge、EXIF 2.2"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "AA X 2",
+      "隨機電池及充電器": "AA Alkaline X2",
+      "支援火牛輸入": "支援"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "塑膠",
+      "機身重量": "126 克",
+      "體積": "93 X 60 X 28mm"
+    },
+    "其它資料 OTHERS": {
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Fujifilm FinePix A400",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/fujifilm_f460_a.jpg"
+}

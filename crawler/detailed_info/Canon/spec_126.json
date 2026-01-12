@@ -1,0 +1,84 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=126",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon PowerShot S40",
+      "相機格式": "410 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2001 年 10 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "410 萬像素",
+      "有效像素": "390 萬像素",
+      "感光元件大小": "1/1.8 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "2272 x 1704",
+      "解像度選擇": "2272 x 1704 ; 1600 x 1200 ; 1024 x 768 ; 640 x 480",
+      "壓縮模式": "JPEG (EXIF)",
+      "質素調較": "RAW, Super-Fine, Fine, Normal",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "1",
+      "動畫解像度": "320 x 240 (最長每段 30 秒), 160 x 120 (最長每段 120 秒), 約每秒 15 格",
+      "動畫種類": "AVI",
+      "動畫音效": "單聲道 WAV 檔案",
+      "雜訊消除": "支援, 當快門速度慢於 1.3 秒時便自動開啟"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "7.1 - 21.3 mm",
+      "135 格式焦距": "35 mm 至 105 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "3.6X",
+      "光圈範圍": "F2.8 - F4.9",
+      "自動對焦情況": "TTL, AiAF (artificial intelligence autofocus) 三點自動對焦",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "80 cm - 無限遠",
+      "微距對焦範圍": "10 cm (W) / 30 cm (T) - 80 cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/1500 至 15 秒，不支援 B 快門",
+      "測光模式": "權衡式測光 (Elevative metering), 中央重點平均測光 (center-weighted metering), 重點測光 (Spot metering)",
+      "曝光補償": "-2EV to +2EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "-2EV to +2EV 以 1/3EV 級調整",
+      "ISO 感光值": "auto / 50 / 100 / 200 / 400 (在 auto 模式時, ISO 將自動設於 ISO 50 至 100)",
+      "白平衡設定": "自動, 個人設定及 6 種預設模式Daylight, Cloudy, Tungsten, Fluofluorescent, Flash, Fluorescent High手動白平衡設定",
+      "自拍": "支援, 2 秒或 10 秒自拍模式",
+      "連拍": "普通連拍模式: 每秒 1.5 張, 高速連怕模式: 每秒 2.5 張 (當使用 Large 或 Fine 模式時, 須關閉 LCD)",
+      "定時拍攝": "支援, 便用電腦專用軟件"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動, 強制閃光, 強制關閉, 消除紅眼, 慢速同步",
+      "閃燈範圍": "自動 ISO 模式: 35 cm - 4.8 m (廣角), 35 cm - 3.0 m (遠攝) / ISO 100 時: 55 cm - 4.0 m (廣角), 55 cm - 2.5 m (遠攝)",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋 TFT LCD 熒光幕",
+      "光學觀景器": "支援, 光學",
+      "播放放大": "6X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "CF 記憶咭 (Type I 及 Type II)",
+      "接口": "通用序列匯流排 (USB), A/V Output (可選擇PAL或 NTSC ), CompactFlash™ Type I & II",
+      "視頻輸出": "支援, 可選 NTSC 或 PAL, 單聲道音效",
+      "打印協定": "DPOF, 支援直接打印 (Canon Direct Print 技術)"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "Canon 鋰離子電池 NB-2L",
+      "隨機電池及充電器": "Canon 鋰離子電池 NB-2L及直流電轉駁器套裝ACK700"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "260 克",
+      "重量(含電池)": "323 克",
+      "體積": "112 x 58 x 42 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon PowerShot S40",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/canond30_a.jpg"
+}

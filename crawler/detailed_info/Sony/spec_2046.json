@@ -1,0 +1,78 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2046",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Sony Cyber-shot DSC-KW11",
+      "主要賣點": "180° 旋轉 21mm 超廣角鏡頭、1920 萬像 Exmor RS CMOS、內置 Wi-Fi 及 NFC、3.3 吋 Touch LCD",
+      "相機格式": "2100 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2014 年 8 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2100 萬像素",
+      "有效像素": "1920 萬像素",
+      "感光元件大小": "1/2.3 吋",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Sony Exmor RS CMOS",
+      "最大解像度": "5056 x 3792",
+      "解像度選擇": "5056 x 3792 ; 3648 x 2736 ; 2592 x 1944 ; 640 x 480 ; 5056 x 2848 ; 1920 x 1080",
+      "壓縮模式": "JPEG (EXIF 2.3)",
+      "質素調較": "Fine、Standard",
+      "影像比例": "4:3 / 16:9",
+      "動畫解像度": "1920 x 1080 @ 30p ; 1280 x 720 @ 30p",
+      "動畫種類": "MP4",
+      "動畫音效": "內置單聲道麥克風",
+      "訊號轉換器": "12 bits",
+      "防手震功能": "電子防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "Sony 鏡頭",
+      "鏡片焦距": "4 mm",
+      "135 格式焦距": "21 mm 至 21 mm",
+      "變焦能力": "1X",
+      "數碼變焦": "7.9X",
+      "光圈範圍": "f/2.0",
+      "自動對焦情況": "多點自動對焦 / 面部追蹤對焦"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "美食 / 防震系統 / 風景 / 夜間 / 高感光度 / 寵物 / 海邊 / 雪地",
+      "快門速度": "1/8000 至 2 秒，不支援 B 快門",
+      "測光模式": "多區測光",
+      "曝光補償": "-2EV to +2EV 以 1/3EV 級調整",
+      "ISO 感光值": "",
+      "白平衡設定": "自動 / 日光 / 多雲 / 白熾燈 / 螢光照明冷白 / 螢光照明日光白 / 螢光照明日光",
+      "自拍": "支援、10s / 5s / 2s自拍模式",
+      "連拍": "0.33fps 連拍 4 張"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈範圍": "內置 LED 補光燈",
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.3 吋 吋  (1,229,760 像素) XtraFine OLED 觸控屏幕 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器",
+      "播放放大": "8X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "microSD / microSDHC / microSDXCMemory Stick Micro / Memory Stick Micro (Mark2)",
+      "接口": "Micro USB 2.0",
+      "視頻輸出": "USB 2.0",
+      "打印協定": "Exif Print / PRINT Image Matching (PIM3)"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "NP-BN 專用鋰充電池",
+      "隨機電池及充電器": "NP-BN 專用鋰充電池及專用充電器"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "機身重量": "120 克",
+      "重量(含電池)": "136 克",
+      "體積": "57.7 x 125 x 20.1mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "180° 旋轉鏡頭內置 Wi-Fi 及 NFC支援臉部偵測、格網線、美容效果功能",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Sony Cyber-shot DSC-KW11",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2016/02/sony_2170_1454559229.jpg"
+}

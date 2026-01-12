@@ -1,0 +1,86 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1753",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon PowerShot SX160 IS",
+      "主要賣點": "16x 變焦、強化 Scene Detection 技術、HD 高清立體聲拍片、內置 Intelligent IS 防震",
+      "相機格式": "1660 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2012 年 8 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1660 萬像素",
+      "有效像素": "1600 萬像素",
+      "感光元件大小": "1/2.3 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "4608 x 3456",
+      "解像度選擇": "4608 x 3456 ; 4608 x 2592 ; 4608 x 3072 ; 3456 x 3456 ; 3264 x 2448 ; 3264 x 1832 ; 3264 x 2176 ; 2448 x 2448 ; 1920 x 1064 ; 1600 x 1200 ; 1600 x 1064 ; 1200 x 1200 ; 640 x 480 ; 640 x 360 ; 640 x 424 ; 480 x 480",
+      "壓縮模式": "JPEG Exif 2.2",
+      "質素調較": "Super Fine, Fine, Normal",
+      "影像比例": "4:3 / 16:9",
+      "動畫解像度": "1280 x 720 @ 25fps640 x 480 @ 30 fps模型效果 Time Lapse Movie @ 6/3/1.5fpsiFrame Movie (HD)",
+      "動畫種類": "無間斷 H.264 有聲短片",
+      "動畫音效": "立體聲",
+      "雜訊消除": "支援",
+      "防手震功能": "光學防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "設有 IS 光學防震",
+      "鏡片焦距": "mm",
+      "135 格式焦距": "28 mm 至 448 mm",
+      "變焦能力": "16X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F3.5 - F5.9",
+      "自動對焦情況": "人面對焦 ; 人面追蹤 ; 中間點對焦 ; 手動",
+      "手動對焦": "支援",
+      "正常對焦範圍": "50cm 至無限遠",
+      "微距對焦範圍": "1cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "Smart Auto，可偵測達 32 個Creative Filters：魚眼、模型、玩具相機、黑白、超級鮮豔、海報效果、Color Accent、Color Swap)",
+      "快門速度": "1/2500 至 15 秒，不支援 B 快門",
+      "測光模式": "平均測光 (Evaluation), 中央重點平均測光 (Centre-Weighted Averaging), 點測光 (Spot)",
+      "曝光補償": "-2EV 至 +2EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "可包圍 3 張，+/- 0.3, 0.7, 1.0, 1.3, 1.7, 2.0 EV",
+      "ISO 感光值": "Auto / 80 / 100 / 200 / 400 / 800 / 1600",
+      "白平衡設定": "自動, 包括人臉偵測白平衡, Daylight, Cloudy, Tungsten, Fluorescent, Fluorescent H, Flash), 手動白平衡支援手動白平衡設定",
+      "自拍": "2 或 10 秒自拍模式自拍模式自拍模式",
+      "連拍": "0.8fps 直至拍滿記憶卡為止"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減 / 慢快門同步 / 閉閉，支援 +/- 2EV 閃燈補償",
+      "閃燈範圍": "3 米",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 吋  (230,000 像素) TFT LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器",
+      "播放放大": "10X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC",
+      "接口": "USB 2.0 Hi-Speed、AV Out、DC In",
+      "視頻輸出": "PAL/NTSC",
+      "打印協定": "PictBridge, DPOF, Exif Print"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "2 枚 AA 電池",
+      "隨機電池及充電器": "2 枚 AA 鹼性電池",
+      "電池壽命": "380 張",
+      "支援火牛輸入": "支援 ACK800 火牛"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "膠",
+      "機身重量": "",
+      "重量(含電池)": "291 克",
+      "體積": "111 x 73 x 44 mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "內置 DIGIC 4 影像處理器強化 Scene Detection 技術HD 高清立體聲拍片",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon PowerShot SX160 IS",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2012/02/canon_1707_1330419046.jpg"
+}

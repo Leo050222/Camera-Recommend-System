@@ -1,0 +1,81 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2339",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DC-S1H",
+      "主要賣點": "全片幅L-mount防塵防水滴耐寒5 軸 6 級混合防震最高 6K24p 超高清攝錄14 級 V-Log4:2:2 10-bit 內置攝錄576 萬像素電子觀景器",
+      "相機格式": "2528 萬像素，可換鏡頭式數碼相機",
+      "推出日期": "約 2019 年 8 月",
+      "耐用特性": "防塵、防水滴、攝氏零下 10 度耐寒",
+      "AI_描述": "Panasonic Lumix DC-S1H 是一款2528萬像素、全片幅L-mount可換鏡頭相機，具備防塵防水滴及-10°C耐寒機身、5軸6級混合防震、最高6K/24p超高清攝錄、14級V-Log與4:2:2 10-bit內錄，以及576萬像素電子觀景器，可在嚴苛環境下可靠使用、提供更穩定的手持拍攝與更細膩的取景，並以高位深與寬動態範圍提升影片後期可塑性，同時兼顧高解析度照片與鏡頭擴充的靈活性。"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "2528 萬像素",
+      "有效像素": "2420 萬像素",
+      "感光元件格式": "35mm 全片幅",
+      "感光元件大小": "35.6mm x 23.8mm",
+      "感光元件種類": "CMOS",
+      "最大解像度": "6000 x 4000",
+      "解像度選擇": "【3:2】6000 x 4000(L) / 4272 x 2848(M) / 3024 x 2016(S) / 12000 x 8000(XL)【4:3】5328 x 4000(L) / 3792 x 2848(M) / 2688 x 2016(S) / 10656 x 8000(XL)【16:9】6000 x 3368(L) / 4272 x 2400(M) / 3024 x 1704(S) / 12000 x 6736(XL)【1:1】4000 x 4000(L) / 2848 x 2848(M) / 2016 x 2016(S) / 8000 x 8000(XL)",
+      "壓縮模式": "JPEG（EXIF 2.31）",
+      "質素調較": "Fine / Standard",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:3 / 3:2 / 16:9 / 1:1",
+      "動畫解像度": "Mov (16:9)：59.94Hz Full-frame [6K] 5952x3968 (3:2): 23.98p, 200Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM, High-Res Audio) *HLG is selectable. Full-frame [C4K] 4096x2160: 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra)* / 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra)* / 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. Full-frame [4K] 3840x2160: 29.97p, 400Mbps (4:2:2 10-bit ALL-Intra)* / 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. 23.98p, 400Mbps (4:2:2 10-bit ALL-Intra)* / 150Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. Full-frame [FHD] 1920x1080: 119.88p, 150Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM, High-Res Audio) *HLG is selectable. 59.94p, 200Mbps (4:2:2 10-bit ALL-Intra)* / 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. 59.94i, 100Mbps (4:2:2 10-bit ALL-Intra)* / 50Mbps (4:2:2 10-bit LongGOP)* (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. 47.95p, 100Mbps (4:2:0 10-bit LongGOP)* (H.265/HEVC, LPCM, High-Res Audio) *HLG is selectable. 29.97p, 200Mbps (4:2:2 10-bit ALL-Intra)* / 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable. 23.98p, 200Mbps (4:2:2 10-bit ALL-Intra)* / 100Mbps (4:2:2 10-bit LongGOP)* / 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, LPCM, High-Res Audio) *HLG is selectable.AVCHD Progressive (16:9)：[FHD] 1920x1080: 50.00p, 28Mbps (4:2:0 8-bit LongGOP) (Dolby Audio) 50.00i, 24Mbps (4:2:0 8-bit LongGOP) (Dolby Audio) (Sensor output is 25.00fps) 50.00i, 17Mbps (4:2:0 8-bit LongGOP) (Dolby Audio) (Sensor output is 50.00fps) 23.98p, 24Mbps (4:2:0 8-bit LongGOP) (Dolby Audio)MPEG 4：59.94Hz Full-frame [4K] 3840x2160: 29.97p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC) 23.98p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC) 29.97p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) Full-frame [FHD] 1920x1080: 59.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) Super 35mm / Pixel by Pixel [4K] 3840x2160: 59.94p, 100Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC) 29.97p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC) 23.98p, 72Mbps (4:2:0 10-bit LongGOP) (H.265/HEVC, AAC) 29.97p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 100Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) Super 35mm / Pixel by Pixel: 59.94p, 28Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 29.97p, 20Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC) 23.98p, 24Mbps (4:2:0 8-bit LongGOP) (H.264/MPEG-4 AVC, AAC)AVCHD (16:9)：59.94Hz Full-frame / Super 35mm / Pixel by Pixel [FHD] 1920x1080: 59.94p (Sensor output is 59.94fps), 28Mbps (4:2:0 8-bit LongGOP) (Dolby) 59.94i (Sensor output is 59.94fps), 17Mbps (4:2:0 8-bit LongGOP) (Dolby) 59.94i (Sensor output is 29.97fps), 24Mbps (4:2:0 8-bit LongGOP) (Dolby) 23.98p (Sensor output is 23.98fps), 24Mbps (4:2:0 8-bit LongGOP) (Dolby)",
+      "動畫種類": "MOV: H.264/MPEG-4 AVC, H.265/HEVCMP4: H.264/MPEG-4 AVC, H.265/HEVCAVCHD Progressive, AVCHD",
+      "動畫音效": "立體聲",
+      "雜訊消除": "支援",
+      "防手震功能": "5 軸 6 級 Dual IS 2",
+      "AI_描述": "这台相机采用35mm全片幅24.2MP CMOS（2528万总像素），静态照片最高6000×4000并提供4:3/3:2/16:9/1:1多画幅与L/M/S/XL（最高12000×8000）解析度选择，支持JPEG Fine/Standard与RAW；视频覆盖6K 3:2 23.98p 10-bit、全片幅C4K/4K最高10-bit 4:2:2 ALL-Intra 400Mbps并可选HLG、FHD最高119.88p，以及Super35/逐点读取模式，容纳MOV/MP4/AVCHD多格式与H.264/H.265编码、LPCM高解析/立体声及Dolby/AAC音频，同时具备噪点消除与5轴6级Dual I.S.2防抖，整体带来高画质与多画幅输出、更大的后期调色与动态范围空间、慢动作与裁切的创作弹性，以及更稳定的手持拍摄与更完整的收音体验。"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/16000 至 60 秒，支援 B 快門",
+      "測光模式": "1728 多區測光高光偏重測光中央偏重平均測光重點測光",
+      "曝光補償": "+/-5EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "+/-3EV, 以 1/3EV、2/3 EV 或 1EV 間距連拍 3 / 5 / 7 張",
+      "ISO 感光值": "Auto / 50* / 100 / 200 / 400 / 800 / 1600 / 3200 / 6400 / 12800 / 25600 / 51200 / 102400* / 204800*（*擴展感光度）",
+      "白平衡設定": "自動（3 種）、日光、陰天、多雲、白熾燈、閃光燈、色溫 1-4、自定白平衡 1-4支援，並設有白平衡補償及白平衡包圍手動白平衡設定",
+      "自拍": "2 秒或 10 秒延時自拍自拍模式",
+      "連拍": "機械快門：最高 9fps（固定焦點）/ 6fps（追蹤對焦）電子快門：最高 9fps（固定焦點）/ 5fps（追蹤對焦））最多連拍 60 張 RAW 檔或 60 張 RAW + JPEG 或 999 張 JPEG",
+      "定時拍攝": "支援",
+      "AI_描述": "这台相机提供 A/S/M 曝光模式、1/16000–60 秒与 B 快门的宽快门范围、1728 区的多种测光（含高光偏重、中央偏重、平均、重点）、±5EV 以 1/3EV 调整的曝光补偿与 AE-L、±3EV 的曝光包围（1/3EV、2/3EV、1EV 步进，3/5/7 张），ISO 覆盖 Auto 至扩展 50–204800，白平衡包含 3 种自动、日光/阴天/多云/白炽灯/闪光灯、色温与 1–4 组自定，并支持补偿与包围以及手动设定，另具 2/10 秒自拍、定时拍摄与机械/电子最高 9fps 连拍（固定/追焦分别最高 9/6fps 与 9/5fps，缓存最多 60 张 RAW 或 999 张 JPEG），未提供场景模式；整体体验是在强光到微光与逆光环境下都能灵活精准控光、色彩可细致校准、支持高速连拍与一定的追焦稳定性、容错与后期空间充足，但需要用户具备一定手动控制与理解参数的能力。"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動、自動防紅眼、強制、強制防紅眼、慢速同步、慢速同步防紅眼、關閉",
+      "外接閃燈": "支援，支援，透過熱靴",
+      "閃燈同步模式": "支援前後簾快門",
+      "AI_描述": "相機提供多種閃光模式（自動、紅眼消除、強制、慢速同步及其紅眼消除、關閉）、支援透過熱靴外接閃燈，並具備前簾與後簾同步，帶來在不同場景下的高彈性與可控性：日常與人像可抑制紅眼，強制閃光便於逆光補光，慢速同步能保留環境光並營造動感拖影，前/後簾決定拖影方向更自然，而外接閃燈則大幅提升出力、續航與控光拓展性。"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3\" 觸控式 吋  (233 萬 像素) 多角度觸控屏幕、3:2 比例 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "576 萬像素電子觀景器，光學觀景器的準確度為 100%",
+      "播放放大": "16X",
+      "AI_描述": "該相機配備 3 吋、約 233 萬像素的 3:2 比例多角度觸控螢幕與 576 萬像素電子觀景器，兩者皆具 100% 視野率，並支援 16 倍回放放大，帶來靈活翻轉與直覺觸控操作、準確無裁切的取景與細膩清晰的觀感，且可在回放時大幅放大以便檢視對焦與細節。"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "DMW-BLJ31 專用鋰充電池",
+      "電池手柄": "DMW-BGS1 直度電池手柄",
+      "隨機電池及充電器": "DMW-BLJ31 專用鋰充電池及DMW-BTC14 專用充電池器，另支援 USB 充電",
+      "電池壽命": "400 張（CIPA 標準）",
+      "AI_描述": "该相机采用 DMW-BLJ31 专用锂充电池，支持 DMW-BGS1 直度电池手柄，标配 DMW-BLJ31 电池与 DMW-BTC14 充电器并可进行 USB 充电，按 CIPA 标准续航约 400 张，整体提供多样且便捷的供电方式，外出拍摄可通过电池手柄延长续航，而 400 张的电池寿命在常规拍摄下足够但长时间高强度使用时可能需要额外电池备援。"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "耐用特性": "防塵、防水滴、攝氏零下 10 度耐寒",
+      "腳架座材料": "金屬",
+      "機身重量": "1052 克",
+      "重量(含電池)": "1164 克",
+      "體積": "151.0 x 114.2 x 110.4mm",
+      "AI_描述": "这款相机具备防尘、防水滴与摄氏零下10度耐寒的耐用特性，配有金属脚架座以提升固定可靠性，机身尺寸151.0×114.2×110.4mm、重量1052克（含电池1164克）带来扎实稳定的手感与更好的抗震表现，但也意味着体积偏大、携带与长时间手持会更费力，更适合在恶劣环境下进行户外或专业拍摄。"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，DMW-RS2 遙控線",
+      "": "規格比拼",
+      "AI_描述": "该相机支持通过 DMW-RS2 有线遥控线进行遥控快门与拍摄控制，有助于在长曝光、微距、夜景或三脚架使用等场景中避免触碰机身引起的震动，实现更稳定的成像与更便捷的操作。"
+    }
+  },
+  "camera_name": "Panasonic Lumix DC-S1H",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2023/12/panasonic_2469_1701863651.jpg"
+}

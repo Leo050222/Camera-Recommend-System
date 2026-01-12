@@ -1,0 +1,87 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1434",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon PowerShot S95",
+      "主要賣點": "鏡頭操控環、DIGIC 4 影像處理器、4 級防震 Hybrid IS 防震鏡頭、f/2.0 大光圈、HD 高清拍片",
+      "相機格式": "1040 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2010 年 8 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1040 萬像素",
+      "有效像素": "1000 萬像素",
+      "感光元件大小": "1/1.7 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "3648 x 2736",
+      "解像度選擇": "3648 x 2736 ; 2816 x 2112 ; 2272 x 1704 ; 1600 x 1200 ; 640 x 480; 3648 x 2048 (Widescreen), 1824 x 1368 (Low light)",
+      "壓縮模式": "JPEG (EXIF 2.2)",
+      "質素調較": "Normal, Fine",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "4:/3 / 3:2 / 16:9 / 1:1 / 4:5",
+      "動畫解像度": "1280 x 720 @ 24fps640 x 480 @ 30 fps320 x 240 @ 30 fps1280 x 720 / 640 x 480 模型效果 Time Lapse Movie @ 6/3/1.5fps",
+      "動畫種類": "H.264 MOV 格式",
+      "動畫音效": "Linear PCM 格式 (立體聲)",
+      "雜訊消除": "支援",
+      "防手震功能": "Hybrid IS 光學防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "一枚 UA 鏡片及 2 片雙面非球面鏡",
+      "鏡片焦距": "6.0 - 22.5 mm",
+      "135 格式焦距": "28 mm 至 105 mm",
+      "變焦能力": "3.8X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F2.0 - F4.9",
+      "自動對焦情況": "TTL 自動對焦、面部對焦",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "44cm - 無限遠",
+      "微距對焦範圍": "4cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "Portrait, Landscape, Special Scene, Night Snapshot, Stitch Assist, Low Light",
+      "快門速度": "1/1600 至 15 秒，不支援 B 快門",
+      "測光模式": "平均測光 (Evaluative), 中央重點平均測光 (Centre-Weighted Averaging), 點測光 (Spot)",
+      "曝光補償": "-2EV 至 +2EV 以 1/3EV 級調整",
+      "自動曝光鎖": "支援",
+      "ISO 感光值": "自動 / 80 / 100 / 125 / 160 / 200 / 250 / 320 / 400 / 500 / 640 / 800 / 1000 / 1250 / 1600 / 2000 / 2500 / 3200",
+      "白平衡設定": "自動、日光、密雲、鎢絲燈、光管、高色溫光管、閃光燈、水底支援手動白平衡設定",
+      "自拍": "2 秒 / 10 秒 / 手動調較 / 人面識別自拍模式",
+      "連拍": "Normal: 1.9 fps ; AF: 0.7fps ; LV: 0.8fps (Low Light: 3.9fps)",
+      "定時拍攝": "支援"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減 / 慢快門同步 / 閉閉 / 閃燈輸出補償 / 閃燈曝光鎖",
+      "閃燈範圍": "廣角: 0.5m - 6.5m遠攝: 0.9m -3.0m",
+      "閃燈同步模式": "支援後簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 吋  (461,000 像素 像素) PureColor II G LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器",
+      "播放放大": "10X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC / MMC / MMCplus / HC MMCplus",
+      "接口": "USB 2.0 Hi-Speed (mini-B)",
+      "視頻輸出": "PAL / NTSC / HDMI",
+      "打印協定": "PictBridge, EXIF 2.2, DPOF 1.1"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "Canon NB-6L 鋰充電池",
+      "隨機電池及充電器": "Canon NB-6L 鋰充電池及隨機附送 CB-2LY 充電器",
+      "支援火牛輸入": "AC Adapter Kit ACK-DC40（另購）"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "170 克",
+      "重量(含電池)": "193 克",
+      "體積": "99.8 x 58.4 x 29.5mm"
+    },
+    "其它資料 OTHERS": {
+      "附註": "強化 Scene Detection 技術手動 i-Constrast 功能",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon PowerShot S95",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2011/02/_1561_20110212.jpg"
+}

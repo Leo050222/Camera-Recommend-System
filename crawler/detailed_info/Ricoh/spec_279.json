@@ -1,0 +1,81 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=279",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Ricoh Caplio G3",
+      "相機格式": "334 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2003 年 2 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "334 萬像素",
+      "有效像素": "324 萬像素",
+      "感光元件大小": "1/2.7 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "2048 x 1536",
+      "解像度選擇": "2048 x 1536 ; 1280 x 960 ; 640 x 480",
+      "壓縮模式": "JPEG (Exif 2.2) DCF, DPOF support",
+      "質素調較": "Fine ; Normal",
+      "無壓縮影像格式": "TIFF (MMR system, ITU-T.6)",
+      "影像比例": "1",
+      "動畫解像度": "320 x 240 ; 160 x 120",
+      "動畫種類": "AVI(Open DML Motion JPEG)",
+      "動畫音效": "支援有聲(WAV) 短片"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "6 片 5 組鏡片結構",
+      "鏡片焦距": "5.5 - 16.5 mm",
+      "135 格式焦距": "35 mm 至 105 mm",
+      "變焦能力": "3X",
+      "數碼變焦": "3.4X",
+      "光圈範圍": "F 2.6 - 4.7",
+      "自動對焦情況": "支援自動對焦, 支援定焦 (snap / 無限遠)",
+      "AF Assist Light": "支援",
+      "手動對焦": "支援",
+      "正常對焦範圍": "30cm(11.8in.) 至無限遠",
+      "微距對焦範圍": "Wide: 1cm(0.4in.) -60cm(23.6in.)Tele: 16cm(6.3in)-60cm(23.6in)"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1 / 2000 至 8 秒，不支援 B 快門",
+      "測光模式": "Centerweight / Spot / Multi",
+      "曝光補償": "-2 EV 至 +2 EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "ISO 感光值": "自動 (相等於 ISO 125) / 200 / 400 / 800",
+      "白平衡設定": "AUTO  /  DAYLIGHT  /  OVERCAST / TUNGSTEN LIGHT / FLUORESCENT LIGHT支援手動白平衡設定",
+      "自拍": "支援 10 秒 或 2 秒延時自拍自拍模式",
+      "連拍": "支援 3 fps 或以 0.13 秒間距連拍 16 張"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動, 強制開啟, 強制關閉, 慢速同步, 防紅眼",
+      "閃燈範圍": "3 米",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.6 吋  (80,000 像素) Translucent Amorphous Silicon TFT 熒光幕",
+      "光學觀景器": "支援光學觀景器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD Memory Card (3.3V) , MMC",
+      "內存": "8MB",
+      "接口": "PC : USB , 視頻輸出",
+      "視頻輸出": "NTSC / PAL 標準規格",
+      "打印協定": "JPEG (Exif 2.2)、DCF、DPOF"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "AA Alkaline (NiMH) x 2 , 專用鋰電池",
+      "支援火牛輸入": "支援"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "機身重量": "160 克",
+      "體積": "123.9 x 36.4 x 56mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "隨機軟件": "Software CDRICOH Gate L (Launcher Application)DU-10USB Driver\r\nWIA driver (for Windows XP)DirectX 8.1 (for Windows 98/98SE/2000/Me)Mounter (for Mac OS 8.6-9.2.2 and Mac OS X 10.1.2-10.1.4)",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Ricoh Caplio G3",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/ricoh_rr230_a.jpg"
+}

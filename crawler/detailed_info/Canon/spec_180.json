@@ -1,0 +1,82 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=180",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Canon EOS-D60",
+      "相機格式": "630 萬像素，單鏡反光相機",
+      "推出日期": "約 2002 年 2 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "630 萬像素",
+      "有效像素": "629 萬像素",
+      "感光元件種類": "CMOS",
+      "感光元件生產商": "Canon",
+      "最大解像度": "3072 x 2048",
+      "解像度選擇": "3072 x 2048, 2048 x 1360, 1536 x 1024",
+      "壓縮模式": "JPEG (EXIF)",
+      "質素調較": "RAW, Fine, Normal",
+      "無壓縮影像格式": "RAW",
+      "影像比例": "2",
+      "雜訊消除": "不設有雜訊消減功能, 但廠方解釋 CMOS 技術能有效減低雜訊, 故此功能可以視作"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "視鏡頭而定",
+      "鏡片焦距": "視鏡頭而定",
+      "135 格式焦距": "視鏡頭而定",
+      "變焦能力": "視鏡頭而定",
+      "數碼變焦": "視鏡頭而定",
+      "光圈範圍": "視鏡頭而定",
+      "焦距變換比率": "1.6 倍",
+      "自動對焦情況": "Multi-BASIS TTL 三點對焦",
+      "AF Assist Light": "支援",
+      "手動對焦": "視鏡頭而定",
+      "正常對焦範圍": "視鏡頭而定",
+      "微距對焦範圍": "視鏡頭而定",
+      "鏡頭接環": "Canon EOS EF 接環",
+      "轉換鏡頭": "視鏡頭而定"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1 / 4000 至 30 秒，支援 B 快門",
+      "測光模式": "平均測光 (Evaluative metering) /  中央重點平均測光 (Centerweighted average metering) / 重點測光 (Spot metering)",
+      "曝光補償": "-2EV 至 +3EV 以 1/3EV 或 1/2EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "1/2EV 或 1/3EV",
+      "ISO 感光值": "100 / 200 / 400 / 800 / 1000",
+      "白平衡設定": "自動 / 手動 / 5 種預計模式Daylight / Cloudy / Tungsten light / Fluorescent light / Flash手動白平衡設定",
+      "自拍": "10 秒延遲自拍模式",
+      "連拍": "每秒 3 張, 最多 8 張",
+      "定時拍攝": "電腦控制 (以 USB 連接)"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減 / 關閉",
+      "外接閃燈": "支援，熱靴 / PC terminal",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋  (114,000 像素) TFT LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "TTL 光學"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "CF (CompactFlash) 記憶咭 Type I 及 Type II",
+      "接口": "USB 接口 / A/V 接口 / 搖控接口 (N3-type) / PC terminal",
+      "視頻輸出": "PAL 及 NTSC"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "沒有詳細資料",
+      "隨機電池及充電器": "BP-511 專用鋰電池組 (可充電)及BP-511 專用鋰電池組 (可充電)"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "780 克",
+      "體積": "149.5 (W) x 106.5 (H) x 75 (D) mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，N3 connector",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Canon EOS-D60",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/canoneos1ds_a.jpg"
+}

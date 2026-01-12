@@ -1,0 +1,85 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=114",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Nikon CoolPix 995",
+      "廠方定價": "約 HK$ 5,780.00（於 2001 年 10 月更新）",
+      "相機格式": "334 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2001 年 8 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "334 萬像素",
+      "有效像素": "334 萬像素",
+      "感光元件大小": "1 / 1.8 吋",
+      "感光元件種類": "CCD",
+      "最大解像度": "2048 x 1536",
+      "解像度選擇": "Full (2,048 x 1,536)  ;  UXGA (1,600 x 1,200)  ;  SXGA (1,280 x 960)  ;  XGA (1,024 x 768)  ;  VGA (640 x 480)  ;  3:2 (2,048 x 1,360)",
+      "壓縮模式": "JPEG (EXIF)",
+      "質素調較": "HI (TIFF), Fine, Normal, Basic",
+      "無壓縮影像格式": "TIFF",
+      "影像比例": "3",
+      "動畫解像度": "QVGA (320 x 240)",
+      "動畫種類": "Motion JPEG"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "10 組 in 8 片",
+      "鏡片焦距": "8 - 32 mm mm",
+      "135 格式焦距": "38 mm 至 152 mm",
+      "變焦能力": "4X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F2.6 - 5.1",
+      "自動對焦情況": "支擾",
+      "手動對焦": "支援",
+      "正常對焦範圍": "30cm - 無限遠",
+      "微距對焦範圍": "2cm - 無限遠"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 支援光圈先決2. 支援快門先決3. 支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "8 至 1/2300 秒，支援 B 快門",
+      "曝光補償": "-3EV 至 +3EV 以 1/3 EV 級調整",
+      "自動曝光鎖": "支援",
+      "包圍曝光": "支援",
+      "ISO 感光值": "100 / 200 / 400 / 800",
+      "白平衡設定": "自動  /  5 種預設 (Fine / Incandescent / Fluorescent / Cloudy / Speedlight)支援手動白平衡設定",
+      "自拍": "10 秒或 3 秒自拍模式",
+      "連拍": "支援"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動 / 強制開啟 / 紅眼消減 / 慢快門同步 / 關閉",
+      "閃燈範圍": "Guide number: 32 (at ISO 100, ft.)",
+      "外接閃燈": "支援，同步插孔",
+      "閃燈同步模式": "支援前簾快門"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "1.8 吋  (110000 像素) TFT LCD (可調較光度) 熒光幕",
+      "光學觀景器": "光學觀景器，光學觀景器的準確度為 85%",
+      "播放放大": "4X"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "Compact Flash Type I 及 Type II 記憶咭",
+      "跟機記憶體": "16",
+      "接口": "USB 1.1",
+      "視頻輸出": "NTSL 或 PAL"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "EN-EL1 專用鋰充電池  /  2CR5 或 DL245 鋰電池 (另購)  /  電用火牛 (另購)",
+      "隨機電池及充電器": "EN-EL1 專用鋰充電池及有",
+      "電池壽命": "90 (當用 2CR% 時, LCD 開啟)",
+      "支援火牛輸入": "須另購專用火牛"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "金屬",
+      "機身重量": "390 克",
+      "重量(含電池)": "420 克",
+      "體積": "138 x 82 x 40 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "支援，線控 (另購)",
+      "隨機軟件": "Nikon View Ver\r\n4 CD-ROMiView Multimedia Pro (MAC only)Canto Cumulus 5.0 DemoArcSoft PhotoStudio 2000Arcsoft VideoImpression(TM)1.5Arcsoft PhotoPrinter Pro 2000Arcsoft Panorama Maker(TM) 2000Genuine Fractals(T",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Nikon CoolPix 995",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2006/nikoncoolpix3200_a.jpg"
+}

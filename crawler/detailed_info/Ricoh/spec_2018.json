@@ -1,0 +1,66 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=2018",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "RICOH THETA",
+      "主要賣點": "一按 360 度全景拍攝",
+      "相機格式": "0 萬像素，超輕巧型數碼相機",
+      "推出日期": "約 2013 年 9 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "0 萬像素",
+      "有效像素": "0 萬像素",
+      "感光元件大小": "na 吋",
+      "感光元件種類": "CMOS",
+      "最大解像度": "na",
+      "解像度選擇": "na",
+      "質素調較": "na",
+      "影像比例": "360 度全景"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片焦距": "na mm",
+      "135 格式焦距": "na mm 至 na mm",
+      "變焦能力": "1X",
+      "數碼變焦": "1X",
+      "光圈範圍": "na",
+      "自動對焦情況": "na",
+      "正常對焦範圍": "10cm - 無限遠",
+      "微距對焦範圍": "10cm"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "未有資料",
+      "快門速度": "1/8000 至 1/7.5 秒，不支援 B 快門",
+      "ISO 感光值": "Auto 100-800",
+      "白平衡設定": "AWB",
+      "自拍": "自拍模式"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "沒有 LCD 熒光幕",
+      "光學觀景器": "沒有光學觀器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "內置",
+      "內存": "4096MB",
+      "接口": "USB 2.0"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "內置鋰電",
+      "電池壽命": "200 張"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "機身重量": "95 克",
+      "重量(含電池)": "95 克",
+      "體積": "42 x 129 x 22.8mm"
+    },
+    "其它資料 OTHERS": {
+      "隨機軟件": "RICOH THETA App",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "RICOH THETA",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2016/11/ricoh_2217_1477973390.jpg"
+}

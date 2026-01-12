@@ -1,0 +1,84 @@
+{
+  "url": "https://www.dcfever.com/cameras/specification.php?id=1879",
+  "specifications": {
+    "規格總覽 GENERAL SPECIFICATIONS": {
+      "型號": "Panasonic Lumix DMC-SZ9",
+      "主要賣點": "1610 萬解像、WiFi 傳輸、10 倍光學變焦、25mm 廣角、HD 拍片",
+      "相機格式": "1750 萬像素，輕巧型數碼相機",
+      "推出日期": "約 2013 年 3 月"
+    },
+    "影像規格 IMAGE SPECIFICATIONS": {
+      "感光元件像素": "1750 萬像素",
+      "有效像素": "1610 萬像素",
+      "感光元件大小": "1/2.33 吋",
+      "感光元件種類": "CMOS",
+      "最大解像度": "4608 x 3456",
+      "解像度選擇": "(4:3) 4608 x 3456 ; 3648 x 2736  ; 2560 x 1920  ; 2048 x 1536 ; 640 x 480(3:2) 4608 x 3072(16:9) 4608 x 2592(1:1) 3456 x 3456",
+      "壓縮模式": "JPEG (EXIF 2.3)",
+      "質素調較": "Fine / Standard",
+      "影像比例": "3:2 / 4:3 / 16:9 / 1:1",
+      "動畫解像度": "HD Video : 1920 x 1080 (NTSC) AVCHD, 60i @ 30fps ; MP4, 30fps / (PAL) AVCHD, 50i @ 25fps\r\nMP4, 25fps (FHD: 20Mbps)\r\n1,280 x 720 pixels\t[NTSC Model]\r\nAVCHD, 60p (HD: 17Mbps) (Sensor output is 30fps)\r\nMP4, 30fps (HD: 10Mbps)\r\n[PAL Model]\r\nAVCHD, 50p (HD: 17Mbps) (Sensor output is 25fps)\r\nMP4, 25fps (HD: 10Mbps)\r\nSTD Video:　640 x 480 pixels (VGA)\t[NTSC Model]\r\nMP4, 30fps (4Mbps)\r\n[PAL Model]\r\nMP4, 25fps (4Mbps)",
+      "動畫種類": "MPEG-4",
+      "動畫音效": "支援立體聲收音",
+      "防手震功能": "Power O.I.S 光學防震"
+    },
+    "鏡頭規格 LENS SPECIFICATIONS": {
+      "鏡片組合": "LEICA DC VARIO-ELMAR  (7 片 9 組包括 4 片非球面鏡)",
+      "鏡片焦距": "4.5 - 45 mm",
+      "135 格式焦距": "25 mm 至 250 mm",
+      "變焦能力": "10X",
+      "數碼變焦": "4X",
+      "光圈範圍": "F3.1 - 5.9",
+      "自動對焦情況": "人面對焦23 點 AF、1 點高速 AF、1 點 AF、重點支援連續 AF",
+      "AF Assist Light": "支援",
+      "正常對焦範圍": "50cm - 無限遠 ( Wide ) ; 150cm - 無限遠 ( Tele )",
+      "微距對焦範圍": "5cm - 無限遠"
+    },
+    "曝光控制 EXPOSURE CONTROLS": {
+      "曝光模式": "1. 不支援光圈先決2. 不支援快門先決3. 不支援手動曝光",
+      "場景模式": "Intelligent Auto, Normal Picture, Creative Control,Panorama Shot, SCN",
+      "快門速度": "1/1600 至 4 秒/ 星空模式 15,30  秒，不支援 B 快門",
+      "測光模式": "多區智能測光系統 / 中央平均 / 點測光",
+      "曝光補償": "-2EV 至 +2EV 以 1/3EV 級調整",
+      "包圍曝光": "支援以 1/3EV - 1EV 間距連拍三張",
+      "ISO 感光值": "Auto / 100 / 200 / 400 / 800 / 1600 / 1600 - 6400 (High Sensitivity Mode)",
+      "白平衡設定": "自動、日光、陰天、光管，設有白平衡微調支援手動白平衡設定",
+      "自拍": "2 秒 / 10 秒自拍模式",
+      "連拍": "5fps, 2fps (最多 100 張全解像度相片)高速連拍 10fps (300 萬像素)"
+    },
+    "閃光燈 FLASHES": {
+      "閃燈模式": "自動強制開啟紅眼消減自動閃光紅眼消減強制閃光關閉",
+      "閃燈範圍": "0.6 - 4.1m (Wide / ISO Auto) ; 1.5 - 2.1m (Tele / ISO Auto)",
+      "閃燈同步模式": "不詳"
+    },
+    "觀景器 VIEWFINDER": {
+      "LCD 熒光幕": "3.0 吋  (460,000 像素) TFT LCD 熒光幕 ，視野率為 100 %",
+      "光學觀景器": "沒有光學觀器"
+    },
+    "資料存取 DATA TRANSFER": {
+      "儲存媒體": "SD / SDHC / SDXC 記憶咭",
+      "內存": "60MB",
+      "接口": "USB(AV/USB Multi)",
+      "視頻輸出": "PAL / NTSC",
+      "打印協定": "PictBridge、DPOF、Exif Print"
+    },
+    "電源 POWER SUPPLIES": {
+      "電池種類": "專用鋰電",
+      "隨機電池及充電器": "專用鋰電及專用充電器",
+      "電池壽命": "220 張",
+      "支援火牛輸入": "支援, 另外選購"
+    },
+    "機身資料 PHYSICAL SPECIFICATIONS": {
+      "腳架座材料": "膠",
+      "機身重量": "119 克",
+      "重量(含電池)": "134 克",
+      "體積": "96.5 x 56.8 x 21.2 mm"
+    },
+    "其它資料 OTHERS": {
+      "搖遠控制": "不支援",
+      "": "規格比拼"
+    }
+  },
+  "camera_name": "Panasonic Lumix DMC-SZ9",
+  "image_url": "https://cdn09.dcfever.com/media/cameras/images/2013/07/panasonic_1913_1374215032.jpg"
+}
